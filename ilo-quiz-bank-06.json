@@ -1,0 +1,812 @@
+[
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part A",
+        "ilo": "List the different classes of drugs, according to the Vaughan-Williams classification",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part A",
+        "ilo": "Name examples of drugs for each class, which are used in veterinary medicine",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part A",
+        "ilo": "Explain how the drugs in each class work and for which arrhythmia(s) they are used",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part A",
+        "ilo": "Discuss the potential environmental impacts of commonly used drugs",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Respiratory System Pathology: Problem Solving Cases",
+        "ilo": "Consolidate and expand knowledge and understanding of the pathology of various types of pneumonia",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Respiratory System Pathology: Problem Solving Cases",
+        "ilo": "Recognise and objectively describe pathological changes in tissues/organs",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with and objectively describe pathological changes in tissues/organs?",
+                "options": [
+                    "The option that genuinely belongs with and objectively describe pathological changes in tissues/organs",
+                    "An unrelated distractor from another topic in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with and objectively describe pathological changes in tissues/organs."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for and objectively describe pathological changes in tissues/organs?",
+                "options": [
+                    "A real example that belongs in the set being asked about for and objectively describe pathological changes in tissues/organs",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Respiratory System Pathology: Problem Solving Cases",
+        "ilo": "Apply clinical reasoning to interpret the findings to conclude the nature of the pathological changes, the type of pneumonia present, and its cause or the most likely cause(s)",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Practical",
+        "title": "Large Animal Reproduction Practical",
+        "ilo": "Combined species:; Perform a safe rectal examination of a cow and a horse using a model to identify the pelvic brim, cervix, and uterine horns",
+        "quiz": [
+            {
+                "prompt": "When approaching a reproductive case, which principle is most important first?",
+                "options": [
+                    "Localise the problem within the reproductive system and consider species-specific physiology",
+                    "Assume the same plan applies to every species",
+                    "Ignore breeding history until after treatment",
+                    "Treat every case as infectious first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reproductive cases are approached by localisation, history, and species-specific physiology."
+            },
+            {
+                "prompt": "Which part of the history is especially important in a reproductive case?",
+                "options": [
+                    "Breeding history and cycle timing",
+                    "Only vaccination status",
+                    "Only body condition score",
+                    "Only travel history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Breeding history and timing are often central to reproductive case interpretation."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Practical",
+        "title": "Large Animal Reproduction Practical",
+        "ilo": "Describe the position of reproductive organs and their spatial relationship to each other; Bovine specific:; Perform a safe vaginal examination of a cow using a model; Perform a safe rectal examination of a live cow and identify the pelvic brim, cervix and uterine horns; Equine specific:; Take and process a clitoral swab; Pass a vaginal speculum in a mare; Pass a catheter through the cervix of a mare; Examine the post-partum equine placenta",
+        "quiz": [
+            {
+                "prompt": "When approaching a reproductive case, which principle is most important first?",
+                "options": [
+                    "Localise the problem within the reproductive system and consider species-specific physiology",
+                    "Assume the same plan applies to every species",
+                    "Ignore breeding history until after treatment",
+                    "Treat every case as infectious first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reproductive cases are approached by localisation, history, and species-specific physiology."
+            },
+            {
+                "prompt": "Which part of the history is especially important in a reproductive case?",
+                "options": [
+                    "Breeding history and cycle timing",
+                    "Only vaccination status",
+                    "Only body condition score",
+                    "Only travel history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Breeding history and timing are often central to reproductive case interpretation."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 3: SA Extractions and Surgical Treatment Options",
+        "ilo": "Identify the instruments used for dental examinations, extractions, and subgingival curettage and understand how to correctly use them",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of tooth extraction in small animals?",
+                "options": [
+                    "Create adequate access and minimise trauma to surrounding tissues",
+                    "Remove the crown only and leave roots routinely",
+                    "Use maximal force without elevation",
+                    "Avoid radiography in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good extraction technique requires access and atraumatic tissue handling."
+            },
+            {
+                "prompt": "What best explains why dental radiography useful before and after extraction?",
+                "options": [
+                    "It helps assess root anatomy and confirm complete removal",
+                    "It is only for counting incisors in practice",
+                    "It prevents the need for analgesia as described",
+                    "It is unnecessary in multirooted teeth in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs help plan extraction and confirm root removal."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 3: SA Extractions and Surgical Treatment Options",
+        "ilo": "Describe the steps required to perform a closed dental extraction",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of tooth extraction in small animals?",
+                "options": [
+                    "Create adequate access and minimise trauma to surrounding tissues",
+                    "Remove the crown only and leave roots routinely",
+                    "Use maximal force without elevation",
+                    "Avoid radiography in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good extraction technique requires access and atraumatic tissue handling."
+            },
+            {
+                "prompt": "What best explains why dental radiography useful before and after extraction?",
+                "options": [
+                    "It helps assess root anatomy and confirm complete removal",
+                    "It is only for counting incisors in practice",
+                    "It prevents the need for analgesia as described",
+                    "It is unnecessary in multirooted teeth in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs help plan extraction and confirm root removal."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 3: SA Extractions and Surgical Treatment Options",
+        "ilo": "Describe the steps required to perform an open / surgical dental extraction",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of tooth extraction in small animals?",
+                "options": [
+                    "Create adequate access and minimise trauma to surrounding tissues",
+                    "Remove the crown only and leave roots routinely",
+                    "Use maximal force without elevation",
+                    "Avoid radiography in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good extraction technique requires access and atraumatic tissue handling."
+            },
+            {
+                "prompt": "What best explains why dental radiography useful before and after extraction?",
+                "options": [
+                    "It helps assess root anatomy and confirm complete removal",
+                    "It is only for counting incisors in practice",
+                    "It prevents the need for analgesia as described",
+                    "It is unnecessary in multirooted teeth in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs help plan extraction and confirm root removal."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 3: SA Extractions and Surgical Treatment Options",
+        "ilo": "Describe the steps required to perform subgingival curettage",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of tooth extraction in small animals?",
+                "options": [
+                    "Create adequate access and minimise trauma to surrounding tissues",
+                    "Remove the crown only and leave roots routinely",
+                    "Use maximal force without elevation",
+                    "Avoid radiography in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good extraction technique requires access and atraumatic tissue handling."
+            },
+            {
+                "prompt": "What best explains why dental radiography useful before and after extraction?",
+                "options": [
+                    "It helps assess root anatomy and confirm complete removal",
+                    "It is only for counting incisors in practice",
+                    "It prevents the need for analgesia as described",
+                    "It is unnecessary in multirooted teeth in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs help plan extraction and confirm root removal."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 3: SA Extractions and Surgical Treatment Options",
+        "ilo": "Briefly describe surgical dental treatment options (including endodontics, restorations, prosthodontics, orthodontics, and periodontal surgery) including indications for referral and potential risks",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of tooth extraction in small animals?",
+                "options": [
+                    "Create adequate access and minimise trauma to surrounding tissues",
+                    "Remove the crown only and leave roots routinely",
+                    "Use maximal force without elevation",
+                    "Avoid radiography in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good extraction technique requires access and atraumatic tissue handling."
+            },
+            {
+                "prompt": "What best explains why dental radiography useful before and after extraction?",
+                "options": [
+                    "It helps assess root anatomy and confirm complete removal",
+                    "It is only for counting incisors in practice",
+                    "It prevents the need for analgesia as described",
+                    "It is unnecessary in multirooted teeth in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs help plan extraction and confirm root removal."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the different types of fracture; Construct an appropriate management plan for a fractured tooth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise dental abrasion/attrition and how to assess these teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe appropriate management for a discoloured tooth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Explain the difference between deciduous and permanent teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the normal exfoliation times for deciduous teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise when extraction of deciduous teeth may be indicated",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise common malocclusions",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the clinical significance and possible treatment options for common malocclusions",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Dental diseases in rabbits and small herbivores",
+        "ilo": "Summarise the aetiology of dental disease",
+        "quiz": [
+            {
+                "prompt": "What best explains why rabbits especially prone to dental disease?",
+                "options": [
+                    "Their teeth grow continuously throughout life",
+                    "They lack cheek teeth",
+                    "Their incisors have no pulp",
+                    "Dental disease occurs only after trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rabbits have continuously growing teeth and are prone to malocclusion and overgrowth."
+            },
+            {
+                "prompt": "What is a common consequence of cheek tooth disease in rabbits?",
+                "options": [
+                    "Oral pain with reduced appetite and secondary gastrointestinal problems",
+                    "Immediate polycythaemia in practice in practice in practice",
+                    "Loss of all whiskers as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental pain often reduces appetite and can lead to GI stasis."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Dental diseases in rabbits and small herbivores",
+        "ilo": "Describe the methods of diagnosing dental disease in small herbivores",
+        "quiz": [
+            {
+                "prompt": "What best explains why rabbits especially prone to dental disease?",
+                "options": [
+                    "Their teeth grow continuously throughout life",
+                    "They lack cheek teeth",
+                    "Their incisors have no pulp",
+                    "Dental disease occurs only after trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rabbits have continuously growing teeth and are prone to malocclusion and overgrowth."
+            },
+            {
+                "prompt": "What is a common consequence of cheek tooth disease in rabbits?",
+                "options": [
+                    "Oral pain with reduced appetite and secondary gastrointestinal problems",
+                    "Immediate polycythaemia in practice in practice in practice",
+                    "Loss of all whiskers as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental pain often reduces appetite and can lead to GI stasis."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Dental diseases in rabbits and small herbivores",
+        "ilo": "Explain the importance of prevention rather than cure, for dental disease (including dacryocystitis)",
+        "quiz": [
+            {
+                "prompt": "What best explains why rabbits especially prone to dental disease?",
+                "options": [
+                    "Their teeth grow continuously throughout life",
+                    "They lack cheek teeth",
+                    "Their incisors have no pulp",
+                    "Dental disease occurs only after trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rabbits have continuously growing teeth and are prone to malocclusion and overgrowth."
+            },
+            {
+                "prompt": "What is a common consequence of cheek tooth disease in rabbits?",
+                "options": [
+                    "Oral pain with reduced appetite and secondary gastrointestinal problems",
+                    "Immediate polycythaemia in practice in practice in practice",
+                    "Loss of all whiskers as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental pain often reduces appetite and can lead to GI stasis."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Dental diseases in rabbits and small herbivores",
+        "ilo": "Outline cases where only management (rather than a permanent cure) is possible",
+        "quiz": [
+            {
+                "prompt": "What best explains why rabbits especially prone to dental disease?",
+                "options": [
+                    "Their teeth grow continuously throughout life",
+                    "They lack cheek teeth",
+                    "Their incisors have no pulp",
+                    "Dental disease occurs only after trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rabbits have continuously growing teeth and are prone to malocclusion and overgrowth."
+            },
+            {
+                "prompt": "What is a common consequence of cheek tooth disease in rabbits?",
+                "options": [
+                    "Oral pain with reduced appetite and secondary gastrointestinal problems",
+                    "Immediate polycythaemia in practice in practice in practice",
+                    "Loss of all whiskers as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental pain often reduces appetite and can lead to GI stasis."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Dental diseases in rabbits and small herbivores",
+        "ilo": "Discuss the treatment options, and how to make management decisions for incisor dental disease and cheek tooth disease.",
+        "quiz": [
+            {
+                "prompt": "What best explains why rabbits especially prone to dental disease?",
+                "options": [
+                    "Their teeth grow continuously throughout life",
+                    "They lack cheek teeth",
+                    "Their incisors have no pulp",
+                    "Dental disease occurs only after trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rabbits have continuously growing teeth and are prone to malocclusion and overgrowth."
+            },
+            {
+                "prompt": "What is a common consequence of cheek tooth disease in rabbits?",
+                "options": [
+                    "Oral pain with reduced appetite and secondary gastrointestinal problems",
+                    "Immediate polycythaemia in practice in practice in practice",
+                    "Loss of all whiskers as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental pain often reduces appetite and can lead to GI stasis."
+            }
+        ]
+    }
+]

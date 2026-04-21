@@ -1,0 +1,332 @@
+[
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Describe the theory and outline the method of taking dental radiographs in cats and dogs; Interpret dental radiographs from cats and dogs to be able to identify common dental pathology and their treatment options",
+        "quiz": [
+            {
+                "prompt": "What explains the need for dental radiographs even when the visible crown looks normal?",
+                "options": [
+                    "Important pathology may be present below the gum line or around the roots",
+                    "Radiographs are only used to confirm tooth colour",
+                    "They replace the oral examination completely",
+                    "They are only useful in rabbits"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs are valuable because important pathology may be hidden below the gum line."
+            },
+            {
+                "prompt": "Which problem is particularly likely to be missed without dental radiography?",
+                "options": [
+                    "Retained roots or periapical disease",
+                    "Heart murmurs",
+                    "Stifle instability",
+                    "Proteinuria"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Retained roots and periapical disease are classic examples of pathology missed without radiography."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Explain how you would obtain informed consent for a dental procedure considering the risks, benefits, possible complications, and alternative treatment options; Formulate appropriate analgesic (including local anaesthesia), antibiotic and post-operative plans for small animal patients undergoing dental procedures",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "Which statement about existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case has no relevance to diagnosis or management as described as described",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a clinical problem list?",
+                "options": [
+                    "To organise abnormalities so differentials and plans can be prioritised",
+                    "To record only confirmed diagnoses",
+                    "To replace the physical examination",
+                    "To avoid reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list structures the case and supports clinical reasoning."
+            },
+            {
+                "prompt": "How should a problem list be handled as new information appears?",
+                "options": [
+                    "It should be refined and updated as the case develops",
+                    "It should never be changed once written",
+                    "It should only include laboratory data",
+                    "It should be discarded after the history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Problem lists are dynamic and should evolve with the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "Recognise the main types of tooth resorption seen in the cat",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "The option that genuinely belongs with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "A real example that belongs in the set being asked about for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Cardiology: Small Animal Cardiology Case Seminar",
+        "ilo": "Outline the approach to a patient with suspected cardiac disease presenting as an emergency",
+        "quiz": [
+            {
+                "prompt": "Which statement about the approach to a patient with suspected cardiac disease presenting as an emergency is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the approach to a patient with suspected cardiac disease presenting as an emergency",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the approach to a patient with suspected cardiac disease presenting as an emergency."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the approach to a patient with suspected cardiac disease presenting as an emergency?",
+                "options": [
+                    "The option that correctly explains the approach to a patient with suspected cardiac disease presenting as an emergency in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Cardiology: Small Animal Cardiology Case Seminar",
+        "ilo": "Describe the approach to stabilising a patient presenting as a cardiac emergency",
+        "quiz": [
+            {
+                "prompt": "Which statement about the approach to stabilising a patient presenting as a cardiac emergency is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the approach to stabilising a patient presenting as a cardiac emergency",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the approach to stabilising a patient presenting as a cardiac emergency."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the approach to stabilising a patient presenting as a cardiac emergency?",
+                "options": [
+                    "The option that correctly explains the approach to stabilising a patient presenting as a cardiac emergency in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Cardiology: Small Animal Cardiology Case Seminar",
+        "ilo": "List drugs commonly used to treat congestive (\"backward\") heart failure and low output (\"forward\") heart failure",
+        "quiz": [
+            {
+                "prompt": "Which drug class is used primarily to relieve pulmonary oedema in left-sided congestive heart failure?",
+                "options": [
+                    "Diuretics",
+                    "Anthelmintics",
+                    "Prokinetics",
+                    "Local anaesthetics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Diuretics are central to relieving fluid overload in congestive heart failure."
+            },
+            {
+                "prompt": "Which statement best explains why multiple cardiac drug classes are often combined in heart disease?",
+                "options": [
+                    "Different drugs target different parts of the pathophysiology",
+                    "All cardiac drugs have the same mechanism",
+                    "Combination therapy is used only to reduce tablet numbers",
+                    "Drug choice is unrelated to the underlying lesion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Combination therapy is used because different drugs address different pathophysiologic problems."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Cardiology: Small Animal Cardiology Case Seminar",
+        "ilo": "List drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias?",
+                "options": [
+                    "The option that genuinely belongs with drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias?",
+                "options": [
+                    "A real example that belongs in the set being asked about for drugs commonly used to treat a) supraventricular and b) ventricular arrhythmias",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Aseptic Technique",
+        "ilo": "Describe the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol",
+        "quiz": [
+            {
+                "prompt": "Which statement about the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol?",
+                "options": [
+                    "The option that correctly explains the relevance of the following in achieving asepsis; Patient preparation; Surgeon preparation; Surgical instruments; Operating theatre protocol in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "How do you monitor general anaesthesia? Part B",
+        "ilo": "Describe the importance of monitoring body temperature during anaesthesia.",
+        "quiz": [
+            {
+                "prompt": "What best explains why anaesthetic monitoring important?",
+                "options": [
+                    "It helps detect developing problems before they become severe",
+                    "It only documents the case after recovery",
+                    "Monitoring is optional in short procedures",
+                    "It replaces pre-anaesthetic assessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Monitoring helps detect physiological compromise early."
+            },
+            {
+                "prompt": "What is the value of an anaesthetic record?",
+                "options": [
+                    "It provides a structured record of trends, interventions, and events",
+                    "It is only for legal disputes",
+                    "It replaces direct patient observation",
+                    "It is unnecessary if digital monitors are present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The anaesthetic record tracks trends and interventions."
+            }
+        ]
+    }
+]

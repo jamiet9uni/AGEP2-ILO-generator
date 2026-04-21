@@ -1,0 +1,1596 @@
+[
+    {
+        "week": "Week 14",
+        "contentType": "CCBL",
+        "title": "Clinical Reasoning Case",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "A case involves an unfamiliar species and presentation. Which approach best matches sound clinical reasoning?",
+                "options": [
+                    "Use core pathophysiology and anatomy first, then fill species-specific gaps from reliable sources",
+                    "Apply the dog work-up unchanged because basic principles are always identical",
+                    "Wait for someone else to solve the case before reviewing the background",
+                    "Choose a treatment before building a problem list or differential list"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good reasoning starts with transferable principles, then adds targeted species-specific information from reliable sources."
+            },
+            {
+                "prompt": "Which behaviour best demonstrates effective independent learning during a team-based case discussion?",
+                "options": [
+                    "Identifying what you do not know, checking credible references, and feeding back relevant findings to the group",
+                    "Relying only on memory even when key details are uncertain",
+                    "Searching multiple websites but not checking whether the sources are trustworthy",
+                    "Avoiding discussion until a definitive diagnosis has already been made"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Independent learning in a case means recognising gaps, finding trustworthy information, and using it to support team reasoning."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "CCBL",
+        "title": "Clinical Reasoning Case",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "Which item belongs on a clinical problem list rather than in the differential diagnosis list?",
+                "options": [
+                    "Polyuria and polydipsia",
+                    "Hyperadrenocorticism",
+                    "Pyelonephritis",
+                    "Diabetes mellitus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list records the patient's abnormalities, such as PUPD, before those findings are explained by differentials."
+            },
+            {
+                "prompt": "When should a problem list be revised during a case work-up?",
+                "options": [
+                    "Whenever new information changes the significance, priority, or interpretation of a problem",
+                    "Only after a final diagnosis has been confirmed",
+                    "Never, because changing it makes the record inconsistent",
+                    "Only if laboratory results are completely normal"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list is dynamic and should be refined as history, examination, and test results accumulate."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "CCBL",
+        "title": "Clinical Reasoning Case",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "What is the main reason to prioritise a differential diagnosis list instead of writing diagnoses in random order?",
+                "options": [
+                    "It helps direct the next diagnostics and treatment toward the most likely or highest-risk conditions first",
+                    "It guarantees the top diagnosis is correct",
+                    "It removes the need to consider the owner's circumstances",
+                    "It allows uncommon diseases to replace common ones automatically"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Prioritisation improves decision-making by focusing first on the most likely, dangerous, or time-critical differentials."
+            },
+            {
+                "prompt": "Which additional factor should shape care options once the differential list has been prioritised?",
+                "options": [
+                    "The animal's needs together with the client's practical, financial, and caregiving circumstances",
+                    "Only the most advanced test available at the practice",
+                    "Whether the clinician has seen a similar case recently",
+                    "Only the owner's preference, even if the option is unsafe"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good case management combines clinical priorities with the real context in which the animal and client are living."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "CCBL",
+        "title": "Clinical Reasoning Case",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "Which discussion best supports informed consent when presenting multiple care options?",
+                "options": [
+                    "Explain likely outcomes, risks, costs, limitations, and what each option would require from the owner at home",
+                    "Recommend the preferred option without mentioning uncertainty or alternatives",
+                    "Give only the estimate for the most expensive option first",
+                    "Avoid discussing the option of no further treatment because it may upset the owner"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Informed consent depends on balanced explanation of benefits, limitations, uncertainties, costs, and owner responsibilities."
+            },
+            {
+                "prompt": "Which statement best explains why non-intervention may still need to be discussed as an option in some cases?",
+                "options": [
+                    "Because owners need to understand the realistic consequences of every reasonable pathway, including palliative or non-intervention choices",
+                    "Because it is always the most ethical option",
+                    "Because discussing it removes the need to explain other treatments",
+                    "Because it should be used whenever the diagnosis is uncertain"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. It may be a legitimate option in some cases and should be discussed honestly, with likely consequences made clear."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "CCBL",
+        "title": "Clinical Reasoning Case",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "What is the most appropriate response when a case remains diagnostically uncertain after the initial work-up?",
+                "options": [
+                    "Acknowledge the uncertainty, explain the most likely possibilities, and make a rational monitoring or investigation plan",
+                    "Choose a single diagnosis anyway so the record looks decisive",
+                    "Stop reassessment until the owner requests another appointment",
+                    "Avoid discussing uncertainty because it reduces professionalism"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good clinicians tolerate uncertainty by being honest about it and managing it with a structured plan."
+            },
+            {
+                "prompt": "Which statement best explains the value of tolerating uncertainty in veterinary clinical reasoning?",
+                "options": [
+                    "Because some cases can only be managed probabilistically, and forcing false certainty can lead to poor decisions",
+                    "Because uncertainty means diagnostics are no longer useful",
+                    "Because a definitive diagnosis is never possible in veterinary medicine",
+                    "Because treatment should be delayed in every uncertain case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Some cases remain uncertain, and safe practice depends on recognising that rather than pretending the diagnosis is settled."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Describe how to perform an appropriate dental examination on an equine patient",
+        "quiz": [
+            {
+                "prompt": "Which step is essential before performing a thorough oral examination in most adult horses?",
+                "options": [
+                    "Use a full-mouth speculum with appropriate restraint or sedation",
+                    "Examine only the incisors without opening the mouth fully",
+                    "Avoid using a light source so the horse stays calm",
+                    "Rely on external palpation alone"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A full equine oral exam usually requires safe restraint, lighting, and a full-mouth speculum."
+            },
+            {
+                "prompt": "What should be assessed during a complete equine dental examination?",
+                "options": [
+                    "Incisors, cheek teeth, soft tissues, occlusion, and evidence of periodontal or other oral disease",
+                    "Only the visible rostral incisors",
+                    "Only the cheek teeth on the side the horse accepts first",
+                    "Only whether the horse can eat hay after the exam"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A proper examination includes the whole oral cavity, occlusion, and soft tissues."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Select additional investigations which may be used in a non-routine case when pathology has been identified",
+        "quiz": [
+            {
+                "prompt": "Which investigation is most useful when apical cheek tooth disease is suspected in a horse?",
+                "options": [
+                    "Advanced imaging such as radiography or CT",
+                    "Faecal flotation alone",
+                    "Electrocardiography",
+                    "Urine dipstick testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography and CT are useful when deeper or apical pathology is suspected."
+            },
+            {
+                "prompt": "Which statement best explains the value of CT over standard radiography in a complex equine head case?",
+                "options": [
+                    "It reduces superimposition and gives better cross-sectional detail of tooth and sinus structures",
+                    "It eliminates the need for sedation in every case",
+                    "It is the best test for cardiac arrhythmias",
+                    "It is mainly used to assess gastrointestinal motility"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CT is valuable in the equine head because it shows complex anatomy without superimposition."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Recognise clinical abnormalities commonly seen within the equine mouth",
+        "quiz": [
+            {
+                "prompt": "Which finding is a common abnormality seen during an equine oral examination?",
+                "options": [
+                    "Sharp enamel overgrowths on the cheek teeth",
+                    "Bilateral absence of all cheek teeth as a normal finding",
+                    "Uniformly pink, non-ulcerated buccal mucosa with normal occlusion",
+                    "A normal tooth arcade with no points or ramps in any adult horse"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sharp enamel points are a common abnormal finding in horses."
+            },
+            {
+                "prompt": "Which sign should increase suspicion of clinically relevant oral pain in a horse?",
+                "options": [
+                    "Quidding feed",
+                    "Symmetrical nostril flare at rest with no oral lesions",
+                    "A normal interdental space",
+                    "Regular resting heart rhythm"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Quidding is a classic sign of painful or ineffective mastication."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Summarise the commonly used radiographic views of the equine head and identify normal anatomical features",
+        "quiz": [
+            {
+                "prompt": "Which radiographic projection is commonly used to evaluate symmetry and structures within the equine skull?",
+                "options": [
+                    "Dorsoventral or ventrodorsal view",
+                    "Skyline patellar view",
+                    "Flexed lateral elbow view",
+                    "Horizontal beam pelvic view"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. DV or VD projections help assess symmetrical skull structures."
+            },
+            {
+                "prompt": "What is the main value of a lateral radiographic view of the equine head?",
+                "options": [
+                    "It helps assess tooth roots, sinuses, and other superimposed head structures in profile",
+                    "It is the standard view for evaluating the distal interphalangeal joint",
+                    "It replaces all oblique views in dental work-ups",
+                    "It is only useful for assessing the atlantoaxial joint"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lateral views are widely used for initial assessment of dental and sinus structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "List the routes of equine dental infection and link them to their potential causes and effects",
+        "quiz": [
+            {
+                "prompt": "A common route of dental infection in the horse is spread from:",
+                "options": [
+                    "Pulpal or apical disease into surrounding alveolar and sinus structures",
+                    "The urinary bladder directly into the tooth",
+                    "The coronary band through the bloodstream only",
+                    "The distal limb via lymphatic drainage"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulpal and apical infection can extend into surrounding bone and sinuses."
+            },
+            {
+                "prompt": "Which statement best explains the association between maxillary cheek tooth infection and sinus disease?",
+                "options": [
+                    "The apices of those teeth are closely related to the paranasal sinuses",
+                    "All equine teeth drain directly into the guttural pouches",
+                    "Mandibular teeth are closer to the frontal sinus than maxillary teeth",
+                    "Dental infection cannot affect the sinuses"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Anatomical proximity of the maxillary cheek teeth to the sinuses is clinically important."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "Briefly describe the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies",
+        "quiz": [
+            {
+                "prompt": "Which clinical sign commonly suggests significant equine dental pathology?",
+                "options": [
+                    "Quidding, weight loss, or unilateral nasal discharge",
+                    "Increased milk yield",
+                    "Bilateral absence of all masticatory movements",
+                    "Polyuria without oral abnormalities"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental disease commonly causes quidding, weight loss, and sometimes nasal discharge."
+            },
+            {
+                "prompt": "What is the main principle behind treating a clinically important diastema in the horse?",
+                "options": [
+                    "Reduce food trapping and ongoing periodontal inflammation",
+                    "Stimulate eruption of all adjacent teeth",
+                    "Cause rapid ankylosis of the tooth roots",
+                    "Increase occlusal pressure on the affected arcade"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Diastema treatment aims to reduce food impaction and chronic periodontal damage."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "Describe an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure",
+        "quiz": [
+            {
+                "prompt": "Which drug class is commonly used to provide standing sedation for equine dental procedures?",
+                "options": [
+                    "Alpha-2 agonists",
+                    "Loop diuretics",
+                    "Azole antifungals",
+                    "Beta-lactam antibiotics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Alpha-2 agonists are commonly used for standing sedation in horses."
+            },
+            {
+                "prompt": "Which statement best explains why standing sedation is often preferred to general anaesthesia for routine equine dentistry?",
+                "options": [
+                    "It reduces the risks associated with induction and recovery from general anaesthesia",
+                    "It provides better sterile field control for abdominal surgery",
+                    "It eliminates the need for monitoring",
+                    "It always allows more painful procedures without analgesia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Standing sedation avoids many of the major risks of equine general anaesthesia."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 2",
+        "ilo": "Differentiate contagious and environmental mastitis",
+        "quiz": [
+            {
+                "prompt": "Which statement best describes contagious mastitis in dairy cattle?",
+                "options": [
+                    "It spreads mainly during milking from infected udders or equipment",
+                    "It arises only from contaminated bedding and slurry",
+                    "It is never associated with cow-to-cow transmission",
+                    "It is caused only by toxic environmental coliforms"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Contagious mastitis is typically spread during milking from infected cows or contaminated milking equipment."
+            },
+            {
+                "prompt": "Which feature is more typical of environmental mastitis than contagious mastitis?",
+                "options": [
+                    "Infection pressure related to housing hygiene and environmental contamination",
+                    "Primary spread via milking clusters from chronically infected cows",
+                    "A strong association with Staphylococcus aureus alone",
+                    "Transmission only during teatcup attachment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Environmental mastitis is linked to hygiene and exposure to pathogens in the cow's surroundings."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 2",
+        "ilo": "List major and minor pathogens of contagious origin",
+        "quiz": [
+            {
+                "prompt": "Which pathogen is a classic major contagious mastitis pathogen?",
+                "options": [
+                    "Staphylococcus aureus",
+                    "Escherichia coli",
+                    "Klebsiella pneumoniae",
+                    "Aspergillus fumigatus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Staphylococcus aureus is a classic contagious mastitis pathogen."
+            },
+            {
+                "prompt": "Which organism is commonly regarded as a minor contagious mastitis pathogen?",
+                "options": [
+                    "Corynebacterium bovis",
+                    "Mannheimia haemolytica",
+                    "Clostridium perfringens",
+                    "Salmonella Dublin"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Corynebacterium bovis is commonly classified as a minor contagious mastitis pathogen."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 2",
+        "ilo": "Explain how contagious mastitis can be controlled; Appraise how parlour function and milking routine effect mastitis caused by contagious pathogens",
+        "quiz": [
+            {
+                "prompt": "Which measure directly helps control contagious mastitis during milking?",
+                "options": [
+                    "Post-milking teat disinfection",
+                    "Increasing concentrate feeding at turnout",
+                    "Reducing the frequency of milk recording",
+                    "Avoiding liner replacement"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Post-milking teat disinfection is a key control measure for contagious mastitis."
+            },
+            {
+                "prompt": "Which statement best explains the importance of parlour function in contagious mastitis control?",
+                "options": [
+                    "Poor cluster function and vacuum fluctuation can damage teat ends and promote spread between cows",
+                    "Parlour function only affects milk yield, not infection risk",
+                    "Contagious mastitis is unrelated to the milking routine",
+                    "It matters only for environmental pathogens in housing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Milking machine function influences teat-end health and pathogen transmission."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 3",
+        "ilo": "List major and minor pathogens of environmental origin",
+        "quiz": [
+            {
+                "prompt": "Which organism is a common environmental mastitis pathogen?",
+                "options": [
+                    "Escherichia coli",
+                    "Mycoplasma bovis",
+                    "Corynebacterium bovis",
+                    "Staphylococcus aureus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. E. coli is a classic environmental mastitis pathogen."
+            },
+            {
+                "prompt": "Environmental mastitis pathogens are most often acquired from:",
+                "options": [
+                    "The cow's environment, including bedding, slurry, and contaminated surfaces",
+                    "Only infected teatcup liners from the previous cow",
+                    "Transplacental transmission before calving",
+                    "Respiratory droplets in the milking parlour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Environmental pathogens are acquired mainly from the surroundings."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 3",
+        "ilo": "Explain how environmental mastitis can be controlled; Illustrate the role of the dry period in control of environmental mastitis; Appraise how antimicrobial therapy is used in the prevention and treatment of mastitis, and discuss the impact on antimicrobial stewardship",
+        "quiz": [
+            {
+                "prompt": "Which management change is most likely to reduce environmental mastitis risk?",
+                "options": [
+                    "Improving bedding hygiene and keeping lying areas clean and dry",
+                    "Milking infected cows first",
+                    "Stopping all teat preparation before milking",
+                    "Reducing water availability in the yard"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Clean, dry bedding and good environmental hygiene are central to environmental mastitis control."
+            },
+            {
+                "prompt": "Which statement best explains the importance of antimicrobial stewardship in mastitis control?",
+                "options": [
+                    "Because treatment should be targeted and justified rather than used indiscriminately",
+                    "Because antimicrobials are never appropriate in mastitis",
+                    "Because stewardship means treating every cow with the same drug",
+                    "Because stewardship is only relevant to calf pneumonia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stewardship means using antimicrobials judiciously and only when clinically justified."
+            }
+        ]
+    },
+    {
+        "week": "Week 14",
+        "contentType": "Lecture",
+        "title": "Bovine Udder Health 3",
+        "ilo": "Recognise the clinical signs of toxic mastitis, identify the causal pathogen and appraise the approach to treatment",
+        "quiz": [
+            {
+                "prompt": "Which presentation is most consistent with toxic mastitis in a cow?",
+                "options": [
+                    "A severely ill cow with a hot abnormal quarter and systemic shock-like signs",
+                    "A cow with a normal appetite and only a silent heart murmur",
+                    "A cow with chronic weight loss but no udder changes",
+                    "A heifer with isolated lameness and no milk abnormalities"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Toxic mastitis causes both severe udder abnormalities and major systemic illness."
+            },
+            {
+                "prompt": "Which pathogen group is classically associated with toxic mastitis?",
+                "options": [
+                    "Coliforms such as Escherichia coli",
+                    "Liver flukes",
+                    "Dermatophytes",
+                    "Strongyle nematodes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Toxic mastitis is classically associated with coliform organisms such as E. coli."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain the typical pathological changes that occur during acute inflammation of the airways",
+        "quiz": [
+            {
+                "prompt": "Which change is typical of acute airway inflammation?",
+                "options": [
+                    "Hyperaemia, oedema, and neutrophilic exudation in the mucosa or lumen",
+                    "Marked fibrosis with permanent airway remodelling only",
+                    "Complete loss of all epithelial cells without inflammation",
+                    "Calcification of bronchial cartilage as the main lesion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Acute airway inflammation is characterised by vascular change, oedema, and inflammatory exudation."
+            },
+            {
+                "prompt": "Which statement best explains the increase in secretions during acute airway inflammation?",
+                "options": [
+                    "Inflammation stimulates mucus production and leakage of inflammatory fluid",
+                    "The airways stop responding to mediators during acute disease",
+                    "Secretions are produced only in chronic neoplasia",
+                    "Mucus production is unrelated to acute inflammation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Acute inflammation promotes both mucus secretion and inflammatory exudation."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain and recognise the types of airway secretions and exudates that occur during airway inflammation, and explain how and why these can change during the course of the disease",
+        "quiz": [
+            {
+                "prompt": "A thick, opaque, neutrophil-rich airway exudate is best described as:",
+                "options": [
+                    "Purulent",
+                    "Serous",
+                    "Fibrinless transudate",
+                    "Gas-filled"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Purulent exudate is typically rich in neutrophils and cellular debris."
+            },
+            {
+                "prompt": "Which statement best explains why airway secretions may change from serous to mucopurulent over time?",
+                "options": [
+                    "Progression of inflammation can increase mucus production and neutrophilic exudation",
+                    "Airway inflammation always becomes haemorrhagic first",
+                    "Secretions do not change once disease begins",
+                    "Only fungal disease produces visible exudate"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. As inflammation evolves, the cellular and mucus content of secretions often changes."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain the pathological changes that can occur in chronic inflammation of the airways and explain their functional significance",
+        "quiz": [
+            {
+                "prompt": "Which lesion is more typical of chronic rather than acute airway inflammation?",
+                "options": [
+                    "Mucosal hyperplasia with fibrosis and remodelling",
+                    "Transient vascular congestion alone",
+                    "A purely serous exudate with no tissue response",
+                    "A normal bronchial wall with no structural change"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chronic airway disease is associated with remodelling such as hyperplasia and fibrosis."
+            },
+            {
+                "prompt": "Which statement best explains the functional importance of chronic airway lesions?",
+                "options": [
+                    "They can narrow airways and impair airflow clearance over the long term",
+                    "They affect only radiographic appearance and not function",
+                    "They are always completely reversible within hours",
+                    "They improve gas exchange by thickening the airway wall"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chronic remodelling can impair airflow and mucociliary clearance."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain the features of nasopharyngeal polyps and bronchiectasis",
+        "quiz": [
+            {
+                "prompt": "Bronchiectasis is best described as:",
+                "options": [
+                    "Permanent abnormal dilation of bronchi",
+                    "Acute pleural collapse",
+                    "An inflammatory nodule confined to the larynx",
+                    "A normal consequence of exercise"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchiectasis is permanent pathological bronchial dilation."
+            },
+            {
+                "prompt": "Nasopharyngeal polyps most commonly cause which type of clinical problem?",
+                "options": [
+                    "Upper airway obstruction or discharge",
+                    "Primary myocardial hypertrophy",
+                    "Distal limb swelling",
+                    "Acute renal failure"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Nasopharyngeal polyps typically affect the upper airway and may cause discharge or obstruction."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain the meaning, causes and principle pathological features of guttural pouch empyema, and guttural pouch mycosis, in the horse; Be able to discuss examples of agents or conditions that can be a cause of (i) acute airway inflammation and/or (ii) chronic airway inflammation, emphasising those that are most common in various species",
+        "quiz": [
+            {
+                "prompt": "Guttural pouch empyema refers to:",
+                "options": [
+                    "Accumulation of purulent material within the guttural pouch",
+                    "A fungal mass confined to the trachea",
+                    "A congenital cardiac defect",
+                    "A chronic dental fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Empyema means pus within the guttural pouch."
+            },
+            {
+                "prompt": "Which statement best explains why guttural pouch mycosis is particularly dangerous in the horse?",
+                "options": [
+                    "Fungal invasion can erode major vessels and cause severe haemorrhage",
+                    "It always spreads to the distal limb first",
+                    "It causes only harmless mucosal pigmentation",
+                    "It is important only because it changes appetite"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Guttural pouch mycosis is dangerous because vessel erosion can lead to fatal haemorrhage."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Summarise the main types of neoplastic diseases that may occur in the airways",
+        "quiz": [
+            {
+                "prompt": "A primary tumour arising from respiratory epithelium is most likely to be classified as a:",
+                "options": [
+                    "Carcinoma",
+                    "Sarcoma of bone only",
+                    "Lymph node hyperplasia",
+                    "Myopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tumours arising from airway epithelium are typically carcinomas."
+            },
+            {
+                "prompt": "Which statement best explains the clinical significance of neoplastic airway lesions?",
+                "options": [
+                    "They can obstruct airflow, bleed, or predispose to secondary infection",
+                    "They are always incidental and non-obstructive",
+                    "They affect only the kidneys",
+                    "They cannot cause respiratory signs until after death"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Airway neoplasia can cause important local clinical effects, including obstruction and bleeding."
+            }
+        ]
+    }
+,
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the functional organisation of the extracranial part of the nervous system (The spinal cord and the peripheral nervous system)",
+        "quiz": [
+            {
+                "prompt": "Which structures are included in the extracranial nervous system?",
+                "options": [
+                    "The spinal cord and peripheral nerves",
+                    "The cerebrum and cerebellum only",
+                    "The thalamus and hypothalamus only",
+                    "Only the autonomic ganglia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The extracranial part here refers to the spinal cord together with the peripheral nervous system."
+            },
+            {
+                "prompt": "Which division belongs to the peripheral nervous system rather than the central nervous system?",
+                "options": [
+                    "Cranial and spinal nerves",
+                    "Cerebral cortex",
+                    "Cerebellar cortex",
+                    "Basal nuclei"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial and spinal nerves are peripheral structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the gross and microscopic features of the spinal cord",
+        "quiz": [
+            {
+                "prompt": "On cross-section, where is grey matter located in the spinal cord?",
+                "options": [
+                    "Centrally in an H- or butterfly-shaped core",
+                    "Only in the meninges",
+                    "Only around the dorsal roots",
+                    "As a thin outer cortical sheet"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Spinal grey matter is central, surrounded by white matter."
+            },
+            {
+                "prompt": "Which microscopic cell type forms myelin in the spinal cord white matter?",
+                "options": [
+                    "Oligodendrocytes",
+                    "Schwann cells",
+                    "Satellite cells",
+                    "Fibroblasts"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oligodendrocytes myelinate axons in the central nervous system."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the gross and microscopic features of the peripheral nerves.",
+        "quiz": [
+            {
+                "prompt": "Which connective tissue layer surrounds a fascicle within a peripheral nerve?",
+                "options": [
+                    "Perineurium",
+                    "Epineurium",
+                    "Endosteum",
+                    "Pia mater"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The perineurium encloses individual fascicles."
+            },
+            {
+                "prompt": "Which glial cell myelinates axons in peripheral nerves?",
+                "options": [
+                    "Schwann cell",
+                    "Oligodendrocyte",
+                    "Astrocyte",
+                    "Microglial cell"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Schwann cells are the myelinating cells of the peripheral nervous system."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe the formation of spinal nerves (type of fibres, relationship to vertebrae and discs, clinical implications).",
+        "quiz": [
+            {
+                "prompt": "A spinal nerve is formed by the union of which two roots?",
+                "options": [
+                    "A dorsal sensory root and a ventral motor root",
+                    "Two ventral motor roots",
+                    "Two dorsal sensory roots",
+                    "A sympathetic trunk and a dorsal root ganglion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Mixed spinal nerves are formed by dorsal sensory and ventral motor roots."
+            },
+            {
+                "prompt": "Why can intervertebral disc disease produce spinal nerve root signs?",
+                "options": [
+                    "Disc material can compress nerve roots near the intervertebral foramina",
+                    "Disc material destroys the cerebral cortex first",
+                    "Discs contain the cell bodies of lower motor neurons",
+                    "Spinal nerves travel only within synovial joints"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Nerve roots are closely related to discs and foramina, so compression can cause radicular pain or deficits."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Compare the location of white and grey matter between the brain and the spinal cord",
+        "quiz": [
+            {
+                "prompt": "Which statement correctly compares white and grey matter in brain and spinal cord?",
+                "options": [
+                    "Brain grey matter is mainly superficial, whereas spinal grey matter is mainly central",
+                    "Grey matter is superficial in both",
+                    "White matter is central in both",
+                    "The arrangement is identical in all regions"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The brain has an outer cortex of grey matter, while spinal grey matter is central."
+            },
+            {
+                "prompt": "Which structure is an example of central grey matter in the spinal cord?",
+                "options": [
+                    "The dorsal horn",
+                    "The dorsal funiculus",
+                    "The lateral white column",
+                    "The ventral root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal horn is part of spinal grey matter."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Define the terms ‘dermatomes’, ‘plexi’ and ‘ganglia’.",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches a dermatome?",
+                "options": [
+                    "An area of skin supplied by sensory fibres from one spinal nerve segment",
+                    "A bundle of motor neurons within the cerebral cortex",
+                    "A synovial compartment within a vertebral joint",
+                    "A group of muscle fibres innervated by one motor neuron"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A dermatome is the cutaneous sensory territory of a spinal segment."
+            },
+            {
+                "prompt": "Which statement about plexi and ganglia is correct?",
+                "options": [
+                    "A plexus is an interweaving network of nerves, whereas a ganglion is a cluster of neuronal cell bodies outside the CNS",
+                    "A plexus is a cluster of glial cells, whereas a ganglion is a spinal ligament",
+                    "A plexus is only sensory, whereas a ganglion is only motor",
+                    "Both terms refer to layers of meninges"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Nerve plexi are networks of nerves, and ganglia are peripheral collections of neuronal cell bodies."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "State the function of somatosensory and viscerosensory receptors; include baroreceptors and nociceptors.",
+        "quiz": [
+            {
+                "prompt": "Which receptor is responsible for detecting potentially damaging stimuli and generating pain sensation?",
+                "options": [
+                    "Nociceptor",
+                    "Baroreceptor",
+                    "Photoreceptor",
+                    "Osmoreceptor"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Nociceptors detect noxious mechanical, thermal, or chemical stimuli."
+            },
+            {
+                "prompt": "What do baroreceptors primarily monitor?",
+                "options": [
+                    "Stretch in vessel walls related to blood pressure",
+                    "Body position in space",
+                    "Blood oxygen content directly",
+                    "Skin temperature only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Baroreceptors detect stretch and help regulate cardiovascular reflexes."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Define the term ‘proprioception’",
+        "quiz": [
+            {
+                "prompt": "What is proprioception?",
+                "options": [
+                    "The sense of limb and body position and movement",
+                    "The conscious perception of pain only",
+                    "The process of swallowing",
+                    "The generation of muscle contraction at the neuromuscular junction"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Proprioception is the awareness of body position and movement."
+            },
+            {
+                "prompt": "Which structure contributes importantly to proprioceptive input?",
+                "options": [
+                    "Muscle spindles",
+                    "Hepatocytes",
+                    "Sebaceous glands",
+                    "Alveolar macrophages"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Muscle spindles are key proprioceptive receptors."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe how sensory information from the peripheral nerves is transmitted to the cerebral cortex along the ascending sensory pathways (tracts)",
+        "quiz": [
+            {
+                "prompt": "Ascending sensory tracts carry information in which direction?",
+                "options": [
+                    "From peripheral receptors toward the brain",
+                    "From the motor cortex to muscles",
+                    "From the cerebellum to the liver",
+                    "From spinal interneurons to tendons only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ascending tracts relay sensory information centrally."
+            },
+            {
+                "prompt": "Before conscious perception in the cerebral cortex, many sensory pathways relay through which structure?",
+                "options": [
+                    "Thalamus",
+                    "Adrenal medulla",
+                    "Mitral valve",
+                    "Caudate nucleus of the tail"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The thalamus is a major relay station for sensory information."
+            }
+        ]
+    }
+,
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the role of the basal ganglia in movement initiation",
+        "quiz": [
+            {
+                "prompt": "What is the main contribution of the basal ganglia to movement?",
+                "options": [
+                    "Selection and initiation of appropriate motor programmes",
+                    "Direct innervation of skeletal muscle fibres",
+                    "Production of cerebrospinal fluid",
+                    "Detection of skin pain stimuli"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The basal ganglia help select and initiate desired movements."
+            },
+            {
+                "prompt": "Dysfunction of the basal ganglia is most likely to affect which aspect of movement?",
+                "options": [
+                    "Starting and scaling voluntary movement",
+                    "Formation of red blood cells",
+                    "Pulmonary gas exchange",
+                    "Gastric acid secretion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Basal ganglia disorders classically impair movement initiation and control."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the role of cortical areas in the control of voluntary movement (don't need to know detail)",
+        "quiz": [
+            {
+                "prompt": "Which brain region is most directly associated with planning and initiating voluntary movement?",
+                "options": [
+                    "Motor cortex",
+                    "Occipital visual cortex",
+                    "Olfactory bulb only",
+                    "Choroid plexus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The motor cortex is central to voluntary motor planning and initiation."
+            },
+            {
+                "prompt": "Damage to motor cortical areas is most likely to impair:",
+                "options": [
+                    "Voluntary, purposeful movement",
+                    "Renal filtration",
+                    "Hepatic bile production",
+                    "Passive tendon elasticity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cortical motor areas are involved in the control of voluntary movement."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Outline the role of the cerebellum in calibrating motor actions",
+        "quiz": [
+            {
+                "prompt": "What is a principal role of the cerebellum in movement?",
+                "options": [
+                    "Coordinating and fine-tuning motor activity",
+                    "Generating primary sensory receptors",
+                    "Producing spinal nerve roots",
+                    "Storing bile"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The cerebellum calibrates movement for accuracy and smoothness."
+            },
+            {
+                "prompt": "A cerebellar lesion is most likely to cause:",
+                "options": [
+                    "Dysmetria and incoordination",
+                    "Complete lower motor neuron paralysis only",
+                    "Blindness due to retinal detachment",
+                    "Polycythaemia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cerebellar dysfunction typically causes dysmetria and incoordination."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Define the terms ‘upper motor neuron’ and ‘lower motor neuron’",
+        "quiz": [
+            {
+                "prompt": "Which statement correctly defines a lower motor neuron?",
+                "options": [
+                    "A neuron whose axon directly innervates skeletal muscle",
+                    "A neuron confined to the cerebral cortex with no peripheral connection",
+                    "A sensory neuron carrying pain to the thalamus",
+                    "A glial cell that myelinates peripheral nerves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lower motor neurons directly supply skeletal muscle."
+            },
+            {
+                "prompt": "An upper motor neuron primarily influences movement by:",
+                "options": [
+                    "Modulating lower motor neurons through descending pathways",
+                    "Forming the neuromuscular junction directly",
+                    "Acting as a sensory receptor in muscle",
+                    "Producing acetylcholine in the adrenal gland"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor neurons act through descending pathways that control LMNs."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Recognise that gait generation involves interaction between two motor systems: the upper motor neuron and the lower motor neuron",
+        "quiz": [
+            {
+                "prompt": "Why are both upper and lower motor neuron systems required for normal gait?",
+                "options": [
+                    "Upper motor neurons organise and modulate movement, while lower motor neurons execute it",
+                    "Both systems only carry sensory information",
+                    "Upper motor neurons move limbs, but lower motor neurons control only the heart",
+                    "Only lower motor neurons matter once an animal is standing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Normal gait depends on UMN control working through LMN output."
+            },
+            {
+                "prompt": "Loss of lower motor neuron function would most directly prevent gait because:",
+                "options": [
+                    "The final common pathway to skeletal muscle is interrupted",
+                    "Sensory receptors become overactive",
+                    "The cerebellum stops producing balance signals",
+                    "The thalamus cannot relay vision"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. LMNs are the final common pathway for voluntary movement."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe how motor signals are sent from the brain to the lower motor neurons along the descending motor pathways (tracts)",
+        "quiz": [
+            {
+                "prompt": "Descending motor tracts carry impulses from where to where?",
+                "options": [
+                    "From higher motor centres to lower motor neurons in the brainstem or spinal cord",
+                    "From muscle spindles to the cortex only",
+                    "From baroreceptors to the cerebellum",
+                    "From the spinal cord to the retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Descending tracts transmit motor commands from the brain to LMNs."
+            },
+            {
+                "prompt": "What is the clinical importance of a descending motor tract lesion?",
+                "options": [
+                    "It can produce upper motor neuron signs caudal to the lesion",
+                    "It causes only sensory loss with no motor effects",
+                    "It affects only the meninges",
+                    "It prevents cerebrospinal fluid production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lesions in descending pathways interrupt UMN influence and produce UMN deficits."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Recognise that there are three different types of ataxia: proprioceptive, vestibular, and cerebellar ataxiaand outline their typical appearance.",
+        "quiz": [
+            {
+                "prompt": "Which type of ataxia is most associated with head tilt and loss of balance?",
+                "options": [
+                    "Vestibular ataxia",
+                    "Cerebellar ataxia",
+                    "Proprioceptive ataxia",
+                    "Pain-related ataxia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vestibular ataxia often causes head tilt, leaning, and falling."
+            },
+            {
+                "prompt": "Which feature most strongly suggests cerebellar rather than proprioceptive ataxia?",
+                "options": [
+                    "Hypermetria",
+                    "Knuckling with delayed paw replacement",
+                    "Crossing limbs from loss of position sense",
+                    "Dragging nails from weakness alone"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypermetria is a classic cerebellar sign."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Define the term ‘paresis’",
+        "quiz": [
+            {
+                "prompt": "What does paresis mean?",
+                "options": [
+                    "Partial loss or weakness of voluntary movement",
+                    "Complete absence of movement",
+                    "Loss of pain perception only",
+                    "Increased muscle tone without weakness"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Paresis means weakness or incomplete paralysis."
+            },
+            {
+                "prompt": "Which term describes complete loss of voluntary movement rather than paresis?",
+                "options": [
+                    "Paralysis",
+                    "Ataxia",
+                    "Hyperaesthesia",
+                    "Proprioception"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Paralysis is complete loss of voluntary movement."
+            }
+        ]
+    }
+,
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Compare the clinical signs that are typically seen when there is a lesion in the upper motor neuron system to those that are seen when there is a lesion in the lower motor neuron system",
+        "quiz": [
+            {
+                "prompt": "Which combination is most typical of an upper motor neuron lesion?",
+                "options": [
+                    "Increased tone and normal to exaggerated spinal reflexes",
+                    "Marked muscle atrophy with reduced tone and reduced reflexes",
+                    "Flaccid paralysis with rapid neurogenic atrophy",
+                    "Pain only, with no motor changes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. UMN lesions tend to cause increased tone and preserved or exaggerated reflexes."
+            },
+            {
+                "prompt": "Which finding points more strongly to a lower motor neuron lesion than an upper motor neuron lesion?",
+                "options": [
+                    "Reduced spinal reflexes",
+                    "Spasticity",
+                    "Long-strided gait",
+                    "Normal muscle bulk early on"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. LMN lesions reduce or abolish reflexes."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Explain how spinal reflexes are elicited as a test of normal function during the neurological examination",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of testing a spinal reflex such as the patellar reflex?",
+                "options": [
+                    "To assess integrity of the reflex arc and relevant spinal cord segments",
+                    "To test conscious pain perception only",
+                    "To measure cardiac output",
+                    "To diagnose intracranial disease directly"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reflexes assess the arc involving receptor, sensory neuron, spinal cord segment, motor neuron, and muscle."
+            },
+            {
+                "prompt": "Which structure must be intact for a spinal reflex to be present?",
+                "options": [
+                    "The lower motor neuron within the reflex arc",
+                    "The visual cortex",
+                    "The cerebellar vermis",
+                    "The hypothalamus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reflexes depend on an intact LMN/reflex arc."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Explain how and why proprioception is tested during the neurological examination",
+        "quiz": [
+            {
+                "prompt": "Why is proprioception tested during a neurological examination?",
+                "options": [
+                    "To detect deficits in conscious limb position awareness and related pathways",
+                    "To measure hepatic function",
+                    "To estimate blood glucose directly",
+                    "To replace assessment of gait"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Proprioceptive testing helps identify sensory pathway dysfunction."
+            },
+            {
+                "prompt": "In a paw placement test, what does delayed correction most strongly suggest?",
+                "options": [
+                    "A proprioceptive deficit",
+                    "Primary cardiac arrhythmia",
+                    "Normal function",
+                    "A disorder of coagulation only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Delayed paw replacement suggests impaired proprioceptive pathways."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Explain how and why postural reactions are tested during the neurological examination and examine what it means if deficits are found; Assess the results of a neurological examination and localise the lesion to a functional area of the nervous system",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of testing postural reactions?",
+                "options": [
+                    "To assess integration of sensory and motor pathways needed for normal limb placement",
+                    "To measure renal concentrating ability",
+                    "To detect arrhythmias during exercise",
+                    "To replace cranial nerve examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Postural reactions assess integrated sensory and motor pathway function."
+            },
+            {
+                "prompt": "A postural reaction deficit in one limb helps most with:",
+                "options": [
+                    "Neurolocalisation of the lesion",
+                    "Identifying the exact histological diagnosis",
+                    "Confirming the animal's temperament",
+                    "Measuring endocrine status"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Postural deficits are used to help localise lesions within the nervous system."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "State the autonomic and somatic nerves that innervate the bladder and the proximal urethra",
+        "quiz": [
+            {
+                "prompt": "Which nerve provides parasympathetic innervation that promotes bladder contraction?",
+                "options": [
+                    "Pelvic nerve",
+                    "Pudendal nerve",
+                    "Radial nerve",
+                    "Femoral nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pelvic nerve provides parasympathetic input to the detrusor muscle."
+            },
+            {
+                "prompt": "Which nerve provides somatic control of the external urethral sphincter?",
+                "options": [
+                    "Pudendal nerve",
+                    "Pelvic nerve",
+                    "Hypoglossal nerve",
+                    "Phrenic nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pudendal nerve provides voluntary somatic control."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe the micturition reflex",
+        "quiz": [
+            {
+                "prompt": "What triggers the micturition reflex?",
+                "options": [
+                    "Bladder wall stretch detected during filling",
+                    "Decreased blood glucose",
+                    "Stimulation of cutaneous nociceptors",
+                    "Retinal exposure to light"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Filling stretches the bladder wall and initiates the reflex."
+            },
+            {
+                "prompt": "During normal micturition, which event occurs?",
+                "options": [
+                    "Detrusor contraction with relaxation of urethral outflow resistance",
+                    "Detrusor relaxation with sphincter contraction",
+                    "Simultaneous complete contraction of all sphincters and bladder",
+                    "Closure of the bladder neck without bladder contraction"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Effective urination requires detrusor contraction and reduced urethral resistance."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe how the cerebral cortex can override the micturition reflex and initiate voluntary control of micturition",
+        "quiz": [
+            {
+                "prompt": "What is the role of the cerebral cortex in micturition?",
+                "options": [
+                    "It allows voluntary suppression or initiation of urination",
+                    "It forms the bladder wall musculature",
+                    "It replaces the pelvic nerve reflex arc",
+                    "It directly produces urine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Higher centres can facilitate or inhibit the reflex to allow voluntary control."
+            },
+            {
+                "prompt": "Loss of cortical control over micturition would most directly impair:",
+                "options": [
+                    "Voluntary timing of urination",
+                    "Production of CSF",
+                    "Patellar reflexes",
+                    "Auditory function"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cortical control is important for voluntary timing and suppression of voiding."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe the innervation of the internal and external anal sphincters; Consider the ethics of keeping a paralysed dog, ensuring the views of the various stakeholders in this situation are taken into account",
+        "quiz": [
+            {
+                "prompt": "Which statement correctly compares the two anal sphincters?",
+                "options": [
+                    "The internal sphincter is smooth muscle with autonomic control, whereas the external sphincter is skeletal muscle with somatic control",
+                    "Both sphincters are skeletal muscle under voluntary control only",
+                    "Both sphincters are smooth muscle supplied only by sympathetic fibres",
+                    "The external sphincter has no nerve supply"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The internal sphincter is autonomic smooth muscle; the external sphincter is somatic skeletal muscle."
+            },
+            {
+                "prompt": "When discussing long-term care of a paralysed dog, which ethical approach is most appropriate?",
+                "options": [
+                    "Consider welfare, nursing burden, prognosis, owner capacity, and the animal's quality of life",
+                    "Ignore owner circumstances and discuss only the neurological lesion",
+                    "Base the decision only on whether the dog can still eat",
+                    "Assume treatment must continue regardless of welfare outcome"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ethical decision-making should include welfare, prognosis, practical care demands, and stakeholder views."
+            }
+        ]
+    }
+,
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe the breed pre-dispositions to intervertebral disc disease",
+        "quiz": [
+            {
+                "prompt": "Which breed type is classically predisposed to Hansen type I intervertebral disc disease?",
+                "options": [
+                    "Chondrodystrophic breeds such as Dachshunds",
+                    "Giant breeds with no chondrodystrophy",
+                    "Sighthounds only",
+                    "All breeds equally"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chondrodystrophic breeds are classically predisposed to early disc degeneration and extrusion."
+            },
+            {
+                "prompt": "Why is breed predisposition clinically useful in IVDD?",
+                "options": [
+                    "It helps weigh disc disease higher in the differential list for compatible cases",
+                    "It confirms the diagnosis without examination",
+                    "It rules out all other spinal diseases",
+                    "It predicts the exact disc affected every time"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Predisposition informs probability but does not replace examination and imaging."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Summarise the evidence for and against the use of corticosteroids in animal patients with acute spinal injury",
+        "quiz": [
+            {
+                "prompt": "What is a major concern with routine corticosteroid use in acute spinal injury patients?",
+                "options": [
+                    "Potential adverse effects without clear evidence of overall benefit",
+                    "They always worsen spinal stability mechanically",
+                    "They permanently block all nociception",
+                    "They prevent any diagnostic imaging from being performed"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The balance of evidence and adverse effects is a key issue in this debate."
+            },
+            {
+                "prompt": "When weighing corticosteroid use after acute spinal injury, the clinician should focus on:",
+                "options": [
+                    "Evidence for benefit, timing, and risk of complications",
+                    "Using them in every patient because they reduce all inflammation",
+                    "Ignoring adverse effects if the patient is painful",
+                    "Choosing them instead of neurological assessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Decisions should be evidence-based and account for risks as well as theoretical benefits."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Define the terms ‘neuropathic pain’‘hyperalgesia’ and ‘allodynia’",
+        "quiz": [
+            {
+                "prompt": "Which term describes pain caused by a lesion or disease affecting the somatosensory nervous system?",
+                "options": [
+                    "Neuropathic pain",
+                    "Allodynia",
+                    "Hyperalgesia",
+                    "Analgesia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Neuropathic pain arises from disease or damage within the somatosensory system."
+            },
+            {
+                "prompt": "Which statement correctly matches hyperalgesia and allodynia?",
+                "options": [
+                    "Hyperalgesia is an exaggerated response to a painful stimulus, whereas allodynia is pain evoked by a normally non-painful stimulus",
+                    "Hyperalgesia and allodynia both mean complete absence of pain",
+                    "Hyperalgesia is pain from light only, whereas allodynia is pain from tissue necrosis only",
+                    "Both terms refer only to emotional distress"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hyperalgesia amplifies pain; allodynia makes normally innocuous stimuli painful."
+            }
+        ]
+    },
+    {
+        "week": "Week 9",
+        "contentType": "CBL",
+        "title": "The Wobbly Dog",
+        "ilo": "Describe the ways in which acute pain may be quantified in cats, dogs and horses.",
+        "quiz": [
+            {
+                "prompt": "What is the best general approach to quantifying acute pain in veterinary patients?",
+                "options": [
+                    "Use validated species-appropriate pain scoring tools and repeat assessments over time",
+                    "Ask whether the patient vocalises and ignore the rest of the examination",
+                    "Measure pain using body temperature alone",
+                    "Assume pain is absent if the animal is quiet"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Acute pain should be scored using validated tools and reassessed repeatedly."
+            },
+            {
+                "prompt": "Why must pain assessment tools be species-appropriate?",
+                "options": [
+                    "Different species express pain differently, so scoring systems must fit those behaviours",
+                    "Pain physiology is completely absent in some species",
+                    "Only horses can be pain scored reliably",
+                    "The same facial expression scale is always interchangeable across all species"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Species differ in behaviour and pain expression, so assessment tools must reflect that."
+            }
+        ]
+    }
+]

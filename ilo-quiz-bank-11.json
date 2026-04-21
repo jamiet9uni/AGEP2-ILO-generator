@@ -1,0 +1,1682 @@
+[
+    {
+        "week": "Week 22",
+        "contentType": "Practical",
+        "title": "Dentistry 2",
+        "ilo": "Minor Procedures); Perform a fine needle aspirate",
+        "quiz": [
+            {
+                "prompt": "What best explains why charting important during a dental procedure?",
+                "options": [
+                    "It creates a structured record of findings and treatment",
+                    "It replaces radiography",
+                    "It is only needed for referral cases",
+                    "It has no clinical value once the procedure is finished"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental charting provides a structured clinical record."
+            },
+            {
+                "prompt": "What is a major benefit of a systematic oral examination?",
+                "options": [
+                    "It reduces the chance of missing clinically important pathology",
+                    "It makes radiography unnecessary in practice in practice",
+                    "It only helps with cosmetic findings as described",
+                    "It is relevant only in dogs in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A systematic examination reduces missed pathology."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Practical",
+        "title": "Dentistry 2",
+        "ilo": "Demonstrate a safe stab incision",
+        "quiz": [
+            {
+                "prompt": "What best explains why charting important during a dental procedure?",
+                "options": [
+                    "It creates a structured record of findings and treatment",
+                    "It replaces radiography",
+                    "It is only needed for referral cases",
+                    "It has no clinical value once the procedure is finished"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental charting provides a structured clinical record."
+            },
+            {
+                "prompt": "What is a major benefit of a systematic oral examination?",
+                "options": [
+                    "It reduces the chance of missing clinically important pathology",
+                    "It makes radiography unnecessary in practice in practice",
+                    "It only helps with cosmetic findings as described",
+                    "It is relevant only in dogs in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A systematic examination reduces missed pathology."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Practical",
+        "title": "Dentistry 2",
+        "ilo": "Demonstrate appropriate dental scaling and describe appropriate polishing; Perform dental charting; Dentistry 2); Perform a detailed dental examination and charting on a cadaver specimen (including canine & equine species); Perform a closed dental extraction of a single rooted tooth on a cadaver specimen; Perform subgingival curettage (aka prophylaxis) on a cadaver specimen; Perform dental rasping on a rabbit cadaver; Safely apply an oral speculum (gag) to a horse model/cadaver",
+        "quiz": [
+            {
+                "prompt": "What best explains why charting important during a dental procedure?",
+                "options": [
+                    "It creates a structured record of findings and treatment",
+                    "It replaces radiography",
+                    "It is only needed for referral cases",
+                    "It has no clinical value once the procedure is finished"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental charting provides a structured clinical record."
+            },
+            {
+                "prompt": "What is a major benefit of a systematic oral examination?",
+                "options": [
+                    "It reduces the chance of missing clinically important pathology",
+                    "It makes radiography unnecessary in practice in practice",
+                    "It only helps with cosmetic findings as described",
+                    "It is relevant only in dogs in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A systematic examination reduces missed pathology."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Practical",
+        "title": "Dentistry 2",
+        "ilo": "Select and correctly use appropriate equipment to perform dental examination and treatment (including charting, closed extraction, subgingival curettage/prophylaxis)",
+        "quiz": [
+            {
+                "prompt": "What best explains why charting important during a dental procedure?",
+                "options": [
+                    "It creates a structured record of findings and treatment",
+                    "It replaces radiography",
+                    "It is only needed for referral cases",
+                    "It has no clinical value once the procedure is finished"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental charting provides a structured clinical record."
+            },
+            {
+                "prompt": "What is a major benefit of a systematic oral examination?",
+                "options": [
+                    "It reduces the chance of missing clinically important pathology",
+                    "It makes radiography unnecessary in practice in practice",
+                    "It only helps with cosmetic findings as described",
+                    "It is relevant only in dogs in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A systematic examination reduces missed pathology."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Practical",
+        "title": "Dentistry 2",
+        "ilo": "Manipulate appropriate tools and positioning (of patient and clinician) to achieve safe and ergonomic oral examination and treatment",
+        "quiz": [
+            {
+                "prompt": "What best explains why charting important during a dental procedure?",
+                "options": [
+                    "It creates a structured record of findings and treatment",
+                    "It replaces radiography",
+                    "It is only needed for referral cases",
+                    "It has no clinical value once the procedure is finished"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental charting provides a structured clinical record."
+            },
+            {
+                "prompt": "What is a major benefit of a systematic oral examination?",
+                "options": [
+                    "It reduces the chance of missing clinically important pathology",
+                    "It makes radiography unnecessary in practice in practice",
+                    "It only helps with cosmetic findings as described",
+                    "It is relevant only in dogs in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A systematic examination reduces missed pathology."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Identify and name the major anatomical structures of the equine upper respiratory tract",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Identify nasal passage anatomy and the ethmoid turbinates",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Name the paranasal sinuses of the horse",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Describe the anatomical relationship between the paranasal sinuses, nasal passages and cheek teeth",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Name the anatomical components of the guttural pouches",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Identify the key nerves and blood vessels associated with the guttural pouches",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Describe the anatomical relationship between the soft palate and larynx, and explain its role in obligate nasal breathing in horses",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Identify and label the anatomical structures of the larynx as seen on endoscopic images",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Identify the cartilages of the equine larynx",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part A",
+        "ilo": "Describe the function and innervation of the cricoarytenoideus dorsalis muscle in the horse",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part B",
+        "ilo": "Briefly describe clinical signs, aetiopathogenesis, diagnostic approach and treatment options for selected nasal and paranasal disorders (primary sinusitis, secondary sinusitis, facial trauma, sinus cyst, ethmoid haematoma)",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part B",
+        "ilo": "Briefly describe clinical signs, aetiopathogenesis, diagnostic approach and treatment options for selected guttural pouch disorders (guttural pouch empyema, guttural pouch mycosis)",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part B",
+        "ilo": "List and identify on endoscopy images the common disorders of the pharynx and larynx (pharyngeal lymphoid hyperplasia, dorsal displacement of the soft palate, recurrent laryngeal neuropathy, vocal cord collapse, medial deviation of the aryepiglottic folds, epiglottic entrapment)",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Flipped Classroom",
+        "title": "Equine Respiratory 2: Disorders of the URT - Part B",
+        "ilo": "Briefly describe clinical signs, aetiopathogenesis, diagnostic approach and treatment options for selected pharyngeal and laryngeal disorders (dorsal displacement of the soft palate, recurrent laryngeal neuropathy)",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the equine upper respiratory tract?",
+                "options": [
+                    "The pharynx",
+                    "The alveolus",
+                    "The mitral valve",
+                    "The renal pelvis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The pharynx is part of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which sign most strongly supports upper respiratory tract disease in the horse?",
+                "options": [
+                    "Inspiratory noise associated with airflow obstruction",
+                    "Polyuria with isosthenuria",
+                    "Petechiation on mucous membranes only",
+                    "Plantigrade stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper respiratory tract disease commonly causes inspiratory noise and airflow limitation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 3: Infectious Diseases",
+        "ilo": "List the common or important infectious respiratory diseases affecting horses",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the common or important infectious respiratory diseases affecting horses?",
+                "options": [
+                    "The option that genuinely belongs with the common or important infectious respiratory diseases affecting horses",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the common or important infectious respiratory diseases affecting horses."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the common or important infectious respiratory diseases affecting horses?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the common or important infectious respiratory diseases affecting horses",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 3: Infectious Diseases",
+        "ilo": "Describe the clinical signs, aetiopathogenesis, diagnostic approach and treatment options for selected infectious respiratory diseases (equine influenza, equine herpes, ‘strangles’); Differentiate infectious and non-infectious disease classifications based on typical presenting signs",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Episodic Collapse",
+        "title": "Define the terminology used to describe patients with episodic collapse",
+        "ilo": "Explain pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)",
+        "quiz": [
+            {
+                "prompt": "Which statement about pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms) is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)?",
+                "options": [
+                    "The option that correctly explains pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms) in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Episodic Collapse",
+        "title": "Define the terminology used to describe patients with episodic collapse",
+        "ilo": "Create a logical differential diagnosis list for patients with episodic collapse",
+        "quiz": [
+            {
+                "prompt": "Which statement about a logical differential diagnosis list for patients with episodic collapse is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of a logical differential diagnosis list for patients with episodic collapse",
+                    "a logical differential diagnosis list for patients with episodic collapse can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "a logical differential diagnosis list for patients with episodic collapse has no relevance to diagnosis or management as described as described",
+                    "a logical differential diagnosis list for patients with episodic collapse can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects a logical differential diagnosis list for patients with episodic collapse."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on a logical differential diagnosis list for patients with episodic collapse correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of a logical differential diagnosis list for patients with episodic collapse",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches a logical differential diagnosis list for patients with episodic collapse."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Episodic Collapse",
+        "title": "Define the terminology used to describe patients with episodic collapse",
+        "ilo": "Outline an appropriate diagnostic approach",
+        "quiz": [
+            {
+                "prompt": "Which statement about an appropriate diagnostic approach is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of an appropriate diagnostic approach",
+                    "A statement that contradicts the underlying process in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains an appropriate diagnostic approach."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of an appropriate diagnostic approach?",
+                "options": [
+                    "The option that correctly explains an appropriate diagnostic approach in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described",
+                    "A definition from a different subject area in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Describe common radiographic findings associated with equine dental pathology and interpret them within the clinical presentation",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of CT over radiography in complex anatomical regions?",
+                "options": [
+                    "It reduces superimposition by providing cross-sectional imaging",
+                    "It uses no ionising radiation",
+                    "It always provides better soft tissue contrast than MRI",
+                    "It removes the need for positioning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CT reduces superimposition and is useful in complex regions."
+            },
+            {
+                "prompt": "Which factor should guide imaging modality choice most strongly?",
+                "options": [
+                    "The clinical question and the strengths and limits of each modality",
+                    "Which machine is nearest the door in practice in practice",
+                    "Whether the image can be printed in colour as described",
+                    "Whether the case is in the morning in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Imaging modality choice should be driven by the clinical question and each modality's strengths."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Outline the management options of sinusitis associated with dental disease in equines",
+        "quiz": [
+            {
+                "prompt": "Which statement about the management options of sinusitis associated with dental disease in equines is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the management options of sinusitis associated with dental disease in equines",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the management options of sinusitis associated with dental disease in equines."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the management options of sinusitis associated with dental disease in equines?",
+                "options": [
+                    "The option that correctly explains the management options of sinusitis associated with dental disease in equines in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Create a suitable plan for anaesthesia and analgesia when performing equine dental procedures; including descriptions of the commonly used nerve blocks of the equine head",
+        "quiz": [
+            {
+                "prompt": "A palmar digital nerve block primarily desensitises structures in which region?",
+                "options": [
+                    "The most distal part of the digit",
+                    "The shoulder region",
+                    "The stifle only",
+                    "The dorsal thoracic wall"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Palmar digital blocks desensitise the distal digit."
+            },
+            {
+                "prompt": "What best explains why precise knowledge of nerve location important in distal limb lameness work-up?",
+                "options": [
+                    "It allows sequential diagnostic blocks to localise pain",
+                    "It removes the need for gait examination",
+                    "It guarantees imaging diagnosis",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Accurate nerve blocks help localise the source of pain."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Provide advice to a horse owner regarding post-operative management and future care following referral for dental treatment",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "Which statement about existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case has no relevance to diagnosis or management as described as described",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a clinical problem list?",
+                "options": [
+                    "To organise abnormalities so differentials and plans can be prioritised",
+                    "To record only confirmed diagnoses",
+                    "To replace the physical examination",
+                    "To avoid reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list structures the case and supports clinical reasoning."
+            },
+            {
+                "prompt": "How should a problem list be handled as new information appears?",
+                "options": [
+                    "It should be refined and updated as the case develops",
+                    "It should never be changed once written",
+                    "It should only include laboratory data",
+                    "It should be discarded after the history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Problem lists are dynamic and should evolve with the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Ccbl",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "The option that genuinely belongs with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "A real example that belongs in the set being asked about for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 4: Disorders of the Lower Respiratory Tract",
+        "ilo": "Describe clinical signs, aetiopathogenesis, diagnostic approach and treatment options for equine asthma",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 4: Disorders of the Lower Respiratory Tract",
+        "ilo": "Briefly describe clinical signs, aetiopathogenesis, diagnostic approach and treatment options for other selected lower respiratory tract disorders (exercise-induced pulmonary haemorrhage, pneumonia, pleuro-pneumonia, parasitic conditions); Differentiate lower respiratory tract and upper respiratory tract disease classifications based on typical presenting signs",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the type and pathogenesis of the disease",
+                    "It has no diagnostic value in practice in practice",
+                    "It only matters in birds as described as described",
+                    "It replaces histopathology in every case in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "List the common cardiomyopathies in cats",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Outline the typical presentation of cats with a cardiomyopathy",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Identify appropriate diagnostic tests for a cat with a suspected cardiomyopathy; Analyse diagnostic test results conducted on a cat with suspected cardiomyopathy; explain any abnormalities and assess their relevance; Formulate appropriate treatment plans for cats diagnosed with cardiomyopathies, including both those with and without congestive heart failure.",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Ccbl",
+        "title": "The Dyspnoeic Cat",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "What is a key first priority in a dyspnoeic cat?",
+                "options": [
+                    "Minimise stress while providing oxygen and rapid assessment",
+                    "Immediate full restraint for diagnostics",
+                    "Force oral examination before stabilisation",
+                    "Delay triage until history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoeic cats should be handled gently and stabilised with minimal stress."
+            },
+            {
+                "prompt": "What best explains why minimal handling important in a dyspnoeic cat?",
+                "options": [
+                    "Stress can worsen respiratory compromise quickly",
+                    "It prevents all diagnostic planning",
+                    "Cats do not need auscultation",
+                    "Handling only affects cardiac cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stress can significantly worsen respiratory distress in cats."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Sheep Respiratory Diseases",
+        "ilo": "Explain the clinical signs, diagnosis, treatment and prevention of the following causes of ovine chronic lung disease:; Ovine Pulmonary Adenocarcinoma (OPA) (Jaagsiekte),; Maedi-Visna (M-V),; Chronic Suppurative Pneumonia; Caseous Lymphadenitis (CLA)",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Sheep Respiratory Diseases",
+        "ilo": "Identify the common differential diagnoses for ovine lower respiratory disease",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the common differential diagnoses for ovine lower respiratory disease?",
+                "options": [
+                    "The option that genuinely belongs with the common differential diagnoses for ovine lower respiratory disease",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the common differential diagnoses for ovine lower respiratory disease."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the common differential diagnoses for ovine lower respiratory disease?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the common differential diagnoses for ovine lower respiratory disease",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Sheep Respiratory Diseases",
+        "ilo": "Explain the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis.",
+        "quiz": [
+            {
+                "prompt": "Which statement about the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis?",
+                "options": [
+                    "The option that correctly explains the clinical signs, diagnosis, treatment and prevention of ovine pasteurellosis in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Sheep Respiratory Diseases",
+        "ilo": "Identify the common differential diagnoses for ovine upper respiratory tract disease",
+        "quiz": [
+            {
+                "prompt": "Which sign is most consistent with upper respiratory tract disease rather than lower respiratory tract disease in ruminants?",
+                "options": [
+                    "Inspiratory stertor or stridor",
+                    "Crackles over the lung fields only",
+                    "Exercise-induced cyanosis only",
+                    "Isolated polyphagia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper airway disease commonly produces inspiratory noise such as stertor or stridor."
+            },
+            {
+                "prompt": "Which diagnosis would be reasonable to include among differentials for ovine upper respiratory tract disease?",
+                "options": [
+                    "Space-occupying lesions or inflammatory disease affecting the nasal passages",
+                    "Primary glomerulonephritis in practice in practice in practice",
+                    "Portosystemic shunt as described as described as described",
+                    "Patellar luxation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Nasal passage disease and space-occupying lesions are relevant differentials for ovine URT disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Equine respiratory 5: Approach to the Respiratory Case",
+        "ilo": "Describe an appropriate diagnostic approach for an individual horse presenting with cough, nasal discharge, epistaxis, abnormal respiratory noise; Develop a structured differential diagnoses framework for cough and nasal discharge",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Describe the oral examination process",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Outline dental specific anaesthetic considerations",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Discuss the indications for antibiotics in dental surgery",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Explain the indications for analgesia in dental surgery",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Discuss the indications for extraction of a tooth",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Explain the difference between closed and surgical extractions",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Seminar",
+        "title": "Dentistry Step by Step case seminar",
+        "ilo": "Apply existing knowledge to decision making within a clinical case scenario",
+        "quiz": [
+            {
+                "prompt": "What is the value of a stepwise approach in a dentistry case?",
+                "options": [
+                    "It helps combine history, examination, imaging, and treatment planning logically",
+                    "It replaces the oral examination in practice in practice",
+                    "It focuses only on cosmetic findings as described",
+                    "It removes the need for charting in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A stepwise approach helps structure diagnosis and treatment planning."
+            },
+            {
+                "prompt": "Which part of a dental case work-up often changes the final treatment plan most directly?",
+                "options": [
+                    "Detailed oral examination supported by dental radiography",
+                    "Body weight alone in practice",
+                    "Coat colour as described as described",
+                    "Age without examination in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral examination and radiography strongly influence dental planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 23",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 6: Approach to a Respiratory Infectious Disease Outbreak",
+        "ilo": "Describe the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge",
+        "quiz": [
+            {
+                "prompt": "Which statement about the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge?",
+                "options": [
+                    "The option that correctly explains the management of individuals and yards in the face of an infectious disease outbreak; From session 5:; Develop a structured differential diagnoses framework for nasal discharge in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    }
+]

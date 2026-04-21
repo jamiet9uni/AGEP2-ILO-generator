@@ -1,0 +1,662 @@
+[
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Calf Problems: Pneumonia",
+        "ilo": "Summarise the major causes of bovine respiratory disease (BRD) in calve:; PI3; RSV; BHV-1/IBR; Mycoplasma spp; Pasteurella; Pasteurella; Mannheimia; Histophilus",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 6: Other Dental Conditions in Small Animals",
+        "ilo": "Describe the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma",
+        "quiz": [
+            {
+                "prompt": "Which statement about the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma?",
+                "options": [
+                    "The option that correctly explains the pathology, list the treatment options and apply decision making skills in a clinical scenario for each of the following dental conditions:; Missing teeth - Unerupted teeth and dentigerous cysts; ii) Caries; iii) Chronic Ulcerative Paradontal Stomatitis (CUPS) in dogs; iv) Odontogenic Tumours – in particular: Peripheral odontogenic fibroma (i.e. fibromatous epulis or ossifying epulis) and Acanthomatous ameloblastoma in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 3: How to Approach the Dyspnoeic Patient - Part B",
+        "ilo": "Recognise patients in respiratory distress and describe how to localise the likely problem",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with patients in respiratory distress and describe how to localise the likely problem?",
+                "options": [
+                    "The option that genuinely belongs with patients in respiratory distress and describe how to localise the problem",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with patients in respiratory distress and describe how to localise the likely problem."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for patients in respiratory distress and describe how to localise the likely problem?",
+                "options": [
+                    "A real example that belongs in the set being asked about for patients in respiratory distress and describe how to localise the problem",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 3: How to Approach the Dyspnoeic Patient - Part B",
+        "ilo": "Create a logical differential list for patients with dyspnoea",
+        "quiz": [
+            {
+                "prompt": "Which statement about a logical differential list for patients with dyspnoea is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of a logical differential list for patients with dyspnoea",
+                    "a logical differential list for patients with dyspnoea can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "a logical differential list for patients with dyspnoea has no relevance to diagnosis or management as described as described",
+                    "a logical differential list for patients with dyspnoea can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects a logical differential list for patients with dyspnoea."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on a logical differential list for patients with dyspnoea correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of a logical differential list for patients with dyspnoea",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches a logical differential list for patients with dyspnoea."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 3: How to Approach the Dyspnoeic Patient - Part B",
+        "ilo": "Outline an appropriate diagnostic approach for a patient with dyspnoea",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 3: How to Approach the Dyspnoeic Patient - Part B",
+        "ilo": "Describe appropriate management of patients presenting with common respiratory emergencies",
+        "quiz": [
+            {
+                "prompt": "Which statement about appropriate management of patients presenting with common respiratory emergencies is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of appropriate management of patients presenting with common respiratory emergencies",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains appropriate management of patients presenting with common respiratory emergencies."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of appropriate management of patients presenting with common respiratory emergencies?",
+                "options": [
+                    "The option that correctly explains appropriate management of patients presenting with common respiratory emergencies in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Upper Respiratory Tract Surgery",
+        "ilo": "To define the following pathological conditions and their surgical treatment:​; Brachycephalic Obstructive Airway syndrome (BOAS)​; Laryngeal collapse​; Laryngeal paralysis​; Tracheal collapse​; To provide the indications for temporary and permanent tracheostomies​; To provide a basic understanding of the following surgical techniques​; Alar fold excision​; Staphylectomy​; Laryngeal saccule excision​; Laryngoplasties​; Tracheal stenting (intra and extra luminal) ​; Temporary tracheostomy​; Permanent tracheostomy",
+        "quiz": [
+            {
+                "prompt": "What is the main reason to protect the airway during anaesthesia?",
+                "options": [
+                    "To maintain oxygen delivery and reduce the risk of airway obstruction or aspiration",
+                    "To increase the vaporiser setting automatically in practice in practice in practice",
+                    "To avoid all monitoring as described as described as described as described",
+                    "To replace patient positioning in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Airway protection is central to oxygenation and patient safety under anaesthesia."
+            },
+            {
+                "prompt": "After induction, what is a key sign that airway management should be reassessed urgently?",
+                "options": [
+                    "Poor chest movement with absent airflow",
+                    "Normal capnography and pink mucous membranes",
+                    "A stable heart rate only",
+                    "A warm ear pinna"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Poor airflow and inadequate chest movement suggest an airway problem that needs urgent reassessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Overview of the Lymphatic System",
+        "ilo": "Outline the organs involved in the lymphatic system and the main function of the lymphatic system; Relate knowledge of the hydrostatic and colloid osmotic pressures of the arterial and venous end of capillaries to the formation of lymph.",
+        "quiz": [
+            {
+                "prompt": "Which fluid type contains small solutes that readily distribute beyond the intravascular space?",
+                "options": [
+                    "Crystalloid",
+                    "Colloid",
+                    "Whole blood only",
+                    "Packed red cells"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Crystalloids distribute relatively freely through extracellular fluid compartments."
+            },
+            {
+                "prompt": "What is a common indication for hypertonic saline?",
+                "options": [
+                    "Rapid short-term plasma volume expansion in selected shock patients",
+                    "Routine maintenance in every patient",
+                    "Long-term sole therapy for dehydration at home",
+                    "Correction of hypernatraemia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypertonic saline is used for rapid intravascular expansion in selected cases."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Overview of the Lymphatic System",
+        "ilo": "Define the terms lymphatic vessels and lymph node.",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches the terms lymphatic vessels and lymph node?",
+                "options": [
+                    "A precise definition that distinguishes the terms lymphatic vessels and lymph node from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of the terms lymphatic vessels and lymph node."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining the terms lymphatic vessels and lymph node?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of the terms lymphatic vessels and lymph node",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Overview of the Lymphatic System",
+        "ilo": "Briefly explain the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology.",
+        "quiz": [
+            {
+                "prompt": "Which statement about the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology?",
+                "options": [
+                    "The option that correctly explains the gross anatomy and function of the lymphatics and a lymph node; Integrate knowledge of the lymphatics system to immunology and oncology in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Describe how to perform thoracocentesis​",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of thoracocentesis?",
+                "options": [
+                    "Remove air or fluid from the pleural space",
+                    "Sample alveolar surfactant directly in practice",
+                    "Repair diaphragmatic tears as described as described",
+                    "Assess cardiac electrical activity in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracocentesis is used to remove pleural air or fluid."
+            },
+            {
+                "prompt": "Thoracocentesis is most directly indicated in which condition?",
+                "options": [
+                    "Clinically significant pleural effusion or pneumothorax",
+                    "Uncomplicated rhinitis in practice",
+                    "Stable laryngeal paralysis as described",
+                    "Isolated tracheitis in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracocentesis is indicated for pleural space disease such as effusion or pneumothorax."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Describe how to select, place and manage a chest drain, including the recognition and management of associated complications​",
+        "quiz": [
+            {
+                "prompt": "What best explains would a chest drain be preferred over repeated thoracocentesis in some patients?",
+                "options": [
+                    "It allows ongoing evacuation and monitoring of pleural air or fluid",
+                    "It eliminates the need for asepsis in practice in practice",
+                    "It is used only for upper airway disease as described",
+                    "It prevents all analgesic requirements in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chest drains are useful when repeated drainage or monitoring is needed."
+            },
+            {
+                "prompt": "Which complication should be monitored for after chest drain placement?",
+                "options": [
+                    "Drain blockage or iatrogenic infection",
+                    "Immediate hyperthyroidism",
+                    "Loss of patellar stability",
+                    "Corneal ulceration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Drain malfunction and infection are recognised complications."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Compare and contrast lateral thoracotomy and sternotomy considering their indications and associated complications​",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of median sternotomy compared with a lateral thoracotomy?",
+                "options": [
+                    "Bilateral access to the thoracic cavity",
+                    "It avoids entering the thorax",
+                    "It is always less painful",
+                    "It removes the need for postoperative drainage"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Median sternotomy provides broad bilateral thoracic access."
+            },
+            {
+                "prompt": "A lateral thoracotomy is often preferred when:",
+                "options": [
+                    "A lesion is localised to one hemithorax",
+                    "The abdomen needs the main surgical approach",
+                    "The problem is limited to the oral cavity",
+                    "Only ECG monitoring is required"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lateral thoracotomy is commonly chosen for unilateral thoracic access."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Briefly describe the clinical signs, diagnosis and treatment of the following surgical thoracic conditions:; Diaphragmatic rupture​; Pyothorax​; Pericardial effusions​; Pulmonary neoplasia; Mediastinal mass​; Spontaneous pneumothorax​; Thoracic oesophageal FBs​; Peritoneo-pericardial diaphragmatic hernia (PPDH)",
+        "quiz": [
+            {
+                "prompt": "Which condition is a recognised indication for lower respiratory or thoracic surgery in small animals?",
+                "options": [
+                    "Pyothorax or spontaneous pneumothorax in selected cases",
+                    "Uncomplicated flea infestation in practice",
+                    "Stable chronic gingivitis only as described",
+                    "Isolated otitis externa in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracic surgery may be indicated for conditions such as pyothorax or spontaneous pneumothorax."
+            },
+            {
+                "prompt": "What best explains why postoperative monitoring especially important after thoracic surgery?",
+                "options": [
+                    "Respiratory compromise and pleural complications can develop rapidly",
+                    "Thoracic surgery has no specific postoperative risks",
+                    "It is only important if the incision is on the left side",
+                    "Pain assessment is unnecessary once extubated"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracic patients require close monitoring for respiratory and pleural complications."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Explain how to perform a methodical cardiac auscultation in the horse",
+        "quiz": [
+            {
+                "prompt": "What is the value of a methodical cardiac auscultation in the horse?",
+                "options": [
+                    "It helps identify rhythm abnormalities, murmurs, and the likely timing or location of lesions",
+                    "It replaces echocardiography in every case",
+                    "It diagnoses all arrhythmias without ECG",
+                    "It is only useful after exercise testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Careful auscultation helps characterise rhythm and murmurs and guides further work-up."
+            },
+            {
+                "prompt": "Which investigation is most useful when a murmur needs structural cardiac assessment?",
+                "options": [
+                    "Echocardiography",
+                    "Faecal flotation",
+                    "Otoscopy",
+                    "Schirmer tear testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Echocardiography is the main tool for structural assessment of murmurs."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Define the diagnostic techniques that can be used to further investigate cardiac function",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches the diagnostic techniques that can be used to further investigate cardiac function?",
+                "options": [
+                    "A precise definition that distinguishes the diagnostic techniques that can be used to further investigate cardiac function from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of the diagnostic techniques that can be used to further investigate cardiac function."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining the diagnostic techniques that can be used to further investigate cardiac function?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of the diagnostic techniques that can be used to further investigate cardiac function",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Describe clinical presentations of cardiac disorders in the horse",
+        "quiz": [
+            {
+                "prompt": "What is the value of a methodical cardiac auscultation in the horse?",
+                "options": [
+                    "It helps identify rhythm abnormalities, murmurs, and the likely timing or location of lesions",
+                    "It replaces echocardiography in every case",
+                    "It diagnoses all arrhythmias without ECG",
+                    "It is only useful after exercise testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Careful auscultation helps characterise rhythm and murmurs and guides further work-up."
+            },
+            {
+                "prompt": "Which investigation is most useful when a murmur needs structural cardiac assessment?",
+                "options": [
+                    "Echocardiography",
+                    "Faecal flotation",
+                    "Otoscopy",
+                    "Schirmer tear testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Echocardiography is the main tool for structural assessment of murmurs."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Identify the most likely cause(s) of a murmur from auscultation/description of auscultation findings",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the most likely cause(s) of a murmur from auscultation/description of auscultation findings?",
+                "options": [
+                    "The option that genuinely belongs with the most likely cause(s) of a murmur from auscultation/description of auscultation findings",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the most likely cause(s) of a murmur from auscultation/description of auscultation findings."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the most likely cause(s) of a murmur from auscultation/description of auscultation findings?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the most likely cause(s) of a murmur from auscultation/description of auscultation findings",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Recognise the likely significance of a murmur",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the likely significance of a murmur?",
+                "options": [
+                    "The option that genuinely belongs with the significance of a murmur",
+                    "An unrelated distractor from another topic in practice in practice",
+                    "A term that directly contradicts the ILO as described",
+                    "A choice with no subject relevance in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the likely significance of a murmur."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the likely significance of a murmur?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the significance of a murmur",
+                    "An example from a different subject area in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 1",
+        "ilo": "Define when additional diagnostic techniques should be employed in a horse with a murmur",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches when additional diagnostic techniques should be employed in a horse with a murmur?",
+                "options": [
+                    "A precise definition that distinguishes when additional diagnostic techniques should be employed in a horse with a murmur from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of when additional diagnostic techniques should be employed in a horse with a murmur."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining when additional diagnostic techniques should be employed in a horse with a murmur?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of when additional diagnostic techniques should be employed in a horse with a murmur",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 2",
+        "ilo": "Identify the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings?",
+                "options": [
+                    "The option that genuinely belongs with the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the most likely cause(s) of an arrhythmia from auscultation/description of auscultation findings",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Cardiology 2",
+        "ilo": "Define when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation?",
+                "options": [
+                    "A precise definition that distinguishes when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of when additional diagnostic techniques should be employed in a horse with an arrhythmia; Briefly list the treatment options for atrial fibrillation",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    }
+]

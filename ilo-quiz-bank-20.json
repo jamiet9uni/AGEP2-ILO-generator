@@ -1,0 +1,392 @@
+[
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe the mechanisms that enable the eye to adapt to differing environmental light levels",
+        "quiz": [
+            {
+                "prompt": "Which mechanism most directly reduces the amount of light entering the eye in bright conditions?",
+                "options": [
+                    "Pupillary constriction",
+                    "Corneal vascularisation",
+                    "Nasolacrimal drainage",
+                    "Lens luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Constriction of the pupil reduces incoming light."
+            },
+            {
+                "prompt": "Dark adaptation involves increased sensitivity primarily through changes in:",
+                "options": [
+                    "Photoreceptor function and retinal processing",
+                    "Eyelid thickness",
+                    "Orbital blood pressure only",
+                    "Vitreous humour colour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dark adaptation depends largely on retinal and photoreceptor changes."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe how a binocular image is formed.",
+        "quiz": [
+            {
+                "prompt": "A binocular image is formed when:",
+                "options": [
+                    "Visual input from both eyes is aligned and integrated in the brain",
+                    "One eye is closed during visual processing",
+                    "The pupil constricts maximally in both eyes",
+                    "The tapetum reflects light back through the retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Binocular vision depends on aligned input from both eyes being integrated centrally."
+            },
+            {
+                "prompt": "Which clinical problem can interfere with binocular image formation?",
+                "options": [
+                    "Strabismus",
+                    "Normal tear production",
+                    "A clear cornea",
+                    "A consensual light reflex"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Misalignment of the visual axes can impair binocular vision."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe the innervation of the motor, sensory, and autonomic structures in the eyes; For the main species groups (small animal, equine, farmed species), explain where and how to position animals for ophthalmic examination.",
+        "quiz": [
+            {
+                "prompt": "Which cranial nerve carries the sensory innervation of the cornea?",
+                "options": [
+                    "Trigeminal nerve",
+                    "Facial nerve",
+                    "Hypoglossal nerve",
+                    "Accessory nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Corneal sensation is carried mainly by the ophthalmic branch of the trigeminal nerve."
+            },
+            {
+                "prompt": "Which statement best explains why careful positioning is important during ophthalmic examination across species?",
+                "options": [
+                    "It improves safety and allows accurate observation of the eye without unnecessary stress",
+                    "It eliminates the need for a light source",
+                    "It determines whether the retina is tapetal",
+                    "It replaces restraint and handling skills"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good positioning supports both safe handling and accurate examination."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "List the basic equipment for performing a complete ophthalmic examination in general practice.",
+        "quiz": [
+            {
+                "prompt": "Which item is basic ophthalmic examination equipment in general practice?",
+                "options": [
+                    "Direct ophthalmoscope",
+                    "ECG machine only",
+                    "Bone saw",
+                    "Pulse lavage unit"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. An ophthalmoscope is part of standard ophthalmic examination equipment."
+            },
+            {
+                "prompt": "Which additional item is commonly needed for a complete ophthalmic work-up?",
+                "options": [
+                    "Fluorescein stain",
+                    "Urinary catheter",
+                    "Laryngoscope blade",
+                    "Surgical staple remover"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fluorescein staining is commonly used during ophthalmic examination."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Explain the function of the ophthalmoscope",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of an ophthalmoscope?",
+                "options": [
+                    "To visualise intraocular structures such as the fundus",
+                    "To measure intra-abdominal pressure",
+                    "To remove corneal foreign bodies",
+                    "To irrigate the nasolacrimal duct"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The ophthalmoscope is used to examine internal ocular structures."
+            },
+            {
+                "prompt": "Which statement best explains why the ophthalmoscope is useful in clinical practice?",
+                "options": [
+                    "It allows assessment of the retina, optic disc, and reflective fundic structures",
+                    "It measures tear production directly",
+                    "It provides definitive corneal cytology",
+                    "It replaces slit-lamp examination in all cases"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fundic assessment is a major clinical use of the ophthalmoscope."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Outline the examination techniques and tests used in a complete ophthalmic examination and explain their optimal order",
+        "quiz": [
+            {
+                "prompt": "Which principle is most important when ordering tests in an ophthalmic examination?",
+                "options": [
+                    "Perform least disruptive tests first before those that alter the ocular surface",
+                    "Apply fluorescein before observing baseline appearance",
+                    "Measure tear production after topical medication",
+                    "Always stain the cornea before examining the fundus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tests should be ordered so early steps do not interfere with later ones."
+            },
+            {
+                "prompt": "Which test is commonly performed early because later drops can affect the result?",
+                "options": [
+                    "Schirmer tear test",
+                    "Bacterial culture after antibiotic treatment",
+                    "Cardiac auscultation",
+                    "Abdominal ultrasonography"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tear testing is often performed early because topical agents can affect results."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Apply an understanding of the innervation of the eye to explain the clinical signs seen in Horner’s syndrome; Label a normal image of the canine and feline fundus",
+        "quiz": [
+            {
+                "prompt": "Which clinical sign is typical of Horner’s syndrome?",
+                "options": [
+                    "Miosis",
+                    "Exophthalmos",
+                    "Fixed mydriasis",
+                    "Absent menace response only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Horner’s syndrome commonly causes miosis, ptosis, enophthalmos, and third-eyelid protrusion."
+            },
+            {
+                "prompt": "Horner’s syndrome reflects disruption of which pathway?",
+                "options": [
+                    "Sympathetic innervation to the eye",
+                    "Parasympathetic innervation of the lacrimal gland only",
+                    "Purely sensory fibres from the cornea",
+                    "Motor fibres to the extraocular muscles only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Horner’s syndrome is due to interruption of the sympathetic pathway."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Explain why a non-pigmented ocular fundus can be a normal finding on examination; Briefly compare the normal healing processes of corneal epithelium and corneal stroma including reference to vascularisation, pigmentation and descemetocoeles",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why a non-pigmented fundus can be a normal finding in some animals?",
+                "options": [
+                    "Fundic pigmentation varies normally between individuals and species",
+                    "Loss of all tapetal tissue is always pathological",
+                    "It indicates immediate retinal detachment",
+                    "It occurs only after topical atropine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fundic pigmentation varies and a non-pigmented fundus can be normal."
+            },
+            {
+                "prompt": "Which statement correctly compares healing of corneal epithelium and stroma?",
+                "options": [
+                    "Epithelium heals faster, whereas stromal healing is slower and more prone to scarring and vascularisation",
+                    "Stroma heals faster than epithelium with less scarring",
+                    "Both layers heal identically and at the same speed",
+                    "Stromal ulcers never risk descemetocoele formation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Corneal epithelium heals relatively quickly; stromal healing is slower and more likely to scar."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe how to administer topical ocular medication",
+        "quiz": [
+            {
+                "prompt": "What is the correct aim when administering topical ocular medication?",
+                "options": [
+                    "Place the drop onto the ocular surface without contaminating the applicator tip",
+                    "Touch the cornea firmly with the bottle tip",
+                    "Deliver the medication into the nasolacrimal duct directly",
+                    "Apply the drop only to the eyelid skin"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The drop should be delivered cleanly onto the ocular surface while avoiding contamination."
+            },
+            {
+                "prompt": "Which statement best explains why contaminating the bottle tip is a problem during topical ocular treatment?",
+                "options": [
+                    "It can introduce infection and contaminate subsequent doses",
+                    "It improves corneal penetration",
+                    "It prevents blinking after treatment",
+                    "It is relevant only to systemic medication"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A contaminated bottle tip can spread infection and compromise treatment."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Compare the utility of cytological examination and bacterial culture and sensitivity in ophthalmology cases",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of ocular cytology over bacterial culture?",
+                "options": [
+                    "It can provide rapid information about inflammatory cells and visible organisms at the time of examination",
+                    "It always identifies the exact antimicrobial sensitivity profile",
+                    "It replaces the need for microscopy",
+                    "It can determine tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cytology gives rapid same-visit cellular information, whereas culture takes longer."
+            },
+            {
+                "prompt": "When is bacterial culture and sensitivity especially useful in an ophthalmology case?",
+                "options": [
+                    "When infection is suspected and targeted antimicrobial selection is needed",
+                    "When confirming the shape of the pupil",
+                    "When assessing menace response",
+                    "When measuring corneal thickness at the slit lamp"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Culture is useful when selecting antimicrobials for suspected infection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "State the appearance of a normal ocular cytology sample",
+        "quiz": [
+            {
+                "prompt": "A normal ocular cytology sample is most likely to contain:",
+                "options": [
+                    "Low cellularity with normal epithelial cells and minimal inflammatory cells",
+                    "Numerous degenerative neutrophils with intracellular bacteria",
+                    "Sheets of plasma cells and fungal hyphae",
+                    "Large numbers of eosinophils in every species"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Normal ocular cytology is usually low in inflammatory cells."
+            },
+            {
+                "prompt": "Which finding would be abnormal rather than expected in a normal ocular cytology sample?",
+                "options": [
+                    "Many intracellular bacteria",
+                    "Occasional superficial epithelial cells",
+                    "Low overall cellularity",
+                    "Minimal background debris"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Numerous intracellular bacteria are not a normal cytology finding."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe the appearance of neutrophils, bacteria, lymphocytes, plasma cells and eosinophils in order to be able to identify them on an ocular cytology sample; Briefly outline the mechanism of action and the spectrum of activity of chloramphenicol; Briefly outline the mechanism of action and spectrum of activity of fusidic acid; Briefly outline the mechanism of action and spectrum of activity of ofloxacin.",
+        "quiz": [
+            {
+                "prompt": "Which cell type is identified cytologically by a segmented nucleus and granular cytoplasm typical of acute inflammation?",
+                "options": [
+                    "Neutrophil",
+                    "Plasma cell",
+                    "Fibroblast",
+                    "Rod photoreceptor"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Neutrophils are the classic acute inflammatory cell on cytology."
+            },
+            {
+                "prompt": "Which topical antimicrobial acts by inhibiting bacterial DNA gyrase?",
+                "options": [
+                    "Ofloxacin",
+                    "Fusidic acid",
+                    "Chloramphenicol via peptidoglycan cross-linking",
+                    "Procaine penicillin applied topically"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ofloxacin is a fluoroquinolone that inhibits bacterial DNA gyrase."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "State that anaesthesia in small mammals carries a higher risk than in dogs and cats",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why anaesthesia in small mammals often carries higher risk than in dogs and cats?",
+                "options": [
+                    "They are prone to rapid heat loss, stress, and fast physiological deterioration",
+                    "Their airways are always easier to secure",
+                    "They do not require monitoring",
+                    "They metabolise all anaesthetics more slowly"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Small mammals can deteriorate rapidly and require careful anaesthetic planning and monitoring."
+            },
+            {
+                "prompt": "Which peri-anaesthetic problem is particularly important in small mammal patients?",
+                "options": [
+                    "Hypothermia",
+                    "Digital dermatitis",
+                    "Abomasal displacement",
+                    "Mitral valve degeneration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypothermia is a major anaesthetic risk in small mammals."
+            }
+        ]
+    }
+]

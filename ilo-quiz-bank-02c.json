@@ -1,0 +1,152 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Introduction to Notifiable Diseases",
+        "ilo": "Explain the concept of notifiable diseases.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Introduction to Notifiable Diseases",
+        "ilo": "Explain the legal basis of notifiable diseases.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Introduction to Notifiable Diseases",
+        "ilo": "Summarise the general measures to be undertaken for control of notifiable diseases.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Introduction to Notifiable Diseases",
+        "ilo": "List the diseases are caused by bacillus; Be able to describe the treatment of Anthrax infection in line with statutory regulations.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Introduction to Notifiable Diseases",
+        "ilo": "Describe how not to get infected yourself",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    }
+]

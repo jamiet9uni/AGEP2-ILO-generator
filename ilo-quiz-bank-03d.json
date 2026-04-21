@@ -1,0 +1,782 @@
+[
+    {
+        "week": "Week 6",
+        "contentType": "Flipped Classroom",
+        "title": "Self-directed wound dressings you'll see in practice",
+        "ilo": "Suggest appropriate choices (including topical treatments, primary, secondary, and tertiary layers) for wound dressings, based on wound type, species and stage of healing; Design a care plan for a wound, encountered and managed in a first opinion practice, using commonly available materials",
+        "quiz": [
+            {
+                "prompt": "When choosing a wound dressing, which factor matters most first?",
+                "options": [
+                    "The wound type and stage of healing",
+                    "The owner's favourite colour",
+                    "Whether the bandage matches the lead",
+                    "The species name alone"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dressing choice should be driven by wound assessment and healing stage."
+            },
+            {
+                "prompt": "What is the role of the tertiary layer in a bandage?",
+                "options": [
+                    "To secure and protect the dressing system",
+                    "To donate epithelial cells",
+                    "To provide lavage directly to the wound bed",
+                    "To replace debridement"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The tertiary layer protects and holds the deeper layers in place."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Antemortem inspection",
+        "ilo": "Recognise and explain that there are legislative requirements for antemortem inspection, and that failure to follow these has the potential to lead to increased waste; Be able to explain the roles and responsibilities, especially the role of the veterinarian",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Antemortem inspection",
+        "ilo": "Be able to list the six purposes of antemortem inspection and summarise each",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Diagnostics - Elisa & Pcr",
+        "title": "Match a test with its target; explain which tests detect a pathogen and which detect a response to a pathogen.",
+        "ilo": "Explain the advantages and disadvantages of using different classes of diagnostic test â€“ DNA/antibody/biochemically based â€“ to detect disease.",
+        "quiz": [
+            {
+                "prompt": "Which type of diagnostic test most directly detects the pathogen itself?",
+                "options": [
+                    "PCR or other direct pathogen detection tests",
+                    "Serology for host antibodies only",
+                    "Biochemistry profile only",
+                    "Haematocrit only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. PCR and related methods can directly detect pathogen nucleic acid."
+            },
+            {
+                "prompt": "What is a major limitation of antibody-based tests?",
+                "options": [
+                    "They may reflect exposure or host response rather than current pathogen presence",
+                    "They cannot ever be used clinically",
+                    "They only work in birds",
+                    "They directly quantify every pathogen load"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Serology often measures host response rather than direct pathogen detection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Practical",
+        "title": "Neuroanatomy 2",
+        "ilo": "List, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios.",
+        "quiz": [
+            {
+                "prompt": "Which statement about list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios",
+                    "list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios has no relevance to diagnosis or management as described as described",
+                    "list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches list, and briefly describe, the neuroglia of the CNS. â€¢ Apply knowledge of normal brain anatomy to pathological brain anatomy. â€¢ Apply anatomy knowledge to clinical scenarios."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Trematodes (fluke)",
+        "ilo": "Describe the life cycle of the liver fluke Fasciola hepatica; Relate the causes of disease in the definitive host to the parasite life cycle and its relationship with host tissues.",
+        "quiz": [
+            {
+                "prompt": "Which intermediate host is essential in the life cycle of Fasciola hepatica?",
+                "options": [
+                    "A mud snail",
+                    "A flea",
+                    "A tick",
+                    "A mosquito"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fasciola hepatica requires a mud snail as an intermediate host."
+            },
+            {
+                "prompt": "Which site is primarily affected during migration of immature Fasciola hepatica in the definitive host?",
+                "options": [
+                    "The liver parenchyma",
+                    "The myocardium",
+                    "The brainstem",
+                    "The distal nephron"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Immature flukes migrate through the liver parenchyma."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Trematodes (fluke)",
+        "ilo": "Explain how the epidemiology of liver fluke in the UK is affected by pasture factors and seasonal variation in climate",
+        "quiz": [
+            {
+                "prompt": "Which intermediate host is essential in the life cycle of Fasciola hepatica?",
+                "options": [
+                    "A mud snail",
+                    "A flea",
+                    "A tick",
+                    "A mosquito"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fasciola hepatica requires a mud snail as an intermediate host."
+            },
+            {
+                "prompt": "Which site is primarily affected during migration of immature Fasciola hepatica in the definitive host?",
+                "options": [
+                    "The liver parenchyma",
+                    "The myocardium",
+                    "The brainstem",
+                    "The distal nephron"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Immature flukes migrate through the liver parenchyma."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Flipped Classroom",
+        "title": "Sterilisation",
+        "ilo": "Define the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method?",
+                "options": [
+                    "A precise definition that distinguishes the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of the keys terms (sterilisation, disinfection) etc as to how they work and what is killed by each method",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Practical",
+        "title": "Anaesthesia 1",
+        "ilo": "Correctly label the components of an anaesthetic machine; Prepare and check an anaesthetic machine for use; Calculate a drug dosage and prepare the drug for injection.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Practical",
+        "title": "Anaesthesia 1",
+        "ilo": "Identify breathing systems (to include circle, Bain, Tpiece, and lack); Attach breathing system to anaesthetic machine.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Practical",
+        "title": "Anaesthesia 1",
+        "ilo": "Describe and demonstrate how to check each breathing system before use.",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of checking a breathing system before use?",
+                "options": [
+                    "To detect leaks, obstructions, or valve problems before the patient is connected",
+                    "To warm the theatre",
+                    "To reduce the need for monitoring",
+                    "To sterilise the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Functional checks are essential before patient connection."
+            },
+            {
+                "prompt": "Which problem could a failed breathing system check directly miss?",
+                "options": [
+                    "A leak causing inadequate ventilation or anaesthetic delivery",
+                    "The patient's blood group",
+                    "The owner's consent form",
+                    "The surgical diagnosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Circuit problems can rapidly become dangerous during anaesthesia."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Flipped Classroom",
+        "title": "Parasitology: Trematodes and Cestodes Problem Solving Session",
+        "ilo": "Recognise key life cycle stages of the major platyhelminth (fluke and tapeworm) species discussed in lectures; Match pictures or specimens of platyhelminth species covered in the element to labelled diagrams of their life cycles; Organise pictures or specimens of platyhelminth species covered in the element into their relevant higher level taxonomic groups.",
+        "quiz": [
+            {
+                "prompt": "Which group contains the tapeworms?",
+                "options": [
+                    "Cestodes",
+                    "Trematodes",
+                    "Nematodes",
+                    "Arthropods"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tapeworms belong to the cestodes."
+            },
+            {
+                "prompt": "Which feature is typical of trematodes such as flukes?",
+                "options": [
+                    "A leaf-like body form in many species",
+                    "Segmented proglottids",
+                    "A chitinous exoskeleton",
+                    "Jointed limbs"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Many trematodes have a leaf-like body form."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Correctly apply directional terms of the eye.",
+        "quiz": [
+            {
+                "prompt": "Which directional term correctly describes a structure nearer the nose?",
+                "options": [
+                    "Medial",
+                    "Lateral",
+                    "Dorsal",
+                    "Caudal"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Medial means nearer the midline or nose in this context."
+            },
+            {
+                "prompt": "Which directional term correctly describes a structure farther from the midline of the eye?",
+                "options": [
+                    "Lateral",
+                    "Medial",
+                    "Rostral",
+                    "Deep"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lateral describes a structure farther from the midline."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Briefly describe the structure and function of the outer, middle and inner layers of the eye (e.g. fibrous coat, vascular coat, and internal coat).",
+        "quiz": [
+            {
+                "prompt": "Which layer of the eye includes the retina?",
+                "options": [
+                    "The internal coat",
+                    "The fibrous coat",
+                    "The conjunctival coat",
+                    "The orbital fascia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The retina forms the internal neural coat of the eye."
+            },
+            {
+                "prompt": "What is the main role of the vascular coat (uvea)?",
+                "options": [
+                    "To provide blood supply and contribute to functions such as aqueous production and pupil control",
+                    "To form the corneal epithelium",
+                    "To attach the optic nerve externally",
+                    "To drain tears into the nose"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The uvea is vascular and functionally important in nutrition and ocular physiology."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe the structure and function of the anterior and posterior chambers of the eye.",
+        "quiz": [
+            {
+                "prompt": "The anterior chamber lies between which structures?",
+                "options": [
+                    "The cornea and iris",
+                    "The retina and choroid",
+                    "The lens and vitreous body",
+                    "The sclera and optic nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The anterior chamber is between cornea and iris."
+            },
+            {
+                "prompt": "Which fluid fills the anterior and posterior chambers?",
+                "options": [
+                    "Aqueous humour",
+                    "Vitreous humour",
+                    "Lymph",
+                    "Cerebrospinal fluid"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Aqueous humour fills the anterior segment chambers."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe the maintenance of intraocular pressure.",
+        "quiz": [
+            {
+                "prompt": "Intraocular pressure is mainly maintained by the balance between production and drainage of what fluid?",
+                "options": [
+                    "Aqueous humour",
+                    "Tears",
+                    "Vitreous humour",
+                    "Blood plasma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. IOP depends largely on aqueous humour dynamics."
+            },
+            {
+                "prompt": "Reduced aqueous outflow most directly risks causing:",
+                "options": [
+                    "Raised intraocular pressure and glaucoma",
+                    "Entropion",
+                    "Retinal detachment from trauma only",
+                    "Keratoconjunctivitis sicca"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Impaired outflow elevates IOP and can lead to glaucoma."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe the cellular structure of the retina.",
+        "quiz": [
+            {
+                "prompt": "Which retinal cells are the primary photoreceptors?",
+                "options": [
+                    "Rods and cones",
+                    "Keratinocytes and melanocytes",
+                    "Neutrophils and macrophages",
+                    "Fibroblasts and chondrocytes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rods and cones are the retina's photoreceptors."
+            },
+            {
+                "prompt": "What is a key functional difference between rods and cones?",
+                "options": [
+                    "Rods are more important for dim light vision, cones for acuity and colour",
+                    "Cones detect pressure, rods detect sound",
+                    "Rods only exist in birds",
+                    "Cones only occur in the cornea"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rods support scotopic vision, cones support acuity and colour vision."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe the structure and function of the lens.",
+        "quiz": [
+            {
+                "prompt": "What is the main optical role of the lens?",
+                "options": [
+                    "To focus light onto the retina",
+                    "To produce tears",
+                    "To drain aqueous humour",
+                    "To detect sound waves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The lens helps focus incoming light on the retina."
+            },
+            {
+                "prompt": "Lens transparency is most important because the lens must:",
+                "options": [
+                    "Transmit and refract light without scattering it excessively",
+                    "Generate retinal pigment",
+                    "Anchor the extraocular muscles",
+                    "Produce CSF"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Transparency is essential for a clear visual axis."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe the structure and importance of the tear film.",
+        "quiz": [
+            {
+                "prompt": "Which layer of the tear film is produced primarily by meibomian glands?",
+                "options": [
+                    "The lipid layer",
+                    "The aqueous layer",
+                    "The retinal layer",
+                    "The uveal layer"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Meibomian glands produce the lipid layer of the tear film."
+            },
+            {
+                "prompt": "What is one major function of the tear film?",
+                "options": [
+                    "Lubrication and protection of the corneal surface",
+                    "Control of cardiac rhythm",
+                    "Activation of neutrophils",
+                    "Concentration of urine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The tear film lubricates and protects the ocular surface."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "State the location, action and innervation of the extrinsic muscles of the eye.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of the extraocular muscles?",
+                "options": [
+                    "To move the globe and position the eyes",
+                    "To produce aqueous humour",
+                    "To form the lens capsule",
+                    "To transmit visual signals from the retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Extraocular muscles control globe movement and alignment."
+            },
+            {
+                "prompt": "Which cranial nerves innervate the extraocular muscles?",
+                "options": [
+                    "III, IV and VI primarily",
+                    "I, II and VIII",
+                    "V, VII and IX only",
+                    "X, XI and XII only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oculomotor, trochlear, and abducens nerves innervate the extraocular muscles."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Special Senses 1",
+        "ilo": "Describe and explain how the eye controls pupil diameter in relation to the pupillary light reflex.",
+        "quiz": [
+            {
+                "prompt": "Which parasympathetic response occurs during a normal pupillary light reflex?",
+                "options": [
+                    "Constriction of the pupil",
+                    "Dilation of the pupil",
+                    "Loss of blink reflex",
+                    "Retinal detachment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The normal parasympathetic response is pupillary constriction."
+            },
+            {
+                "prompt": "Which cranial nerve carries the efferent parasympathetic pathway for pupillary constriction?",
+                "options": [
+                    "Oculomotor nerve (CN III)",
+                    "Optic nerve (CN II)",
+                    "Facial nerve (CN VII)",
+                    "Vestibulocochlear nerve (CN VIII)"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CN III carries the efferent parasympathetic pathway to the pupil."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "The Complement System",
+        "ilo": "Missing ILOâ€™s",
+        "quiz": [
+            {
+                "prompt": "Which best describes the main role of the complement system?",
+                "options": [
+                    "It is an innate immune cascade that promotes opsonisation, inflammation, and cell lysis",
+                    "It is a tendon repair pathway",
+                    "It is the main visual pathway in the retina",
+                    "It only regulates glucose"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Complement is a core innate immune defence system."
+            },
+            {
+                "prompt": "Which outcome is a classic effect of complement activation?",
+                "options": [
+                    "Enhanced opsonisation of pathogens",
+                    "Formation of myelin",
+                    "Synthesis of collagen in wounds",
+                    "Production of bile acids"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Complement activation promotes opsonisation and other antimicrobial effects."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Neuroanatomy 2 Q&A",
+        "ilo": "Apply knowledge of normal brain anatomy to pathological brain anatomy.",
+        "quiz": [
+            {
+                "prompt": "Which statement about knowledge of normal brain anatomy to pathological brain anatomy is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of knowledge of normal brain anatomy to pathological brain anatomy",
+                    "knowledge of normal brain anatomy to pathological brain anatomy can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "knowledge of normal brain anatomy to pathological brain anatomy has no relevance to diagnosis or management as described as described",
+                    "knowledge of normal brain anatomy to pathological brain anatomy can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects knowledge of normal brain anatomy to pathological brain anatomy."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on knowledge of normal brain anatomy to pathological brain anatomy correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of knowledge of normal brain anatomy to pathological brain anatomy",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches knowledge of normal brain anatomy to pathological brain anatomy."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Neuroanatomy 2 Q&A",
+        "ilo": "Apply anatomy knowledge to clinical scenarios.",
+        "quiz": [
+            {
+                "prompt": "Which statement about anatomy knowledge to clinical scenarios is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of anatomy knowledge to clinical scenarios",
+                    "anatomy knowledge to clinical scenarios can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "anatomy knowledge to clinical scenarios has no relevance to diagnosis or management as described as described",
+                    "anatomy knowledge to clinical scenarios can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects anatomy knowledge to clinical scenarios."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on anatomy knowledge to clinical scenarios correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of anatomy knowledge to clinical scenarios",
+                    "Memorise an unrelated list from another system in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches anatomy knowledge to clinical scenarios."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Hazard Analysis and Critical Control Points",
+        "ilo": "Understand how improving food safety and quality can improve peopleâ€™s health; Understand the principles of food safety control",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of a critical control point in HACCP?",
+                "options": [
+                    "A step where control can prevent, eliminate, or reduce a food-safety hazard",
+                    "A point where product pricing is reviewed",
+                    "A stage where all microbiology testing stops",
+                    "A point that applies only after retail sale"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A critical control point is a step where hazard control is essential."
+            },
+            {
+                "prompt": "Which is a biological hazard in food production?",
+                "options": [
+                    "Salmonella contamination",
+                    "Metal fragments",
+                    "Cleaning chemical residue",
+                    "Damaged packaging only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Salmonella is a biological hazard."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Hazard Analysis and Critical Control Points",
+        "ilo": "Identify biological, physical and chemical hazards in food, including allergens; Understand and apply the 7 Principles of HACCP particularly as they relate to food safety at all stages of the food chain; Understand the design of a HACCP plan for any production system; Understand the importance of validation and verification of the HACCP plan; Understand how climate change will affect food chain vulnerability and their controls.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of a critical control point in HACCP?",
+                "options": [
+                    "A step where control can prevent, eliminate, or reduce a food-safety hazard",
+                    "A point where product pricing is reviewed",
+                    "A stage where all microbiology testing stops",
+                    "A point that applies only after retail sale"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A critical control point is a step where hazard control is essential."
+            },
+            {
+                "prompt": "Which is a biological hazard in food production?",
+                "options": [
+                    "Salmonella contamination",
+                    "Metal fragments",
+                    "Cleaning chemical residue",
+                    "Damaged packaging only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Salmonella is a biological hazard."
+            }
+        ]
+    }
+]

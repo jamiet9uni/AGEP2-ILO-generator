@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGEP Year 2 ILO Randomiser</title>
+  <style>
+    :root{--bg:#f5efe3;--card:rgba(255,250,242,.92);--card2:#fffdf8;--ink:#1f2a1f;--muted:#566255;--line:rgba(31,42,31,.12);--green:#1f5c4a;--green2:#144438;--clay:#b1653c;--shadow:0 22px 60px rgba(78,66,37,.18);--r:24px;--display:"Georgia","Times New Roman",serif;--ui:"Segoe UI",sans-serif}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:var(--ui);color:var(--ink);background:radial-gradient(circle at 10% 8%,rgba(177,101,60,.13),transparent 22%),radial-gradient(circle at 85% 12%,rgba(31,92,74,.14),transparent 18%),linear-gradient(180deg,#f8f4eb 0%,var(--bg) 60%,#efe3d0 100%)}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(rgba(31,42,31,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(31,42,31,.025) 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(180deg,rgba(0,0,0,.32),transparent 72%)}
+    .page{width:min(1280px,calc(100vw - 30px));margin:0 auto;padding:28px 0 44px}
+    .workspace{display:grid;grid-template-columns:1.18fr .92fr;gap:24px;align-items:start}.main-column,.side-column{display:grid;gap:24px;align-content:start}
+    .panel,.card,.sidebar,.list-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);backdrop-filter:blur(12px)}
+    .panel{padding:30px;position:relative;overflow:hidden}.panel:after{content:"";position:absolute;right:-90px;top:-70px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(31,92,74,.15),transparent 70%)}
+    h1{margin:0;font:700 clamp(2.6rem,5vw,4.6rem)/.9 var(--display);letter-spacing:-.05em;max-width:6ch;word-break:break-word}.hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,280px);gap:24px;align-items:center}.hero-copy{min-width:0;padding-right:8px}
+    .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:999px;background:rgba(31,92,74,.08);color:var(--green2);font-size:.93rem}
+    .progress{margin-top:18px}.progress-head{display:flex;justify-content:space-between;gap:14px;color:var(--muted);font-size:.95rem;margin-bottom:9px}.track{height:16px;border-radius:999px;background:rgba(31,92,74,.09);border:1px solid rgba(31,92,74,.1);overflow:hidden}.fill{height:100%;width:0;background:linear-gradient(90deg,var(--clay),var(--green));transition:width .24s ease}
+    .big-random{position:relative;min-width:260px;min-height:174px;border-radius:28px;border:none;background:linear-gradient(135deg,var(--green) 0%,#286d57 100%);color:#fff;cursor:pointer;box-shadow:0 18px 40px rgba(31,92,74,.24);overflow:hidden}.big-random strong{display:block;font-size:1.45rem;letter-spacing:.01em}.big-random span{display:block;margin-top:8px;color:rgba(255,255,255,.82)}
+    .big-random:before,.big-random:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.1)}.big-random:before{width:170px;height:170px;right:-46px;top:-54px}.big-random:after{width:110px;height:110px;left:-28px;bottom:-34px}
+    .big-random.shuffle{animation:shuffle .62s ease}.big-random.shuffle strong{animation:throb .62s ease}.detail-card.shuffle{animation:cardflash .62s ease}
+    @keyframes shuffle{0%{transform:rotate(0) scale(1)}18%{transform:rotate(-2deg) scale(1.02)}40%{transform:rotate(2deg) scale(1.03)}70%{transform:rotate(-1deg)}100%{transform:rotate(0) scale(1)}} @keyframes throb{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}} @keyframes cardflash{0%{transform:translateY(0)}35%{transform:translateY(6px) scale(.995)}100%{transform:translateY(0) scale(1)}}
+    .sidebar,.list-panel{padding:22px;display:grid;gap:14px;align-content:start}.list-panel{gap:18px;min-height:620px}.caps{margin:0;font-size:.88rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}.label{display:grid;gap:8px;font-size:.92rem;color:var(--muted)}
+    input,textarea,button,.link-btn{width:100%;border-radius:14px;border:1px solid rgba(31,42,31,.12);font:inherit} input,textarea{padding:12px 14px;background:rgba(255,255,255,.78);color:var(--ink)} textarea{min-height:92px;resize:vertical}
+    .toggle{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:16px;border:1px solid rgba(31,42,31,.08);background:rgba(255,255,255,.54)} .toggle input{width:auto;margin:0;accent-color:var(--green)}
+    .btn-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.filter-group{display:grid;gap:8px}.filter-head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap}.filter-actions{display:flex;gap:8px;flex-wrap:wrap}.filter-mini{width:auto;padding:8px 11px;border-radius:999px;background:#e1e6df;color:var(--green2);border:1px solid rgba(31,92,74,.17)}.filter-help{margin:0;color:var(--muted);font-size:.82rem;line-height:1.45}.chip-list{display:flex;flex-wrap:wrap;gap:8px}
+    .filter-chip{width:auto;padding:8px 12px;border-radius:999px;background:rgba(31,92,74,.08);color:var(--green2);border:1px solid rgba(31,92,74,.12)}.filter-chip.off{background:#efe6da;color:#8a5a3c;border-color:rgba(177,101,60,.2);opacity:.76;text-decoration:line-through}
+    button,.link-btn{padding:13px 14px;border:none;background:var(--green);color:#fff;cursor:pointer;text-align:center;text-decoration:none;transition:transform .16s ease,opacity .16s ease,background .16s ease}button:hover:not(:disabled),.link-btn:hover{transform:translateY(-1px)} button.secondary,.link-btn.secondary{background:#e1e6df;color:var(--green2);border:1px solid rgba(31,92,74,.17)} button.warn{background:#d2a086} button:disabled{opacity:.55;cursor:not-allowed;transform:none}
+    .status{margin:0;min-height:1.2em;color:var(--muted);font-size:.88rem}.seed-help{margin:-4px 0 0;color:var(--muted);font-size:.88rem;line-height:1.55}
+    .card{min-height:620px;padding:28px}.eyebrow{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}.tag{display:inline-flex;align-items:center;padding:7px 11px;border-radius:999px;background:rgba(177,101,60,.08);color:var(--clay);font-size:.85rem}
+    .session-title{margin:0 0 10px;font:700 clamp(1.9rem,3vw,2.8rem)/1 var(--display)} .ilo{margin:0 0 22px;font-size:1.28rem;line-height:1.55}
+    .quiz-wrap{display:grid;gap:16px}.quiz-card,.exam-item{padding:18px;background:var(--card2);border:1px solid rgba(31,42,31,.1);border-radius:20px}.quiz-card h3,.exam-item h3{margin:0 0 12px;font-size:.92rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}.exam-item h3{font-size:1rem;letter-spacing:.04em;color:var(--ink)} .quiz-q{margin:0 0 14px;line-height:1.55}
+    .options{display:grid;gap:10px}.opt{padding:13px 14px;border-radius:14px;background:#f4f0e7;color:var(--ink);border:1px solid rgba(31,42,31,.09);text-align:left}.opt.correct{background:rgba(31,92,74,.12);border-color:rgba(31,92,74,.3)} .opt.wrong{background:rgba(177,101,60,.12);border-color:rgba(177,101,60,.28)}
+    .feedback{margin:12px 0 0;padding:12px 14px;border-radius:14px;background:rgba(31,92,74,.06);color:var(--muted)} .feedback.bad{background:rgba(177,101,60,.08);color:#88553a}.link-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:22px}
+    .section{display:grid;gap:10px;min-height:0}.section-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.meta{margin:0;color:var(--muted);font-size:.9rem}.results{display:grid;gap:10px;max-height:300px;overflow:auto;padding-right:4px}
+    .pool-item{width:100%;text-align:left;padding:14px;border-radius:18px;background:#edf0e8;color:var(--ink);border:1px solid rgba(31,92,74,.22);cursor:pointer}.pool-item.active{background:rgba(31,92,74,.1)} .pool-item.completed{background:#f4e9e0;border-color:rgba(177,101,60,.18)} .pool-item strong,.pool-item span{display:block;color:inherit}.pool-item strong{font-size:.98rem;margin-bottom:5px;line-height:1.35}.pool-item span{font-size:.88rem;color:var(--muted);line-height:1.45}
+    .exam-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:20px}.exam-list{display:grid;gap:16px}.info-toggle{width:auto;padding:9px 12px;border-radius:12px;background:#e1e6df;color:var(--green2);border:1px solid rgba(31,92,74,.17);margin-bottom:12px}.exam-item details{margin-bottom:12px}.exam-item summary{list-style:none;cursor:pointer}.exam-item summary::-webkit-details-marker{display:none}.exam-meta{display:grid;gap:8px;padding:12px 14px;border-radius:14px;background:rgba(31,92,74,.06);color:var(--muted);font-size:.92rem;line-height:1.5}
+    .empty{padding:18px;border-radius:16px;background:rgba(177,101,60,.08);color:#7d4b2f;line-height:1.55}.modal-backdrop{position:fixed;inset:0;background:rgba(20,24,20,.42);display:none;align-items:center;justify-content:center;padding:18px;z-index:30}.modal-backdrop.show{display:flex}.modal{width:min(520px,100%);padding:24px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.modal h3{margin:0 0 8px;font:700 1.7rem/1 var(--display)} .modal p{margin:0 0 16px;color:var(--muted);line-height:1.55}.slider-row{display:grid;gap:10px;margin-bottom:18px}.slider-row output{font-size:2rem;font-weight:700;color:var(--green2)}.slider-row input[type=range]{padding:0;background:transparent;border:none}
+    @media (max-width:1080px){.workspace{grid-template-columns:1fr}.hero-row{grid-template-columns:1fr}.hero-copy{padding-right:0}.big-random{min-height:132px}.results{max-height:320px}.card,.sidebar,.list-panel{min-height:unset}} @media (max-width:700px){.page{width:min(100vw - 18px,1280px);padding-top:18px}.btn-grid,.link-row{grid-template-columns:1fr}.panel,.card,.sidebar,.list-panel{border-radius:22px}.panel,.card{padding:22px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="workspace">
+      <div class="main-column">
+        <section class="panel">
+          <div class="hero-row">
+            <div class="hero-copy">
+              <h1>AGEP Year 2 ILO Randomiser</h1>
+              <div class="stats">
+                <div class="pill" id="total-count">Loading...</div>
+                <div class="pill" id="pool-count">Pool pending</div>
+                <div class="pill" id="cycle-count">Cycle pending</div>
+              </div>
+            </div>
+            <button class="big-random" id="random-button" type="button"><strong>Randomise ILO</strong><span>Pull the next prompt</span></button>
+          </div>
+          <div class="progress"><div class="progress-head"><span id="progress-text">Progress pending</span><span id="progress-percent">0%</span></div><div class="track"><div class="fill" id="progress-fill"></div></div></div>
+        </section>
+        <article class="card detail-card" id="detail-card"><div class="empty">Loading ILO data...</div></article>
+      </div>
+      <div class="side-column">
+        <aside class="sidebar">
+          <p class="caps">Filters & Session</p>
+          <div class="filter-group">
+            <div class="filter-head"><label class="label">Block</label><div class="filter-actions"><button id="block-whitelist-all" class="filter-mini" type="button">Whitelist all</button><button id="block-blacklist-all" class="filter-mini" type="button">Blacklist all</button></div></div>
+            <div class="chip-list" id="block-filter-list"></div>
+          </div>
+          <div class="filter-group">
+            <div class="filter-head"><label class="label">Week</label><div class="filter-actions"><button id="week-whitelist-all" class="filter-mini" type="button">Whitelist all</button><button id="week-blacklist-all" class="filter-mini" type="button">Blacklist all</button></div></div>
+            <div class="chip-list" id="week-filter-list"></div>
+          </div>
+          <div class="filter-group">
+            <div class="filter-head"><label class="label">Content Type</label><div class="filter-actions"><button id="type-whitelist-all" class="filter-mini" type="button">Whitelist all</button><button id="type-blacklist-all" class="filter-mini" type="button">Blacklist all</button></div></div>
+            <div class="chip-list" id="type-filter-list"></div>
+            <p class="filter-help">All values start included. Click a chip to exclude it, then click again to include it.</p>
+          </div>
+          <label class="label">Search<input id="search-filter" type="search" placeholder="Search title or ILO text"></label>
+          <label class="toggle"><input id="allow-repeats-toggle" type="checkbox"><span>Allow repeats in random mode</span></label>
+          <div class="btn-grid">
+            <button id="generate-exam-button" type="button">Generate Exam</button>
+            <button id="clear-button" class="secondary" type="button">Clear Filters</button>
+            <button id="reset-cycle-button" class="secondary" type="button">Reset Unseen Pool</button>
+            <button id="reset-completed-button" class="warn" type="button">Reset Completed</button>
+            <button id="copy-seed-button" class="secondary" type="button">Copy Current Seed</button>
+          </div>
+          <label class="label">Seed<textarea id="seed-input" spellcheck="false" placeholder="Paste a saved seed here"></textarea></label>
+          <p class="seed-help">The seed is a save code for this revision session. Copy it before you close the page, then paste it back later and press <strong>Apply Seed</strong> to restore your completed ILOs, unseen pool, quiz progress, filters, and current card.</p>
+          <button id="apply-seed-button" type="button">Apply Seed</button>
+          <p class="status" id="seed-status"></p>
+        </aside>
+        <aside class="list-panel">
+          <section class="section"><div class="section-head"><p class="caps">Current Pool</p><p class="meta" id="results-meta">Preparing results...</p></div><div class="results" id="results-list"></div></section>
+          <section class="section"><div class="section-head"><p class="caps">Completed Pool</p><p class="meta" id="completed-meta">Preparing completed list...</p></div><div class="results" id="completed-list"></div></section>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div class="modal-backdrop" id="exam-modal"><div class="modal"><h3>Generate Exam</h3><p>Choose how many questions to build from the current filtered pool.</p><div class="slider-row"><output id="exam-count-output">10</output><input id="exam-count-slider" type="range" min="1" max="50" value="10"></div><div class="btn-grid"><button id="exam-confirm-button" type="button">Build Exam</button><button id="exam-cancel-button" class="secondary" type="button">Cancel</button></div></div></div>
+  <script src="ilos-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

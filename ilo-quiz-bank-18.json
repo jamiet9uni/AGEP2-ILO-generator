@@ -1,0 +1,302 @@
+[
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Summarise the difference between an experimental hypothesis, the statistical null hypotheses, and non-hypothesis driven experiments.",
+        "quiz": [
+            {
+                "prompt": "What does the statistical null hypothesis usually state?",
+                "options": [
+                    "That there is no true difference or association in the population being tested",
+                    "That the experimental hypothesis has already been proven",
+                    "That every study must find a positive result",
+                    "That descriptive studies are invalid"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The null hypothesis usually states that there is no real effect or association."
+            },
+            {
+                "prompt": "How does a non-hypothesis-driven experiment differ from a hypothesis-testing experiment?",
+                "options": [
+                    "It may be exploratory or descriptive rather than designed around testing a pre-specified prediction",
+                    "It cannot collect data",
+                    "It is never scientifically useful",
+                    "It avoids all statistical analysis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Some studies are exploratory and do not begin with a single formal hypothesis."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Explain why an experiment needs to take unbiased, random or pseudo-random (stratified) samples from one or more populations.",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why random or stratified sampling is used in study design?",
+                "options": [
+                    "To reduce bias and improve how well the sample represents the population",
+                    "To guarantee a significant p value",
+                    "To make blinding unnecessary",
+                    "To remove all biological variation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good sampling reduces selection bias and improves representativeness."
+            },
+            {
+                "prompt": "What is the main risk of strongly biased sampling?",
+                "options": [
+                    "The results may not reflect the wider population accurately",
+                    "The study becomes automatically randomised",
+                    "The standard deviation becomes zero",
+                    "The animals are easier to examine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Biased sampling threatens the validity and generalisability of the findings."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Summarise why multiple outcome variables affects the probability values returned from statistical tests.",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why testing many outcome variables increases the risk of false-positive findings?",
+                "options": [
+                    "Multiple testing increases the chance of finding a significant result by chance alone",
+                    "Each extra variable reduces type I error automatically",
+                    "P values become unrelated to probability",
+                    "It affects only descriptive statistics and not inference"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Multiple comparisons increase the chance of spurious significant results."
+            },
+            {
+                "prompt": "What is often needed when many statistical tests are performed in one study?",
+                "options": [
+                    "Consideration of multiple-comparison adjustment or careful interpretation",
+                    "Ignoring all p values",
+                    "Replacing summary statistics with case anecdotes",
+                    "Using only non-parametric tests"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Multiple testing needs careful interpretation and sometimes adjustment."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "State when to use non-parametric tests. Explain when the chi-squared test should be used",
+        "quiz": [
+            {
+                "prompt": "When is a non-parametric test often preferred over a parametric test?",
+                "options": [
+                    "When the data are ordinal or do not meet normality assumptions",
+                    "When the data are perfectly normally distributed",
+                    "Only when sample size is over one thousand",
+                    "Only for categorical count data"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Non-parametric tests are often used for ordinal or non-normally distributed data."
+            },
+            {
+                "prompt": "A chi-squared test is mainly used to assess:",
+                "options": [
+                    "Association between categorical variables",
+                    "Difference between two means of paired normal data",
+                    "Linear regression slope in continuous data",
+                    "Agreement between repeated measurements on a scale"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chi-squared tests are used for categorical frequency data."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Explain when the Mann-Whitney test should be used Explain when you would perform regression analysis of normally distributed data",
+        "quiz": [
+            {
+                "prompt": "The Mann-Whitney test is commonly used to compare:",
+                "options": [
+                    "Two independent groups when the outcome is ordinal or non-normally distributed",
+                    "More than three matched groups with repeated measures",
+                    "Two paired normal measurements in the same animal",
+                    "Categorical frequencies in a contingency table"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Mann-Whitney is commonly used for two independent groups with ordinal or non-normal data."
+            },
+            {
+                "prompt": "When is regression analysis especially appropriate in normally distributed data?",
+                "options": [
+                    "When assessing the relationship between continuous variables",
+                    "When counting categories in a frequency table only",
+                    "When data contain no measurable variation",
+                    "When the aim is simply to list raw observations"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Regression is used to model relationships between continuous variables."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Explain why summary statistics, error and confidence intervals are important for readers to understand data",
+        "quiz": [
+            {
+                "prompt": "What do confidence intervals help a reader understand?",
+                "options": [
+                    "The precision and plausible range of an estimated effect",
+                    "Whether a study has ethical approval",
+                    "The exact cause of biological variation",
+                    "The raw data from every individual animal"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confidence intervals help readers judge estimate precision and uncertainty."
+            },
+            {
+                "prompt": "Which statement best explains why summary statistics are important in scientific papers?",
+                "options": [
+                    "They provide an interpretable overview of central tendency and variation",
+                    "They replace the need for any figures or tables",
+                    "They make sample size irrelevant",
+                    "They can be used only for normally distributed data"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Summary statistics help readers understand the data at a glance."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Recognise what critical errors might be made in study design.",
+        "quiz": [
+            {
+                "prompt": "Which issue is a critical study-design error?",
+                "options": [
+                    "Selection bias caused by sampling only one unrepresentative subgroup",
+                    "Reporting the sample size clearly",
+                    "Using a defined outcome measure",
+                    "Describing inclusion criteria before the study starts"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Selection bias is a serious design problem because it undermines validity."
+            },
+            {
+                "prompt": "Which statement best explains why a poorly defined outcome measure is a design problem?",
+                "options": [
+                    "It makes the results harder to interpret and reproduce",
+                    "It automatically increases statistical power",
+                    "It removes the need for randomisation",
+                    "It affects only the abstract and not the study itself"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Clear outcomes are necessary for valid, interpretable studies."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Summarise why bias makes a difference in research.",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why bias is a problem in clinical research?",
+                "options": [
+                    "It can systematically distort the results away from the truth",
+                    "It always increases precision",
+                    "It affects only very large studies",
+                    "It is the same as random error"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bias introduces systematic error and can mislead interpretation."
+            },
+            {
+                "prompt": "Which of the following best describes bias rather than random variation?",
+                "options": [
+                    "A consistent skew introduced by the way animals were selected or assessed",
+                    "Unpredictable scatter around a true value",
+                    "Variation caused by biological diversity alone",
+                    "A larger sample size than expected"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bias is systematic, whereas random error is not."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Name the pathogen causing digital dermatitis and describe its characteristics (i.e. anaerobic vs. aerobic, gram positive vs. gram negative)",
+        "quiz": [
+            {
+                "prompt": "Digital dermatitis in cattle is strongly associated with bacteria of which genus?",
+                "options": [
+                    "Treponema",
+                    "Mycobacterium",
+                    "Brucella",
+                    "Clostridium"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Digital dermatitis is strongly associated with Treponema species."
+            },
+            {
+                "prompt": "The bacteria linked to bovine digital dermatitis are best described as:",
+                "options": [
+                    "Gram-negative anaerobic spirochaetes",
+                    "Gram-positive aerobic cocci",
+                    "Acid-fast aerobic rods",
+                    "Yeasts with branching hyphae"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Treponemes are spirochaetes and are commonly described as anaerobic Gram-negative organisms."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Summarise how antimicrobial usage can be minimised in farm animal practice including by substituting antimicrobials for alternative products where these are efficacious",
+        "quiz": [
+            {
+                "prompt": "Which strategy best supports antimicrobial stewardship in farm animal practice?",
+                "options": [
+                    "Prevent disease and use targeted treatment rather than routine blanket antimicrobial use",
+                    "Treat every lame cow with antimicrobials immediately",
+                    "Use the broadest-spectrum drug for every lesion",
+                    "Avoid culture and diagnosis when possible"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Stewardship focuses on prevention, justification, and targeted antimicrobial use."
+            },
+            {
+                "prompt": "Which statement best explains why non-antimicrobial alternatives may be preferred when they are effective?",
+                "options": [
+                    "They can manage disease while reducing selective pressure for antimicrobial resistance",
+                    "They always work better than antimicrobials in every condition",
+                    "They remove the need for diagnosis",
+                    "They have no relevance to responsible prescribing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Effective alternatives can help reduce unnecessary antimicrobial exposure."
+            }
+        ]
+    }
+]

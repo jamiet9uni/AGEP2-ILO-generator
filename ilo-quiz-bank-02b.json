@@ -1,0 +1,212 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "Flipped Classroom",
+        "title": "Haematology: Approach to Leukogram Changes Part B",
+        "ilo": "Interpret clinicopathology findings in cases of leukopenia and leukocytosis",
+        "quiz": [
+            {
+                "prompt": "What investigation is especially useful after identifying leukopenia or leukocytosis on an automated count?",
+                "options": [
+                    "Blood smear review",
+                    "Urine protein:creatinine ratio",
+                    "Thoracic ultrasound only",
+                    "ACTH stimulation testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Blood smear review is an important next step when evaluating leukogram abnormalities."
+            },
+            {
+                "prompt": "A left shift on the leukogram most strongly suggests:",
+                "options": [
+                    "Increased neutrophil demand associated with inflammation",
+                    "Regenerative anaemia",
+                    "Primary thrombocytopenia",
+                    "A normal feline leukogram"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A left shift indicates increased neutrophil demand and release of immature cells."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Flipped Classroom",
+        "title": "Haematology: Approach to Leukogram Changes Part B",
+        "ilo": "Outline an appropriate diagnostic approach for leukopenia and leukocytosis",
+        "quiz": [
+            {
+                "prompt": "What investigation is especially useful after identifying leukopenia or leukocytosis on an automated count?",
+                "options": [
+                    "Blood smear review",
+                    "Urine protein:creatinine ratio",
+                    "Thoracic ultrasound only",
+                    "ACTH stimulation testing"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Blood smear review is an important next step when evaluating leukogram abnormalities."
+            },
+            {
+                "prompt": "A left shift on the leukogram most strongly suggests:",
+                "options": [
+                    "Increased neutrophil demand associated with inflammation",
+                    "Regenerative anaemia",
+                    "Primary thrombocytopenia",
+                    "A normal feline leukogram"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A left shift indicates increased neutrophil demand and release of immature cells."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Anaesthesia: What Equipment do we need for anaesthesia? anaesthetic machines",
+        "ilo": "Identify and explain the function of different components of the anaesthetic machine including; cylinder yolk, pressure gauge, pressure regulator, flowmeter, vaporizer, non-return pressure relief safety valve, oxygen flush, common gas outlet, and oxygen supply failure alarm.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Anaesthesia: What Equipment do we need for anaesthesia? anaesthetic machines",
+        "ilo": "Describe the features of oxygen cylinders (including appropriate storage and handling) and other sources of oxygen that can be used by anaesthetic machines (pipelines, oxygen concentrators and liquid oxygen).",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Anaesthesia: What Equipment do we need for anaesthesia? anaesthetic machines",
+        "ilo": "Describe the patient safety features on anaesthetic machines.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Anaesthesia: What Equipment do we need for anaesthesia? anaesthetic machines",
+        "ilo": "Explain the different types of scavenging that are available and discuss their advantages and disadvantages",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Anaesthesia: What Equipment do we need for anaesthesia? anaesthetic machines",
+        "ilo": "Describe how to perform an anaesthetic machine check in preparation for the practical class",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of scavenging on an anaesthetic machine?",
+                "options": [
+                    "To remove waste anaesthetic gases from the working environment",
+                    "To increase inspired carbon dioxide",
+                    "To replace oxygen flowmeters",
+                    "To humidify the breathing system only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scavenging removes waste anaesthetic gases and protects personnel."
+            },
+            {
+                "prompt": "What makes correct storage and handling essential for oxygen cylinders?",
+                "options": [
+                    "They are high-pressure systems and can become dangerous if mishandled",
+                    "They contain no stored energy",
+                    "Storage only matters once the cylinder is empty",
+                    "They can safely be left unsecured beside the machine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cylinders are high-pressure systems and must be handled safely."
+            }
+        ]
+    }
+]

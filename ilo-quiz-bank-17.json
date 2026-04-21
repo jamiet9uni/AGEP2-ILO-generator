@@ -1,0 +1,272 @@
+[
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify sources of data on lameness in cattle, appraise reliability of these.",
+        "quiz": [
+            {
+                "prompt": "Which data source is most directly useful for estimating lameness prevalence in a herd?",
+                "options": [
+                    "Routine mobility scoring records",
+                    "The herd's vaccination protocol alone",
+                    "Milk fat percentage only",
+                    "Calf birthweights only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Mobility scoring data are directly relevant to estimating herd lameness levels."
+            },
+            {
+                "prompt": "Which statement best explains why lameness datasets should be appraised for reliability before interpretation?",
+                "options": [
+                    "Poorly collected or inconsistent data can give a misleading impression of herd performance",
+                    "Reliable data are needed only for research and not clinical practice",
+                    "Reliability matters only if the herd is small",
+                    "Any dataset is equally valid if it contains enough numbers"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Data quality affects how trustworthy any prevalence or trend estimate will be."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Define prevalence, identify how prevalence of lame cows can be calculated; Calculate the prevalence of lameness in this herd. Define mean prevalence of lameness in dairy herds in the UK, set targets for lameness prevalence in adairy herd.",
+        "quiz": [
+            {
+                "prompt": "Prevalence of lameness in a herd is calculated as:",
+                "options": [
+                    "Number of lame cows divided by the number of cows assessed at that time",
+                    "Number of new cases divided by cow-years at risk",
+                    "Number of trims performed divided by total claws",
+                    "Total lame days divided by annual milk yield"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Prevalence is the proportion of animals affected at a particular point or period."
+            },
+            {
+                "prompt": "Which statement best explains the value of setting a lameness prevalence target for a dairy herd?",
+                "options": [
+                    "It provides a benchmark against which management changes and intervention success can be assessed",
+                    "It guarantees that no new lame cows will occur",
+                    "It replaces the need for mobility scoring",
+                    "It is relevant only to national research studies"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Targets help translate herd data into practical management goals."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify the range of lameness prevalence in dairy herds.",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains the value of knowing the range of lameness prevalence seen across dairy herds?",
+                "options": [
+                    "It helps judge whether a herd is performing unusually well or badly compared with wider benchmarks",
+                    "It allows lameness to be diagnosed without seeing the cows",
+                    "It means every herd should have exactly the same prevalence",
+                    "It removes the need to investigate management factors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Benchmarking herd prevalence helps interpret whether a herd has a significant lameness problem."
+            },
+            {
+                "prompt": "A herd with prevalence well above typical dairy-herd benchmarks should prompt:",
+                "options": [
+                    "Further investigation of risk factors and management",
+                    "Automatic culling of every lame cow",
+                    "No action if milk yield is acceptable",
+                    "Assessment of respiratory disease first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. High prevalence suggests an underlying herd problem that needs investigation."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Define incidence, identify how the incidence of lame cows can be calculated.",
+        "quiz": [
+            {
+                "prompt": "Incidence differs from prevalence because incidence measures:",
+                "options": [
+                    "New cases arising over a defined time period",
+                    "All existing cases at one point in time",
+                    "Only severe cases requiring foot trimming",
+                    "The average mobility score of the herd"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Incidence measures how many new cases develop over time."
+            },
+            {
+                "prompt": "Which statement best explains why incidence is useful in herd lameness monitoring?",
+                "options": [
+                    "It helps show whether new cases are continuing to occur despite intervention",
+                    "It is interchangeable with prevalence in every situation",
+                    "It does not depend on time",
+                    "It should be used only in experimental studies"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Incidence reflects the ongoing rate of new disease and is useful for monitoring control efforts."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "State the two licensed sedatives for cattle in the UK",
+        "quiz": [
+            {
+                "prompt": "Which of the following is a licensed sedative option used in cattle in the UK?",
+                "options": [
+                    "Xylazine",
+                    "Thiopental",
+                    "Ketoconazole",
+                    "Atropine as sole sedative"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Xylazine is a licensed sedative used in cattle."
+            },
+            {
+                "prompt": "Which second drug classically accompanies xylazine as a licensed cattle sedative option in UK teaching?",
+                "options": [
+                    "Detomidine",
+                    "Furosemide",
+                    "Enrofloxacin",
+                    "Diazepam only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Detomidine is also taught as a licensed sedative option in cattle."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Outline the practical challenges and key safety considerations of sedating cows on farm",
+        "quiz": [
+            {
+                "prompt": "What is a major safety concern when sedating cattle on farm?",
+                "options": [
+                    "Unpredictable movement and the need for safe handling in an uncontrolled environment",
+                    "Loss of all rumen fill within minutes",
+                    "Guaranteed recumbency in every cow",
+                    "Sedation eliminating the need for restraint planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Farm sedation still requires careful handling, restraint, and operator safety planning."
+            },
+            {
+                "prompt": "Which statement best explains why the environment should be assessed before sedating a cow on farm?",
+                "options": [
+                    "Poor footing, confined spaces, and nearby hazards can increase risk during sedation and recovery",
+                    "Sedatives work only indoors",
+                    "Environmental assessment is relevant only in horses",
+                    "It changes the legal drug withdrawal period"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The setting can strongly affect the safety of sedation and subsequent handling."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "State the licensed local anaesthetic for cattle in the UK and recognise the limitations of the veterinary product license in terms of route of administration of this drug",
+        "quiz": [
+            {
+                "prompt": "Which local anaesthetic is classically taught as the licensed option for cattle in the UK?",
+                "options": [
+                    "Procaine",
+                    "Propofol",
+                    "Ketamine",
+                    "Isoflurane"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Procaine is the classically taught licensed local anaesthetic option for cattle."
+            },
+            {
+                "prompt": "Which statement best explains why it is important to understand licence limitations for local anaesthetic use in cattle?",
+                "options": [
+                    "Because the permitted routes and conditions of use affect legal and responsible prescribing",
+                    "Because route of administration has no effect on legality",
+                    "Because licensed cattle products can be used in any manner without justification",
+                    "Because licence restrictions apply only to companion animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Route and species licence restrictions matter for compliant and defensible veterinary use."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Recognise the role of a paraprofessional in farm animal practice, identify what tasks they may perform and how this may benefit the practice (this ILO also relates to the subject ethics and legal).",
+        "quiz": [
+            {
+                "prompt": "What is the main value of paraprofessionals in farm animal practice?",
+                "options": [
+                    "They can extend service delivery within an appropriate scope of practice",
+                    "They replace the legal responsibilities of the veterinary surgeon",
+                    "They can prescribe independently in all circumstances",
+                    "They remove the need for herd-health planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Paraprofessionals can support practice delivery, but within a defined and supervised scope."
+            },
+            {
+                "prompt": "Which statement best explains why the scope of work of paraprofessionals must be clear?",
+                "options": [
+                    "Because legal, ethical, and professional boundaries determine which tasks can be delegated",
+                    "Because delegation removes all need for oversight",
+                    "Because paraprofessionals may undertake any surgical procedure",
+                    "Because scope matters only in companion animal practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Delegation must remain within legal and professional limits."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify that ethical approval is essential when performing studies in clinical practice",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why ethical approval is important for clinical studies involving animals or client data?",
+                "options": [
+                    "It helps ensure the work is justified, welfare-conscious, and appropriately governed",
+                    "It is needed only if the results are likely to be published",
+                    "It replaces informed consent",
+                    "It guarantees that the study will be statistically significant"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ethical approval is part of safeguarding welfare, governance, and study justification."
+            },
+            {
+                "prompt": "Which situation most clearly requires ethical oversight?",
+                "options": [
+                    "A clinical study collecting intervention data from farm animals and herd records",
+                    "A routine invoice sent to a client",
+                    "A standard hoof-trimming visit with no data collection",
+                    "A stockperson verbally describing one lame cow"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A structured clinical study involving animals or clinical data requires ethical and governance consideration."
+            }
+        ]
+    }
+]

@@ -1,0 +1,572 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "Outline why cerebrospinal fluid samples may be taken",
+        "quiz": [
+            {
+                "prompt": "Cerebrospinal fluid is primarily sampled to investigate disease affecting which system?",
+                "options": [
+                    "The central nervous system",
+                    "The musculoskeletal system only",
+                    "The endocrine pancreas only",
+                    "The distal limb fascia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF is sampled when disease affecting the brain, spinal cord, or meninges is suspected."
+            },
+            {
+                "prompt": "Which diagnostic question can CSF analysis help answer in a neurology case?",
+                "options": [
+                    "Whether inflammation, infection, or haemorrhage is affecting the CNS",
+                    "Whether a fracture is present in the tibia",
+                    "Whether the patient has gastric ulceration",
+                    "Whether the patient is pregnant"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF helps assess inflammatory, infectious, neoplastic, and haemorrhagic CNS disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "Briefly explain how muscular contraction generates heat and examine the clinical importance of this in a patient with seizures",
+        "quiz": [
+            {
+                "prompt": "Which feature most strongly supports a forebrain seizure disorder?",
+                "options": [
+                    "Episodic loss of normal awareness with motor activity and post-ictal change",
+                    "A persistent orthopaedic lameness",
+                    "Continuous vestibular ataxia between episodes",
+                    "A normal event witnessed during sleep only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizures are episodic events often followed by a post-ictal period."
+            },
+            {
+                "prompt": "What is the value of deciding whether a collapse event was seizure or syncope?",
+                "options": [
+                    "The differential diagnoses and next investigations are different",
+                    "Both are worked up identically",
+                    "It matters only for writing the record",
+                    "Neither affects treatment planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizure and syncope have different differential lists and investigations."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "Outline the guidance that should be given to owners and veterinary staff when dealing with a patient that is fitting",
+        "quiz": [
+            {
+                "prompt": "What is the safest advice to give an owner during an active seizure episode at home?",
+                "options": [
+                    "Keep the patient away from hazards, avoid the mouth, and time the seizure",
+                    "Restrain the jaw to prevent tongue swallowing",
+                    "Offer food immediately during the seizure",
+                    "Walk the animal outside during the seizure"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The priority is safety, timing the event, and avoiding injury to people and the patient."
+            },
+            {
+                "prompt": "In clinic, which immediate handling approach is most appropriate for a fitting patient?",
+                "options": [
+                    "Reduce stimulation, protect the airway and body, and prepare anticonvulsant support",
+                    "Hold the mouth open throughout the seizure",
+                    "Delay all monitoring until the seizure has stopped for an hour",
+                    "Force the patient to stand as soon as possible"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Calm handling, minimising stimulation, and rapid supportive care are key."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "State the imaging techniques used to assess the brain and spinal cord and briefly outline the major pros and cons for using each of these techniques for this indication",
+        "quiz": [
+            {
+                "prompt": "Which feature most strongly supports a forebrain seizure disorder?",
+                "options": [
+                    "Episodic loss of normal awareness with motor activity and post-ictal change",
+                    "A persistent orthopaedic lameness",
+                    "Continuous vestibular ataxia between episodes",
+                    "A normal event witnessed during sleep only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizures are episodic events often followed by a post-ictal period."
+            },
+            {
+                "prompt": "What is the value of deciding whether a collapse event was seizure or syncope?",
+                "options": [
+                    "The differential diagnoses and next investigations are different",
+                    "Both are worked up identically",
+                    "It matters only for writing the record",
+                    "Neither affects treatment planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizure and syncope have different differential lists and investigations."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "Outline the clinical signs of Toxoplasma gondii and Neospora caninum in the dog and cat, and describe the zoonotic impact of these pathogens",
+        "quiz": [
+            {
+                "prompt": "Which feature most strongly supports a forebrain seizure disorder?",
+                "options": [
+                    "Episodic loss of normal awareness with motor activity and post-ictal change",
+                    "A persistent orthopaedic lameness",
+                    "Continuous vestibular ataxia between episodes",
+                    "A normal event witnessed during sleep only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizures are episodic events often followed by a post-ictal period."
+            },
+            {
+                "prompt": "What is the value of deciding whether a collapse event was seizure or syncope?",
+                "options": [
+                    "The differential diagnoses and next investigations are different",
+                    "Both are worked up identically",
+                    "It matters only for writing the record",
+                    "Neither affects treatment planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizure and syncope have different differential lists and investigations."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "CBL",
+        "title": "The Fitting Dog",
+        "ilo": "List the laboratory tests that may be used in a neurology case.",
+        "quiz": [
+            {
+                "prompt": "Which basic laboratory database is commonly used early in a neurology case to look for extracranial causes of neurological signs?",
+                "options": [
+                    "Haematology, biochemistry, and urinalysis",
+                    "Faecal flotation only",
+                    "Coagulation testing only",
+                    "Milk recording data only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Minimum database testing helps identify metabolic or systemic causes of neurological signs."
+            },
+            {
+                "prompt": "Which additional test type may be added when infectious disease is a differential in a neurology case?",
+                "options": [
+                    "Serology, PCR, or other infectious disease testing",
+                    "Hoof growth measurement only",
+                    "ACTH stimulation only in every case",
+                    "Bile acid testing only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Infectious disease investigations may include PCR, serology, and related tests."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Practical",
+        "title": "Neuroanatomy 1",
+        "ilo": "Identify the external gross anatomical features of a whole sheep brain on a cadaver (gyri, sulci, fissures, cerebrum, cerebellum, pons, medulla oblongata, spinal cord, optic chiasma and cranial nerves).",
+        "quiz": [
+            {
+                "prompt": "Which structure is visible on the ventral aspect of the brain where the optic nerves cross?",
+                "options": [
+                    "Optic chiasma",
+                    "Corpus callosum",
+                    "Lateral ventricle",
+                    "Caudate nucleus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The optic chiasma is a key external landmark on the ventral brain surface."
+            },
+            {
+                "prompt": "Which pair of terms correctly describes raised folds and grooves on the cerebral surface?",
+                "options": [
+                    "Gyri and sulci",
+                    "Meninges and ventricles",
+                    "Nuclei and tracts",
+                    "Canals and foramina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Gyri are the raised folds and sulci are the grooves."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Practical",
+        "title": "Neuroanatomy 1",
+        "ilo": "Identify the gross anatomical features on a longitudinal section of a sheep brain (ventricles, corpus callosum, thalamus, hypothalamus, pons, medulla oblongata, optic chiasma); Relate the external features on a whole gross brain and a longitudinal section of the sheep brain to their physiological function.",
+        "quiz": [
+            {
+                "prompt": "Which midline structure is a major commissure connecting the two cerebral hemispheres?",
+                "options": [
+                    "Corpus callosum",
+                    "Optic tract",
+                    "Medulla oblongata",
+                    "Pituitary stalk"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corpus callosum is the major interhemispheric commissure."
+            },
+            {
+                "prompt": "Which structure in a sagittal brain section is most closely associated with autonomic and endocrine homeostasis?",
+                "options": [
+                    "Hypothalamus",
+                    "Pons",
+                    "Cerebellum",
+                    "Occipital cortex"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The hypothalamus is central to autonomic and endocrine regulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Clinical Pathology : Applied Discussion Session",
+        "ilo": "Apply knowledge about clinical haematology, pharmacology, the pathophysiology of:; haematological disorders to the treatment and management of small animal clinical cases; disorders of energy metabolism and electrolyte derangements to the treatment and management of small animal clinical cases; disorders of the cardiovascular, hepatic, gastrointenstinal, and renal systems to the treatment and management of small animal clinical cases",
+        "quiz": [
+            {
+                "prompt": "When applying clinical pathology to case management, what is the main purpose of interpreting abnormalities in context?",
+                "options": [
+                    "To decide which treatment and monitoring plan best fits the patient",
+                    "To replace the clinical examination entirely",
+                    "To avoid building a differential list",
+                    "To confirm a diagnosis without considering the species"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pathology data is used in context to guide practical treatment and monitoring decisions."
+            },
+            {
+                "prompt": "A severe electrolyte disturbance identified on biochemistry should most directly influence which part of case management?",
+                "options": [
+                    "Stabilisation and fluid or drug planning",
+                    "Orthopaedic gait scoring only",
+                    "Vaccination scheduling only",
+                    "Microchip registration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Electrolyte derangements often have immediate consequences for stabilisation and therapy."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Clinical Pathology : Applied Discussion Session",
+        "ilo": "Apply pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species",
+        "quiz": [
+            {
+                "prompt": "Which statement about pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species",
+                    "pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species has no relevance to diagnosis or management as described as described",
+                    "pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches pathophysiological knowledge to the interpretation of haematology, biochemistry, and urinalysis results to form differential diagnoses, construct a diagnostic plan, and select further diagnostic tests, in different animal species."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 2",
+        "ilo": "Recognise the cranial nerves can have sensory or motor or a mixture of both sensory and motor fibres.",
+        "quiz": [
+            {
+                "prompt": "Which statement about cranial nerves is correct?",
+                "options": [
+                    "Some are purely sensory, some purely motor, and some are mixed",
+                    "All cranial nerves are purely motor",
+                    "All cranial nerves are purely sensory",
+                    "Cranial nerves only supply the spinal cord"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial nerves vary in function and may be sensory, motor, or mixed."
+            },
+            {
+                "prompt": "Which cranial nerve is a classic example of a purely sensory nerve?",
+                "options": [
+                    "Olfactory nerve",
+                    "Oculomotor nerve",
+                    "Trochlear nerve",
+                    "Hypoglossal nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The olfactory nerve carries special sensory fibres only."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 2",
+        "ilo": "State the cranial nerves which have autonomic fibres.",
+        "quiz": [
+            {
+                "prompt": "Which cranial nerve carries parasympathetic fibres involved in pupil constriction?",
+                "options": [
+                    "Oculomotor nerve",
+                    "Trigeminal nerve",
+                    "Accessory nerve",
+                    "Vestibulocochlear nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CN III carries parasympathetic fibres to the sphincter pupillae via the ciliary ganglion."
+            },
+            {
+                "prompt": "Which set contains cranial nerves with important autonomic components?",
+                "options": [
+                    "III, VII, IX and X",
+                    "I, II, VIII and XI",
+                    "V, VI and XII only",
+                    "II and VIII only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oculomotor, facial, glossopharyngeal, and vagus nerves all have autonomic components."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 2",
+        "ilo": "Briefly describe and explain each of the 12 cranial nerves.",
+        "quiz": [
+            {
+                "prompt": "Which cranial nerve is primarily responsible for facial expression?",
+                "options": [
+                    "Facial nerve",
+                    "Glossopharyngeal nerve",
+                    "Optic nerve",
+                    "Olfactory nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The facial nerve innervates the muscles of facial expression."
+            },
+            {
+                "prompt": "Which cranial nerve carries vision from the retina to the brain?",
+                "options": [
+                    "Optic nerve",
+                    "Trochlear nerve",
+                    "Accessory nerve",
+                    "Hypoglossal nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The optic nerve carries visual information from the retina."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Abattoir Processes",
+        "ilo": "Explain the basic processing techniques for cattle, sheep and pigs",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Abattoir Processes",
+        "ilo": "Discuss why certain steps are important for the hygiene of the finished product",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Abattoir Processes",
+        "ilo": "Recognise and discuss basic steps undertaken for animal welfare at slaughter (be aware that these will be addressed in detail later in the undergraduate course)",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Abattoir Layout and Operation",
+        "ilo": "Recognize the role of legislation in the design of meat premises",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Abattoir Layout and Operation",
+        "ilo": "Explain the role of the veterinarian in ensuring that premises comply with legislation",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Abattoir Layout and Operation",
+        "ilo": "Explain the need for clean, potable water, and possible mitigation strategies for water waste",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    }
+]

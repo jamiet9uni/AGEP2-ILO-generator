@@ -1,0 +1,392 @@
+[
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation",
+        "quiz": [
+            {
+                "prompt": "Which statement about analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation",
+                    "analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation has no relevance to diagnosis or management as described as described",
+                    "analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches analyse and interpret data derived from a detailed bovine respiratory disease (BRD) investigation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Explain the main risk factors for BRD; Design a basic disease prevention programme for BRD incorporating management change and vaccine usage",
+        "quiz": [
+            {
+                "prompt": "Which factor most strongly affects the choice of vaccine schedule in a dog?",
+                "options": [
+                    "Age, previous vaccination history, and core versus non-core risk assessment",
+                    "Coat colour only",
+                    "Whether the dog eats dry food",
+                    "The time of day the appointment was booked"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vaccine scheduling depends on age, prior vaccines, and risk-based decisions about core and non-core cover."
+            },
+            {
+                "prompt": "According to modern vaccination-guideline principles, what is the purpose of core vaccines?",
+                "options": [
+                    "To protect against infections of widespread significance and high clinical importance",
+                    "To cover every pathogen the dog could ever encounter",
+                    "To replace parasite control",
+                    "To be given monthly throughout life"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Core vaccines target infections of major clinical importance and broad relevance."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "Which statement about existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case has no relevance to diagnosis or management as described as described",
+                    "existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a clinical problem list?",
+                "options": [
+                    "To organise abnormalities so differentials and plans can be prioritised",
+                    "To record only confirmed diagnoses",
+                    "To replace the physical examination",
+                    "To avoid reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list structures the case and supports clinical reasoning."
+            },
+            {
+                "prompt": "How should a problem list be handled as new information appears?",
+                "options": [
+                    "It should be refined and updated as the case develops",
+                    "It should never be changed once written",
+                    "It should only include laboratory data",
+                    "It should be discarded after the history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Problem lists are dynamic and should evolve with the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Ccbl",
+        "title": "The Calves are Still Coughing",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "The option that genuinely belongs with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty?",
+                "options": [
+                    "A real example that belongs in the set being asked about for that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "List the routes of equine dental infection and link them to their potential causes and effects",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the routes of equine dental infection and link them to their potential causes and effects?",
+                "options": [
+                    "The option that genuinely belongs with the routes of equine dental infection and link them to their potential causes and effects",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the routes of equine dental infection and link them to their potential causes and effects."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the routes of equine dental infection and link them to their potential causes and effects?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the routes of equine dental infection and link them to their potential causes and effects",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "Briefly describe the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies",
+        "quiz": [
+            {
+                "prompt": "Which statement about the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies?",
+                "options": [
+                    "The option that correctly explains the aetiopathogenesis (where known), clinical features and treatment options for common equine dental pathologies in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 2",
+        "ilo": "Describe an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure",
+        "quiz": [
+            {
+                "prompt": "Which statement about an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure?",
+                "options": [
+                    "The option that correctly explains an appropriate sedation and anaesthetic plan for a horse undergoing an equine dental procedure in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Seminar",
+        "title": "SA Respiratory Medicine and Surgery Cases Seminar",
+        "ilo": "Apply knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations",
+        "quiz": [
+            {
+                "prompt": "Which statement about knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations",
+                    "knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations has no relevance to diagnosis or management as described as described",
+                    "knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches knowledge gained from the respiratory medicine and respiratory surgery lectures to case presentations."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 1: presentations and diagnostic techniques",
+        "ilo": "List the clinical presentations of respiratory disease in the horse",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Equine Respiratory 1: presentations and diagnostic techniques",
+        "ilo": "Define the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation?",
+                "options": [
+                    "A precise definition that distinguishes the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of the diagnostic techniques available to further evaluate the respiratory tract; Differentiate the most suitable diagnostic techniques for specific components of the respiratory tract based on clinical presentation",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    }
+]

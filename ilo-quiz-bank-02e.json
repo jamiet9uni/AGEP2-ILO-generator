@@ -1,0 +1,152 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 1",
+        "ilo": "Briefly describe and explain the forebrain, midbrain, and the hindbrain.",
+        "quiz": [
+            {
+                "prompt": "Which feature most strongly supports a forebrain seizure disorder?",
+                "options": [
+                    "Episodic loss of normal awareness with motor activity and post-ictal change",
+                    "A persistent orthopaedic lameness",
+                    "Continuous vestibular ataxia between episodes",
+                    "A normal event witnessed during sleep only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizures are episodic events often followed by a post-ictal period."
+            },
+            {
+                "prompt": "What is the value of deciding whether a collapse event was seizure or syncope?",
+                "options": [
+                    "The differential diagnoses and next investigations are different",
+                    "Both are worked up identically",
+                    "It matters only for writing the record",
+                    "Neither affects treatment planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Seizure and syncope have different differential lists and investigations."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 1",
+        "ilo": "Describe the ventricles of the brain and the circulation of CSF.",
+        "quiz": [
+            {
+                "prompt": "Where is cerebrospinal fluid produced most of the time?",
+                "options": [
+                    "The choroid plexus",
+                    "The caudate nucleus",
+                    "The meninges only",
+                    "The neuromuscular junction"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF is produced mainly by the choroid plexus."
+            },
+            {
+                "prompt": "Which statement about CSF flow is correct?",
+                "options": [
+                    "It moves through the ventricular system before entering the subarachnoid space",
+                    "It flows from the pleural cavity into the lateral ventricles",
+                    "It is stored only in the epidural space",
+                    "It never communicates with the subarachnoid space"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF circulates through the ventricles and into the subarachnoid space."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 1",
+        "ilo": "State the location and function of cerebrospinal fluid, and where it is produced.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of cerebrospinal fluid?",
+                "options": [
+                    "To protect and support the central nervous system",
+                    "To trigger skeletal muscle contraction",
+                    "To store red blood cells",
+                    "To replace the blood brain barrier"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF supports and protects the CNS."
+            },
+            {
+                "prompt": "Cerebrospinal fluid is produced mainly by the:",
+                "options": [
+                    "Choroid plexus within the ventricular system",
+                    "Meningeal blood vessels only",
+                    "Cerebral cortex",
+                    "Neuromuscular junction"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CSF is produced chiefly by the choroid plexus."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 1",
+        "ilo": "Describe the structure and function of the meninges.",
+        "quiz": [
+            {
+                "prompt": "Which meningeal layer lies closest to the brain surface?",
+                "options": [
+                    "Pia mater",
+                    "Dura mater",
+                    "Periosteum",
+                    "Arachnoid granulation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pia mater closely invests the surface of the brain."
+            },
+            {
+                "prompt": "What is a major function of the meninges?",
+                "options": [
+                    "Protection and support of the central nervous system",
+                    "Generation of action potentials in skeletal muscle",
+                    "Filtration of urine",
+                    "Production of bile"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The meninges protect and support the CNS."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Brain 1",
+        "ilo": "Briefly explain the blood brain barrier.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of the blood-brain barrier?",
+                "options": [
+                    "To restrict movement of many substances from blood into neural tissue",
+                    "To produce cerebrospinal fluid in the ventricles",
+                    "To generate action potentials in peripheral nerves",
+                    "To anchor the cerebellum to the skull"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The blood-brain barrier regulates which substances reach neural tissue."
+            },
+            {
+                "prompt": "Which structure contributes most directly to blood-brain barrier function?",
+                "options": [
+                    "Tight junctions between cerebral capillary endothelial cells",
+                    "The annulus fibrosus",
+                    "Synovial villi",
+                    "Glomerular podocytes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tight junctions in CNS capillary endothelium are central to blood-brain barrier function."
+            }
+        ]
+    }
+]

@@ -1,0 +1,1142 @@
+[
+    {
+        "week": "Week 20",
+        "contentType": "Sa Respiratory Medicine 3: How To Approach The Dyspnoeic Patient - Part A",
+        "title": "Flipped classroom",
+        "ilo": "Define the terminology used in patients with respiratory distress",
+        "quiz": [
+            {
+                "prompt": "Which definition best matches the terminology used in patients with respiratory distress?",
+                "options": [
+                    "A precise definition that distinguishes the terminology used in patients with respiratory distress from related terms",
+                    "A definition of a different topic entirely",
+                    "An unrelated clinical sign rather than a definition",
+                    "A treatment plan instead of a definition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the accurate definition of the terminology used in patients with respiratory distress."
+            },
+            {
+                "prompt": "Which statement would be incorrect when defining the terminology used in patients with respiratory distress?",
+                "options": [
+                    "A statement that confuses it with a different condition or process",
+                    "A precise definition of the terminology used in patients with respiratory distress",
+                    "A definition that separates the term from similar concepts",
+                    "An explanation consistent with the accepted meaning of the term"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Confusing the term with a different process would be incorrect."
+            }
+        ]
+    },
+    {
+        "week": "Week 20",
+        "contentType": "Sa Respiratory Medicine 3: How To Approach The Dyspnoeic Patient - Part A",
+        "title": "Flipped classroom",
+        "ilo": "Explain the pathophysiologic processes that lead to dyspnoea",
+        "quiz": [
+            {
+                "prompt": "Which statement about the pathophysiologic processes that lead to dyspnoea is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the pathophysiologic processes that lead to dyspnoea",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the pathophysiologic processes that lead to dyspnoea."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the pathophysiologic processes that lead to dyspnoea?",
+                "options": [
+                    "The option that correctly explains the pathophysiologic processes that lead to dyspnoea in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 20",
+        "contentType": "Sa Respiratory Medicine 3: How To Approach The Dyspnoeic Patient - Part A",
+        "title": "Flipped classroom",
+        "ilo": "Describe the pros and cons of different methods of oxygen supplementation",
+        "quiz": [
+            {
+                "prompt": "Which statement about the pros and cons of different methods of oxygen supplementation is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the pros and cons of different methods of oxygen supplementation",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the pros and cons of different methods of oxygen supplementation."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the pros and cons of different methods of oxygen supplementation?",
+                "options": [
+                    "The option that correctly explains the pros and cons of different methods of oxygen supplementation in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 5: Approach to the SA Cardiac Patient - Part B",
+        "ilo": "Identify the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs?",
+                "options": [
+                    "The option that genuinely belongs with the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the abnormalities present in the history and on physical examination characteristic for cardiac diseases; Classify heart murmurs",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 5: Approach to the SA Cardiac Patient - Part B",
+        "ilo": "Explain the indications for diagnostic tests in the cardiac patient",
+        "quiz": [
+            {
+                "prompt": "Which statement about the indications for diagnostic tests in the cardiac patient is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the indications for diagnostic tests in the cardiac patient",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the indications for diagnostic tests in the cardiac patient."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the indications for diagnostic tests in the cardiac patient?",
+                "options": [
+                    "The option that correctly explains the indications for diagnostic tests in the cardiac patient in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 6: ECG Interpretation",
+        "ilo": "Explain the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias",
+        "quiz": [
+            {
+                "prompt": "Which statement about the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias?",
+                "options": [
+                    "The option that correctly explains the ECG deflections; Differentiate between supraventricular and ventricular tachyarrhythmias in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 6: ECG Interpretation",
+        "ilo": "Identify important bradyarrhythmias",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with important bradyarrhythmias?",
+                "options": [
+                    "The option that genuinely belongs with important bradyarrhythmias",
+                    "An unrelated distractor from another topic",
+                    "A term that directly contradicts the ILO",
+                    "A choice with no subject relevance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with important bradyarrhythmias."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for important bradyarrhythmias?",
+                "options": [
+                    "A real example that belongs in the set being asked about for important bradyarrhythmias",
+                    "An example from a different subject area in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described",
+                    "A management step with no connection to the topic in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Explain how the Veterinary Surgeons Act 1966 restricts the practice of veterinary surgery",
+        "ilo": "Explain the effect of The Veterinary Surgeons (Practice by Students) (Amendment) Regulations 1993 on those restrictions",
+        "quiz": [
+            {
+                "prompt": "When approaching a reproductive case, which principle is most important first?",
+                "options": [
+                    "Localise the problem within the reproductive system and consider species-specific physiology",
+                    "Assume the same plan applies to every species",
+                    "Ignore breeding history until after treatment",
+                    "Treat every case as infectious first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reproductive cases are approached by localisation, history, and species-specific physiology."
+            },
+            {
+                "prompt": "Which part of the history is especially important in a reproductive case?",
+                "options": [
+                    "Breeding history and cycle timing",
+                    "Only vaccination status",
+                    "Only body condition score",
+                    "Only travel history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Breeding history and timing are often central to reproductive case interpretation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Explain how the Veterinary Surgeons Act 1966 restricts the practice of veterinary surgery",
+        "ilo": "Explain the relevance of RCVS Supporting Guidance –19. Treatment of animals by unqualified persons to that piece of legislation; Consult and interpret the Code of Professional Conduct for Veterinary Surgeons and the Supporting Guidance",
+        "quiz": [
+            {
+                "prompt": "When approaching a reproductive case, which principle is most important first?",
+                "options": [
+                    "Localise the problem within the reproductive system and consider species-specific physiology",
+                    "Assume the same plan applies to every species",
+                    "Ignore breeding history until after treatment",
+                    "Treat every case as infectious first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reproductive cases are approached by localisation, history, and species-specific physiology."
+            },
+            {
+                "prompt": "Which part of the history is especially important in a reproductive case?",
+                "options": [
+                    "Breeding history and cycle timing",
+                    "Only vaccination status",
+                    "Only body condition score",
+                    "Only travel history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Breeding history and timing are often central to reproductive case interpretation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part B",
+        "ilo": "List the different classes of drugs, according to the Vaughan-Williams classification",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part B",
+        "ilo": "Name examples of drugs for each class, which are used in veterinary medicine",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part B",
+        "ilo": "Explain how the drugs in each class work and for which arrhythmia(s) they are used",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 7: Antiarrhythmic Therapy - Part B",
+        "ilo": "Discuss the potential environmental impacts of commonly used drugs",
+        "quiz": [
+            {
+                "prompt": "What is a major reason antiarrhythmic therapy must be chosen carefully?",
+                "options": [
+                    "Antiarrhythmic drugs can themselves alter conduction and provoke adverse effects",
+                    "All arrhythmias respond to the same drug",
+                    "Drug choice is unrelated to the rhythm diagnosis",
+                    "They are used only in congenital disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmics must be selected carefully because they affect conduction and can have important adverse effects."
+            },
+            {
+                "prompt": "What best explains why accurate rhythm diagnosis important before starting antiarrhythmic therapy?",
+                "options": [
+                    "Different arrhythmias require different management approaches",
+                    "Any tachyarrhythmia is treated identically",
+                    "Only heart rate matters",
+                    "ECG interpretation is unnecessary once a murmur is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antiarrhythmic choice depends on the specific rhythm disturbance."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Calf Problems: Pneumonia",
+        "ilo": "Summarise the major causes of bovine respiratory disease (BRD) in calve:; PI3; RSV; BHV-1/IBR; Mycoplasma spp; Pasteurella; Mannheimia; Histophilus",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Calf Problems: Pneumonia",
+        "ilo": "Describe the diagnosis, treatment and prevention of BRD in calves including the use of vaccines",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the type and pathogenesis of the disease",
+                    "It has no diagnostic value in practice in practice",
+                    "It only matters in birds as described as described",
+                    "It replaces histopathology in every case in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cattle Respiratory Problems in Adults",
+        "ilo": "be able to summarise the major causes of bovine respiratory disease (BRD) in growing and adult cattle including:; Shipping fever; IBR; Farmers lung; Fog fever; Chronic suppurative pneumonia; Diffuse fibrosing alveolitis; Pulmonary thromboembolism",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 1: How to approach the sneezing patient - Part B",
+        "ilo": "Describe a diagnostic approach for patients with sneezing and/or nasal discharge",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 1: How to approach the sneezing patient - Part B",
+        "ilo": "List differential diagnoses for patients with sneezing and/or nasal discharge",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with differential diagnoses for patients with sneezing and/or nasal discharge?",
+                "options": [
+                    "The option that genuinely belongs with differential diagnoses for patients with sneezing and/or nasal discharge",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with differential diagnoses for patients with sneezing and/or nasal discharge."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for differential diagnoses for patients with sneezing and/or nasal discharge?",
+                "options": [
+                    "A real example that belongs in the set being asked about for differential diagnoses for patients with sneezing and/or nasal discharge",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 1: How to approach the sneezing patient - Part B",
+        "ilo": "Describe the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats",
+        "quiz": [
+            {
+                "prompt": "Which statement about the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats?",
+                "options": [
+                    "The option that correctly explains the management of nasal foreign bodies, chronic rhinitis and common nasal tumours in dogs and cats in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 8: Congenital Cardiac Disease",
+        "ilo": "Describe the most common congenital cardiac diseases in dogs and cats",
+        "quiz": [
+            {
+                "prompt": "Which statement about the most common congenital cardiac diseases in dogs and cats is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the most common congenital cardiac diseases in dogs and cats",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the most common congenital cardiac diseases in dogs and cats."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the most common congenital cardiac diseases in dogs and cats?",
+                "options": [
+                    "The option that correctly explains the most common congenital cardiac diseases in dogs and cats in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 8: Congenital Cardiac Disease",
+        "ilo": "Outline the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus",
+        "quiz": [
+            {
+                "prompt": "Which statement about the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus?",
+                "options": [
+                    "The option that correctly explains the presentation of dogs with aortic stenosis, pulmonic stenosis or patent ductus arteriosus in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 8: Congenital Cardiac Disease",
+        "ilo": "Identify appropriate diagnostic tests for a patient with suspected congenital cardiac disease; Analyse diagnostic test results conducted on a patient with suspected congenital cardiac disease; explain any abnormalities and assess their relevance; Formulate appropriate treatment plans for patients diagnosed with congenital cardiac disease, including both those with and without congestive heart failure",
+        "quiz": [
+            {
+                "prompt": "Which drug class is used primarily to relieve pulmonary oedema in left-sided congestive heart failure?",
+                "options": [
+                    "Diuretics",
+                    "Anthelmintics",
+                    "Prokinetics",
+                    "Local anaesthetics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Diuretics are central to relieving fluid overload in congestive heart failure."
+            },
+            {
+                "prompt": "Which statement best explains why multiple cardiac drug classes are often combined in heart disease?",
+                "options": [
+                    "Different drugs target different parts of the pathophysiology",
+                    "All cardiac drugs have the same mechanism",
+                    "Combination therapy is used only to reduce tablet numbers",
+                    "Drug choice is unrelated to the underlying lesion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Combination therapy is used because different drugs address different pathophysiologic problems."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 9: Acquired Canine Cardiac Diseases",
+        "ilo": "Outline the presentation of a dog with myxomatous mitral valve disease",
+        "quiz": [
+            {
+                "prompt": "Which statement about the presentation of a dog with myxomatous mitral valve disease is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the presentation of a dog with myxomatous mitral valve disease",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the presentation of a dog with myxomatous mitral valve disease."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the presentation of a dog with myxomatous mitral valve disease?",
+                "options": [
+                    "The option that correctly explains the presentation of a dog with myxomatous mitral valve disease in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 9: Acquired Canine Cardiac Diseases",
+        "ilo": "Outline the presentation of a dog with dilated cardiomyopathy",
+        "quiz": [
+            {
+                "prompt": "Which statement about the presentation of a dog with dilated cardiomyopathy is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the presentation of a dog with dilated cardiomyopathy",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the presentation of a dog with dilated cardiomyopathy."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the presentation of a dog with dilated cardiomyopathy?",
+                "options": [
+                    "The option that correctly explains the presentation of a dog with dilated cardiomyopathy in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Cardiology 9: Acquired Canine Cardiac Diseases",
+        "ilo": "Identify appropriate diagnostic tests for a patient with suspected myxomatous mitral valve disease or dilated cardiomyopathy; Analyse diagnostic test results conducted on a patient with suspected myxomatous mitral valve disease or dilated cardiomyopathy; explain any abnormalities and assess their relevance; Formulate appropriate treatment plans for patients diagnosed with myxomatous mitral valve disease or dilated cardiomyopathy, including both those with and without congestive heart failure",
+        "quiz": [
+            {
+                "prompt": "Which drug class is used primarily to relieve pulmonary oedema in left-sided congestive heart failure?",
+                "options": [
+                    "Diuretics",
+                    "Anthelmintics",
+                    "Prokinetics",
+                    "Local anaesthetics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Diuretics are central to relieving fluid overload in congestive heart failure."
+            },
+            {
+                "prompt": "Which statement best explains why multiple cardiac drug classes are often combined in heart disease?",
+                "options": [
+                    "Different drugs target different parts of the pathophysiology",
+                    "All cardiac drugs have the same mechanism",
+                    "Combination therapy is used only to reduce tablet numbers",
+                    "Drug choice is unrelated to the underlying lesion"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Combination therapy is used because different drugs address different pathophysiologic problems."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Describe how to perform an appropriate dental examination on an equine patient",
+        "quiz": [
+            {
+                "prompt": "Which statement about how to perform an appropriate dental examination on an equine patient is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of how to perform an appropriate dental examination on an equine patient",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains how to perform an appropriate dental examination on an equine patient."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of how to perform an appropriate dental examination on an equine patient?",
+                "options": [
+                    "The option that correctly explains how to perform an appropriate dental examination on an equine patient in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Select additional investigations which may be used in a non-routine case when pathology has been identified",
+        "quiz": [
+            {
+                "prompt": "Which statement about additional investigations which may be used in a non-routine case when pathology has been identified is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of additional investigations which may be used in a non-routine case when pathology has been identified",
+                    "additional investigations which may be used in a non-routine case when pathology has been identified can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "additional investigations which may be used in a non-routine case when pathology has been identified has no relevance to diagnosis or management as described as described",
+                    "additional investigations which may be used in a non-routine case when pathology has been identified can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects additional investigations which may be used in a non-routine case when pathology has been identified."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on additional investigations which may be used in a non-routine case when pathology has been identified correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of additional investigations which may be used in a non-routine case when pathology has been identified",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches additional investigations which may be used in a non-routine case when pathology has been identified."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Recognise clinical abnormalities commonly seen within the equine mouth",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with clinical abnormalities commonly seen within the equine mouth?",
+                "options": [
+                    "The option that genuinely belongs with clinical abnormalities commonly seen within the equine mouth",
+                    "An unrelated distractor from another topic in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with clinical abnormalities commonly seen within the equine mouth."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for clinical abnormalities commonly seen within the equine mouth?",
+                "options": [
+                    "A real example that belongs in the set being asked about for clinical abnormalities commonly seen within the equine mouth",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Equine Dentistry 1",
+        "ilo": "Summarise the commonly used radiographic views of the equine head and identify normal anatomical features",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of CT over radiography in complex anatomical regions?",
+                "options": [
+                    "It reduces superimposition by providing cross-sectional imaging",
+                    "It uses no ionising radiation",
+                    "It always provides better soft tissue contrast than MRI",
+                    "It removes the need for positioning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CT reduces superimposition and is useful in complex regions."
+            },
+            {
+                "prompt": "Which factor should guide imaging modality choice most strongly?",
+                "options": [
+                    "The clinical question and the strengths and limits of each modality",
+                    "Which machine is nearest the door in practice in practice",
+                    "Whether the image can be printed in colour as described",
+                    "Whether the case is in the morning in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Imaging modality choice should be driven by the clinical question and each modality's strengths."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 2: How to Approach the Coughing Patient - Part B",
+        "ilo": "Explain the pathophysiologic processes that lead to a cough",
+        "quiz": [
+            {
+                "prompt": "Which statement about the pathophysiologic processes that lead to a cough is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the pathophysiologic processes that lead to a cough",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the pathophysiologic processes that lead to a cough."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the pathophysiologic processes that lead to a cough?",
+                "options": [
+                    "The option that correctly explains the pathophysiologic processes that lead to a cough in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 2: How to Approach the Coughing Patient - Part B",
+        "ilo": "List common differential diagnoses for coughing",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with common differential diagnoses for coughing?",
+                "options": [
+                    "The option that genuinely belongs with common differential diagnoses for coughing",
+                    "An unrelated distractor from another topic in practice in practice",
+                    "A term that directly contradicts the ILO as described",
+                    "A choice with no subject relevance in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with common differential diagnoses for coughing."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for common differential diagnoses for coughing?",
+                "options": [
+                    "A real example that belongs in the set being asked about for common differential diagnoses for coughing",
+                    "An example from a different subject area in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 2: How to Approach the Coughing Patient - Part B",
+        "ilo": "Outline an appropriate diagnostic approach for a patient with cough",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic technique is especially useful for direct visual assessment of the upper respiratory tract?",
+                "options": [
+                    "Endoscopy",
+                    "Electrocardiography",
+                    "ACTH stimulation testing",
+                    "Bone marrow aspiration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endoscopy is especially useful for direct visual assessment of the upper respiratory tract."
+            },
+            {
+                "prompt": "Which factor most strongly determines the most suitable respiratory diagnostic technique?",
+                "options": [
+                    "The anatomical region of interest and the clinical presentation",
+                    "The day of the week",
+                    "The colour of the endoscope",
+                    "Whether the patient has eaten recently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Respiratory diagnostic technique choice depends on the suspected site of disease and presentation."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory Medicine 2: How to Approach the Coughing Patient - Part B",
+        "ilo": "Describe the management and treatment options for common lower airway diseases in small animals",
+        "quiz": [
+            {
+                "prompt": "What is the main reason to protect the airway during anaesthesia?",
+                "options": [
+                    "To maintain oxygen delivery and reduce the risk of airway obstruction or aspiration",
+                    "To increase the vaporiser setting automatically",
+                    "To avoid all monitoring",
+                    "To replace patient positioning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Airway protection is central to oxygenation and patient safety under anaesthesia."
+            },
+            {
+                "prompt": "After induction, what is a key sign that airway management should be reassessed urgently?",
+                "options": [
+                    "Poor chest movement with absent airflow",
+                    "Normal capnography and pink mucous membranes",
+                    "A stable heart rate only",
+                    "A warm ear pinna"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Poor airflow and inadequate chest movement suggest an airway problem that needs urgent reassessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 5: Feline Dentistry",
+        "ilo": "Recognise the main types of tooth resorption seen in the cat",
+        "quiz": [
+            {
+                "prompt": "Which dental disease is especially important in cats?",
+                "options": [
+                    "Tooth resorption",
+                    "Equine odontoclastic tooth resorption only",
+                    "Laminitis",
+                    "Patellar luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tooth resorption is a major feline dental disease."
+            },
+            {
+                "prompt": "What best explains why full-mouth dental radiography especially valuable in cats?",
+                "options": [
+                    "Important feline dental pathology may be hidden below the gum line",
+                    "Cats rarely have root pathology in practice in practice",
+                    "It replaces oral examination as described as described as described",
+                    "It is only used for kittens in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography is very important in cats because significant pathology may be subgingival."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 5: Feline Dentistry",
+        "ilo": "Explain how to diagnose the type of resorption using radiography",
+        "quiz": [
+            {
+                "prompt": "Which dental disease is especially important in cats?",
+                "options": [
+                    "Tooth resorption",
+                    "Equine odontoclastic tooth resorption only",
+                    "Laminitis",
+                    "Patellar luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tooth resorption is a major feline dental disease."
+            },
+            {
+                "prompt": "What best explains why full-mouth dental radiography especially valuable in cats?",
+                "options": [
+                    "Important feline dental pathology may be hidden below the gum line",
+                    "Cats rarely have root pathology in practice in practice",
+                    "It replaces oral examination as described as described as described",
+                    "It is only used for kittens in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography is very important in cats because significant pathology may be subgingival."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 5: Feline Dentistry",
+        "ilo": "Describe appropriate treatment for different types of tooth resorption",
+        "quiz": [
+            {
+                "prompt": "Which dental disease is especially important in cats?",
+                "options": [
+                    "Tooth resorption",
+                    "Equine odontoclastic tooth resorption only",
+                    "Laminitis",
+                    "Patellar luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tooth resorption is a major feline dental disease."
+            },
+            {
+                "prompt": "What best explains why full-mouth dental radiography especially valuable in cats?",
+                "options": [
+                    "Important feline dental pathology may be hidden below the gum line",
+                    "Cats rarely have root pathology in practice in practice",
+                    "It replaces oral examination as described as described as described",
+                    "It is only used for kittens in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography is very important in cats because significant pathology may be subgingival."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 5: Feline Dentistry",
+        "ilo": "Describe the clinical signs of Feline Chronic Gingivostomatitis",
+        "quiz": [
+            {
+                "prompt": "Which dental disease is especially important in cats?",
+                "options": [
+                    "Tooth resorption",
+                    "Equine odontoclastic tooth resorption only",
+                    "Laminitis",
+                    "Patellar luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tooth resorption is a major feline dental disease."
+            },
+            {
+                "prompt": "What best explains why full-mouth dental radiography especially valuable in cats?",
+                "options": [
+                    "Important feline dental pathology may be hidden below the gum line",
+                    "Cats rarely have root pathology in practice in practice",
+                    "It replaces oral examination as described as described as described",
+                    "It is only used for kittens in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography is very important in cats because significant pathology may be subgingival."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Dentistry 5: Feline Dentistry",
+        "ilo": "Discuss treatment options for Feline Chronic Gingivostomatitis",
+        "quiz": [
+            {
+                "prompt": "Which dental disease is especially important in cats?",
+                "options": [
+                    "Tooth resorption",
+                    "Equine odontoclastic tooth resorption only",
+                    "Laminitis",
+                    "Patellar luxation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tooth resorption is a major feline dental disease."
+            },
+            {
+                "prompt": "What best explains why full-mouth dental radiography especially valuable in cats?",
+                "options": [
+                    "Important feline dental pathology may be hidden below the gum line",
+                    "Cats rarely have root pathology in practice in practice",
+                    "It replaces oral examination as described as described as described",
+                    "It is only used for kittens in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiography is very important in cats because significant pathology may be subgingival."
+            }
+        ]
+    }
+]

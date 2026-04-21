@@ -1,0 +1,242 @@
+[
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify what physiological changes occur around calving and interpret the impact these may have on the musculoskeletal system.",
+        "quiz": [
+            {
+                "prompt": "Which change around calving can increase the risk of musculoskeletal strain in dairy cows?",
+                "options": [
+                    "Negative energy balance with reduced body condition and altered locomotor resilience",
+                    "Permanent fusion of the distal interphalangeal joint",
+                    "Complete cessation of hoof horn growth",
+                    "A normal increase in tendon mineralisation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Around calving, metabolic and body-condition changes can increase susceptibility to lameness and poor locomotion."
+            },
+            {
+                "prompt": "Which statement best explains why the periparturient period can worsen lameness problems in dairy cattle?",
+                "options": [
+                    "Metabolic stress and management changes can reduce tissue resilience and increase time standing on concrete",
+                    "The digital cushion becomes permanently thicker and more protective",
+                    "All claw horn lesions heal spontaneously after calving",
+                    "Cows stop weight-bearing on the hindlimbs during early lactation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The transition period combines metabolic stress with management factors that can increase lameness risk."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Define the AHDB Dairy mobility score and the descriptors for scores 0 – 3; Analyse the use of Mobility scoring on farm; considering it's validity, reliability and repeatability.",
+        "quiz": [
+            {
+                "prompt": "In the AHDB Dairy mobility scoring system, what does a score of 3 indicate?",
+                "options": [
+                    "Severely impaired mobility with obvious lameness",
+                    "Normal gait and no asymmetry",
+                    "A cow suitable only for dry-cow housing",
+                    "A score used exclusively for lying behaviour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A score of 3 represents severe lameness with clear mobility impairment."
+            },
+            {
+                "prompt": "Which statement best explains the importance of repeatability when using mobility scores on farm?",
+                "options": [
+                    "Different observers should classify the same cow similarly if the system is reliable",
+                    "It ensures every herd has the same prevalence of lameness",
+                    "It removes the need for regular scoring",
+                    "It means lame cows no longer require examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A useful scoring system should give consistent results between observers and over time."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify other tools for detection of lameness in cattle.",
+        "quiz": [
+            {
+                "prompt": "Which method can be used alongside visual mobility scoring to detect lameness in cattle?",
+                "options": [
+                    "Activity or gait-monitoring technology",
+                    "Electrocardiography alone",
+                    "Faecal flotation",
+                    "Dental charting"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Activity monitors and gait analysis tools can support lameness detection."
+            },
+            {
+                "prompt": "Which statement best explains the value of automated lameness detection tools on farm?",
+                "options": [
+                    "They may identify subtle changes in gait or activity before lameness is obvious to an observer",
+                    "They replace all need for examination of affected feet",
+                    "They diagnose the exact claw lesion immediately",
+                    "They are useful only in beef suckler systems"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Automated tools may improve early detection, though they do not replace clinical assessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Recognise that owners/stockpeople may use terms other than \"lame\" when describing lame animals; Appraise how management may impact on foot health.",
+        "quiz": [
+            {
+                "prompt": "Which owner description should still make you suspicious of lameness even if the word 'lame' is not used?",
+                "options": [
+                    "She is not walking right and keeps standing awkwardly",
+                    "She has a bright alert expression",
+                    "She finished her feed early",
+                    "She has a normal respiratory rate"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Farmers may describe gait or posture changes without explicitly calling the cow lame."
+            },
+            {
+                "prompt": "Which management factor can increase the risk of poor bovine foot health?",
+                "options": [
+                    "Wet abrasive concrete and prolonged standing",
+                    "Appropriate cubicle comfort and dry walkways",
+                    "Regular locomotion scoring with early intervention",
+                    "Good transition-cow nutrition"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Harsh flooring and poor housing hygiene increase the risk of claw disease and lameness."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Identify safety concerns around foot trimming, how a cow can be safely restrained including features of a foot trimming crush and additional aids to restraint such as the use of analgesia to prevent the cow reacting to painful stimuli",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a foot trimming crush during bovine claw work?",
+                "options": [
+                    "Restrain the cow safely while providing controlled access to the feet",
+                    "Immobilise only the head while leaving the limbs free",
+                    "Allow trimming without any need for operator training",
+                    "Reduce the need to consider cow welfare"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A proper trimming crush improves both safety and controlled access to the feet."
+            },
+            {
+                "prompt": "Which statement best explains why analgesia should be considered during painful foot procedures?",
+                "options": [
+                    "Pain can cause struggling, worsen welfare, and increase safety risk for both cow and handlers",
+                    "Analgesia is used only to speed up hoof horn growth",
+                    "Pain does not affect restraint quality in cattle",
+                    "Analgesia replaces the need for safe restraint"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Analgesia is important for welfare and can reduce reactive movement during painful procedures."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Summarise the anatomy of the bovine distal limb including bones, tendons and joints, veins and nerves.",
+        "quiz": [
+            {
+                "prompt": "Which structure carries weight distally and forms the main axis of each bovine digit?",
+                "options": [
+                    "The phalanges and interphalangeal joints",
+                    "The patella",
+                    "The radial head",
+                    "The olecranon tuber"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The phalanges and their joints form the core weight-bearing distal digit."
+            },
+            {
+                "prompt": "Which tendon is a major flexor structure of the bovine distal limb?",
+                "options": [
+                    "Deep digital flexor tendon",
+                    "Common calcanean tendon only",
+                    "Long digital extensor tendon only",
+                    "Bicipital tendon"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The deep digital flexor tendon is a key flexor of the distal digit."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Describe the cycle of growth and wear on horn which has led to an overgrown hoof.",
+        "quiz": [
+            {
+                "prompt": "An overgrown bovine hoof usually develops because:",
+                "options": [
+                    "Horn production exceeds normal wear over time",
+                    "Horn stops growing completely",
+                    "The digital cushion ossifies",
+                    "Claw horn becomes avascular after calving"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Overgrowth occurs when hoof horn growth outpaces normal wear."
+            },
+            {
+                "prompt": "Which management situation is most likely to reduce natural hoof wear?",
+                "options": [
+                    "Soft housing surfaces with limited abrasive walking",
+                    "Regular walking on suitable tracks",
+                    "Balanced trimming at appropriate intervals",
+                    "Normal weight distribution between claws"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reduced abrasive wear contributes to overgrowth."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Define the five cardinal signs of inflammation, identify which of these are present in a lame cow",
+        "quiz": [
+            {
+                "prompt": "Which of the following is one of the five cardinal signs of inflammation?",
+                "options": [
+                    "Rubor",
+                    "Syncope",
+                    "Cyanosis",
+                    "Arrhythmia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Redness, heat, swelling, pain, and loss of function are the cardinal signs of inflammation."
+            },
+            {
+                "prompt": "In a lame cow with an inflamed claw lesion, which cardinal sign is most directly reflected by altered gait?",
+                "options": [
+                    "Loss of function",
+                    "Pallor",
+                    "Tachypnoea",
+                    "Hypothermia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Altered use of the limb reflects loss of function due to pain and inflammation."
+            }
+        ]
+    }
+]

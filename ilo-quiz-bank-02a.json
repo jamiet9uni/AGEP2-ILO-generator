@@ -1,0 +1,182 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "List appropriate questions to ask the owner of an emergency case both over the telephone and in the clinic and explain why gaining this information is important",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "Describe how to perform a triage assessment, primary survey (respiratory, cardiovascular, neurological and urinary) and secondary survey",
+        "quiz": [
+            {
+                "prompt": "What is the first aim of triage and the primary survey in an emergency patient?",
+                "options": [
+                    "Identify and stabilise immediately life-threatening abnormalities",
+                    "Establish the final diagnosis before treatment",
+                    "Perform every non-urgent test first",
+                    "Delay intervention until all history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage and primary survey focus on immediate threats to life."
+            },
+            {
+                "prompt": "Which finding most strongly supports hypovolaemic shock rather than simple dehydration alone?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with a normal heart rate",
+                    "A dry hair coat only",
+                    "Isolated gingivitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important cardiovascular compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "Explain how to stabilise life-threatening abnormalities identified during triage and primary survey",
+        "quiz": [
+            {
+                "prompt": "What is the first aim of triage and the primary survey in an emergency patient?",
+                "options": [
+                    "Identify and stabilise immediately life-threatening abnormalities",
+                    "Establish the final diagnosis before treatment",
+                    "Perform every non-urgent test first",
+                    "Delay intervention until all history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage and primary survey focus on immediate threats to life."
+            },
+            {
+                "prompt": "Which finding most strongly supports hypovolaemic shock rather than simple dehydration alone?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with a normal heart rate",
+                    "A dry hair coat only",
+                    "Isolated gingivitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important cardiovascular compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "Explain the different presenting signs and treatment for hypovolaemic shock and dehydration",
+        "quiz": [
+            {
+                "prompt": "What is the first aim of triage and the primary survey in an emergency patient?",
+                "options": [
+                    "Identify and stabilise immediately life-threatening abnormalities",
+                    "Establish the final diagnosis before treatment",
+                    "Perform every non-urgent test first",
+                    "Delay intervention until all history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage and primary survey focus on immediate threats to life."
+            },
+            {
+                "prompt": "Which finding most strongly supports hypovolaemic shock rather than simple dehydration alone?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with a normal heart rate",
+                    "A dry hair coat only",
+                    "Isolated gingivitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important cardiovascular compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "List appropriate tests for inclusion in an emergency database, and explain the relevance of these tests",
+        "quiz": [
+            {
+                "prompt": "What is the first aim of triage and the primary survey in an emergency patient?",
+                "options": [
+                    "Identify and stabilise immediately life-threatening abnormalities",
+                    "Establish the final diagnosis before treatment",
+                    "Perform every non-urgent test first",
+                    "Delay intervention until all history is complete"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage and primary survey focus on immediate threats to life."
+            },
+            {
+                "prompt": "Which finding most strongly supports hypovolaemic shock rather than simple dehydration alone?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with a normal heart rate",
+                    "A dry hair coat only",
+                    "Isolated gingivitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important cardiovascular compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "The Small Animal Emergency Patient",
+        "ilo": "Apply this information to case examples to create logical treatment and diagnostic plans for emergency cases.",
+        "quiz": [
+            {
+                "prompt": "Which statement about this information to case examples to create logical treatment and diagnostic plans for emergency cases is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of this information to case examples to create logical treatment and diagnostic plans for emergency cases",
+                    "this information to case examples to create logical treatment and diagnostic plans for emergency cases can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "this information to case examples to create logical treatment and diagnostic plans for emergency cases has no relevance to diagnosis or management as described as described",
+                    "this information to case examples to create logical treatment and diagnostic plans for emergency cases can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects this information to case examples to create logical treatment and diagnostic plans for emergency cases."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on this information to case examples to create logical treatment and diagnostic plans for emergency cases correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of this information to case examples to create logical treatment and diagnostic plans for emergency cases",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches this information to case examples to create logical treatment and diagnostic plans for emergency cases."
+            }
+        ]
+    }
+]

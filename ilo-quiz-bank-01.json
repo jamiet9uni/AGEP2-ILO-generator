@@ -1,0 +1,392 @@
+[
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "How do you induce and maintain General Anaesthesia?",
+        "ilo": "Explain the importance of protecting the airway and describe how to identify common problems with the animalâ€™s airway.",
+        "quiz": [
+            {
+                "prompt": "What is the main reason to protect the airway during anaesthesia?",
+                "options": [
+                    "To maintain oxygen delivery and reduce the risk of airway obstruction or aspiration",
+                    "To increase the vaporiser setting automatically",
+                    "To avoid all monitoring",
+                    "To replace patient positioning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Airway protection is central to oxygenation and patient safety under anaesthesia."
+            },
+            {
+                "prompt": "After induction, what is a key sign that airway management should be reassessed urgently?",
+                "options": [
+                    "Poor chest movement with absent airflow",
+                    "Normal capnography and pink mucous membranes",
+                    "A stable heart rate only",
+                    "A warm ear pinna"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Poor airflow and inadequate chest movement suggest an airway problem that needs urgent reassessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "Incisions and Retractions",
+        "ilo": "Be able to list Halstedâ€™s Principles of Surgery",
+        "quiz": [
+            {
+                "prompt": "Halsted's principles are intended primarily to achieve what surgical outcome?",
+                "options": [
+                    "Reduced tissue trauma and improved wound healing",
+                    "Longer incision lines in every case",
+                    "Routine use of drains regardless of need",
+                    "Avoidance of all haemostasis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Halsted's principles are the classic framework for minimising tissue trauma and promoting healing."
+            },
+            {
+                "prompt": "Which of the following fits Halsted's principles best?",
+                "options": [
+                    "Gentle tissue handling and meticulous haemostasis",
+                    "Rough retraction to improve speed",
+                    "Leaving dead space to reduce suture use",
+                    "Ignoring asepsis if the wound is small"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Gentle handling and effective haemostasis are core Halsted principles."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "Incisions and Retractions",
+        "ilo": "Describe how to achieve Halstedâ€™s Principles through appropriate:; Incisions; Dissections; Haemostasis; Tissue retraction; Tissue handling; Lavage and Suction",
+        "quiz": [
+            {
+                "prompt": "Which principle best reflects Halsted's approach to tissue handling?",
+                "options": [
+                    "Minimise trauma and preserve tissue viability",
+                    "Retract as forcefully as possible",
+                    "Prioritise speed over haemostasis",
+                    "Avoid lavage in contaminated surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Halsted's principles emphasise gentle technique and preservation of tissue viability."
+            },
+            {
+                "prompt": "What best explains why effective haemostasis important during surgery?",
+                "options": [
+                    "It improves visibility and reduces tissue damage from uncontrolled bleeding",
+                    "It eliminates the need for asepsis",
+                    "It makes tissue retraction unnecessary",
+                    "It replaces postoperative monitoring"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good haemostasis improves visibility and limits avoidable tissue trauma."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "How do you monitor general anaesthesia? Part B",
+        "ilo": "Describe the importance of monitoring body temperature during anaesthesia ; You should have already engaged with the flipped classroom material prior to attending this lecture; Please review/ refer to previous lecture titled â€˜monitoring the cardiorespiratory systemâ€™ with Dr Emma Love",
+        "quiz": [
+            {
+                "prompt": "What best explains why anaesthetic monitoring important?",
+                "options": [
+                    "It helps detect developing problems before they become severe",
+                    "It only documents the case after recovery",
+                    "Monitoring is optional in short procedures",
+                    "It replaces pre-anaesthetic assessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Monitoring helps detect physiological compromise early."
+            },
+            {
+                "prompt": "What is the value of an anaesthetic record?",
+                "options": [
+                    "It provides a structured record of trends, interventions, and events",
+                    "It is only for legal disputes",
+                    "It replaces direct patient observation",
+                    "It is unnecessary if digital monitors are present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The anaesthetic record tracks trends and interventions."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "What do you do when things aren't going to plan during anaesthesia?",
+        "ilo": "Explain what problems may be encountered with the animalâ€™s respiratory, cardiovascular and gastrointestinal systems during anaesthesia and discuss how you would identify, manage and, if possible, prevent them",
+        "quiz": [
+            {
+                "prompt": "If SpO2 falls during anaesthesia, what is the first priority?",
+                "options": [
+                    "Check the patient and airway while ensuring oxygen delivery is adequate",
+                    "Increase anaesthetic depth immediately",
+                    "Ignore the reading unless blood pressure also falls",
+                    "Disconnect the breathing system"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Falling SpO2 should trigger rapid assessment of the patient, airway, and oxygen delivery."
+            },
+            {
+                "prompt": "Which intervention is commonly used when hypotension persists during anaesthesia?",
+                "options": [
+                    "Review anaesthetic depth and support circulation appropriately",
+                    "Increase vaporiser setting regardless of cause",
+                    "Stop all monitoring to reduce stress",
+                    "Assume it is always equipment error"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Persistent hypotension requires reassessment of anaesthetic depth and circulatory support."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Lecture",
+        "title": "Equine Sedation and Anaesthesia in the Field",
+        "ilo": "Discuss the clinical use of xylazine, detomidine and romifidine and alpha2-adrenoreceptor agonist â€“ opioid combinations",
+        "quiz": [
+            {
+                "prompt": "Which alpha2 agonist is commonly used for equine standing sedation?",
+                "options": [
+                    "Detomidine",
+                    "Furosemide",
+                    "Atropine",
+                    "Diazepam alone"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Detomidine is commonly used for standing sedation in horses."
+            },
+            {
+                "prompt": "What best explains might an opioid be combined with an alpha2 agonist in the horse?",
+                "options": [
+                    "To improve sedation and analgesia for some procedures",
+                    "To abolish all risk of ataxia",
+                    "To replace local anaesthesia completely",
+                    "To prevent all cardiovascular effects"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Opioid combinations may improve sedation and analgesia."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Flipped Classroom",
+        "title": "Clinical Pathology: Approach to the PUPD Patient - Part B",
+        "ilo": "Apply pathophysiological knowledge and pattern recognition to the interpretation of blood and urine biochemistry abnormalities associated with protein, glucose, and basic lipid metabolism, in different animal speciesâ€‹",
+        "quiz": [
+            {
+                "prompt": "Which sign is commonly associated with clinically significant hypercalcaemia in dogs and cats?",
+                "options": [
+                    "Polyuria and polydipsia",
+                    "Marked regenerative anaemia",
+                    "Severe pruritic dermatitis",
+                    "Immediate cyanosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypercalcaemia commonly causes PUPD among other systemic signs."
+            },
+            {
+                "prompt": "What links calcium disorders to a diagnostic approach for PUPD?",
+                "options": [
+                    "Calcium abnormalities can impair renal concentrating ability and contribute to PUPD",
+                    "They affect only the musculoskeletal system",
+                    "They never alter renal function",
+                    "They are relevant only in poultry"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Calcium disorders can interfere with renal concentrating ability and lead to PUPD."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Flipped Classroom",
+        "title": "Clinical Pathology: Approach to the PUPD Patient - Part B",
+        "ilo": "Apply pathophysiological knowledge and pattern recognition to the interpretation of changes in biochemistry associated with pancreas, liver, gastrointestinal tract, muscle, and kidney pathology, in different animal speciesâ€‹",
+        "quiz": [
+            {
+                "prompt": "Which sign is commonly associated with clinically significant hypercalcaemia in dogs and cats?",
+                "options": [
+                    "Polyuria and polydipsia",
+                    "Marked regenerative anaemia",
+                    "Severe pruritic dermatitis",
+                    "Immediate cyanosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypercalcaemia commonly causes PUPD among other systemic signs."
+            },
+            {
+                "prompt": "What links calcium disorders to a diagnostic approach for PUPD?",
+                "options": [
+                    "Calcium abnormalities can impair renal concentrating ability and contribute to PUPD",
+                    "They affect only the musculoskeletal system",
+                    "They never alter renal function",
+                    "They are relevant only in poultry"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Calcium disorders can interfere with renal concentrating ability and lead to PUPD."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Flipped Classroom",
+        "title": "Clinical Pathology: Approach to the PUPD Patient - Part B",
+        "ilo": "Apply pathophysiological knowledge and pattern recognition to the interpretation of biochemistry abnormalities associated with electrolyte (Na+, K+, Cl-) and mineral (PO43-, Ca2+) changesâ€‹",
+        "quiz": [
+            {
+                "prompt": "Which sign is commonly associated with clinically significant hypercalcaemia in dogs and cats?",
+                "options": [
+                    "Polyuria and polydipsia",
+                    "Marked regenerative anaemia",
+                    "Severe pruritic dermatitis",
+                    "Immediate cyanosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypercalcaemia commonly causes PUPD among other systemic signs."
+            },
+            {
+                "prompt": "What links calcium disorders to a diagnostic approach for PUPD?",
+                "options": [
+                    "Calcium abnormalities can impair renal concentrating ability and contribute to PUPD",
+                    "They affect only the musculoskeletal system",
+                    "They never alter renal function",
+                    "They are relevant only in poultry"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Calcium disorders can interfere with renal concentrating ability and lead to PUPD."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "CBL",
+        "title": "Mobility Matters",
+        "ilo": "Define the AHDB Dairy mobility score and the descriptors for scores 0 â€“ 3; Analyse the use of Mobility scoring on farm; considering it's validity, reliability and repeatability.",
+        "quiz": [
+            {
+                "prompt": "In a lameness or mobility scoring system, what does a higher score usually indicate?",
+                "options": [
+                    "More severe gait abnormality or compromised locomotion",
+                    "Improved locomotor performance",
+                    "Normal gait with no welfare concern",
+                    "Reduced need for reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Higher mobility or lameness scores generally indicate more severe gait abnormality."
+            },
+            {
+                "prompt": "What is the main benefit of repeatable mobility scoring on farm?",
+                "options": [
+                    "It supports consistent monitoring of lameness prevalence and response to interventions",
+                    "It replaces clinical examination of individual animals",
+                    "It only matters for legal paperwork",
+                    "It is useful only if done once"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Repeatable scoring helps monitor herd-level lameness and response to management changes."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Introduction to Autonomic Nervous System Pharmacology",
+        "ilo": "Sympathomimetics: Epinephrine, Î±2-agonists, phenylephrine, dobutamine and clenbuterolâ€‹; Sympatholytics: Atipamezoleâ€‹, Atenolol & Esmolol; Parasympathomimetics: Neostigmineâ€‹; Parasympatholytics: Atropine, glycopyrrolateâ€‹",
+        "quiz": [
+            {
+                "prompt": "Which class of autonomic drug directly mimics sympathetic nervous system activity?",
+                "options": [
+                    "Sympathomimetics",
+                    "Sympatholytics",
+                    "Parasympatholytics",
+                    "Antifibrinolytics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sympathomimetics mimic sympathetic activity at adrenergic receptors."
+            },
+            {
+                "prompt": "Atropine and glycopyrrolate are best classified as:",
+                "options": [
+                    "Parasympatholytics",
+                    "Parasympathomimetics",
+                    "Sympatholytics",
+                    "Immunosuppressants"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Atropine and glycopyrrolate are antimuscarinic parasympatholytic drugs."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Anaesthesia and the Environment",
+        "ilo": "Discuss the concept of lower carbon anaesthesia, including â€˜lower flowâ€™ and â€˜low flowâ€™ anaesthesia",
+        "quiz": [
+            {
+                "prompt": "What best explains why some inhalational anaesthetics have a higher environmental impact than others?",
+                "options": [
+                    "They differ in global warming potential and atmospheric persistence",
+                    "Only oxygen flow determines environmental impact",
+                    "All volatile agents have identical environmental effects",
+                    "Environmental impact depends only on bottle colour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Volatile agents differ markedly in global warming potential and persistence."
+            },
+            {
+                "prompt": "What is a practical way to reduce the carbon footprint of volatile anaesthesia when clinically appropriate?",
+                "options": [
+                    "Use lower fresh gas flows and minimise unnecessary waste",
+                    "Increase fresh gas flow in every case",
+                    "Leave vaporizers on between cases",
+                    "Replace monitoring with shorter anaesthetics"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lower-flow techniques and waste reduction can reduce environmental impact."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Drugs and the law",
+        "ilo": "Define the categories of â€˜controlled drugsâ€™ and outline the relevance of each to the Veterinary Surgeon",
+        "quiz": [
+            {
+                "prompt": "What makes controlled drug categories important to the veterinary surgeon?",
+                "options": [
+                    "They determine legal requirements for storage, record keeping, prescribing, and supply",
+                    "They only affect the colour of the label",
+                    "They are unrelated to legal responsibility",
+                    "They apply only in human hospitals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Controlled drug categories affect legal handling, storage, prescribing, and record keeping."
+            },
+            {
+                "prompt": "Which is a key legal duty when handling controlled drugs in practice?",
+                "options": [
+                    "Maintain compliant storage and accurate records",
+                    "Store them with any general consumable",
+                    "Delegate legal responsibility to the owner",
+                    "Treat all schedules identically without checking the law"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Controlled drugs require compliant storage and appropriate records."
+            }
+        ]
+    }
+]

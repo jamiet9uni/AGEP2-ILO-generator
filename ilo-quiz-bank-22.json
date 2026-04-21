@@ -1,0 +1,332 @@
+[
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Outline how to obtain a clear ultrasonographic image of the check ligament with regard to its orientation and describe how artefacts can mimic lesions",
+        "quiz": [
+            {
+                "prompt": "What adjustment is most important for obtaining a clear ultrasound image of the check ligament?",
+                "options": [
+                    "Align the probe to minimise anisotropy relative to tendon fibre direction",
+                    "Always use the steepest probe angle possible",
+                    "Scan only in transverse section",
+                    "Avoid clipping or coupling medium"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Probe orientation relative to the fibres is critical because anisotropy can create false lesions."
+            },
+            {
+                "prompt": "Which statement best explains why anisotropy can mimic tendon or ligament pathology on ultrasound?",
+                "options": [
+                    "Malalignment of the probe makes normal fibres appear artificially hypoechoic",
+                    "It increases blood flow inside the tendon",
+                    "It changes the actual collagen composition during scanning",
+                    "It causes immediate fibre rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Anisotropy is an imaging artefact, not true structural damage."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the appearance of the palmar metacarpal structures on ultrasound and explain how you would obtain transverse and longitudinal images of this region",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why both transverse and longitudinal ultrasound images are useful in tendon assessment?",
+                "options": [
+                    "They provide complementary information about lesion location, size, and fibre alignment",
+                    "Longitudinal images replace all need for transverse views",
+                    "Transverse views cannot show any lesion information",
+                    "Only one plane is ever needed if the horse is lame"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Both planes are needed to interpret tendon structure and pathology properly."
+            },
+            {
+                "prompt": "Normal palmar metacarpal tendon structures on ultrasound are expected to appear:",
+                "options": [
+                    "Relatively echogenic with organised fibre pattern",
+                    "Gas-filled and strongly shadowing throughout",
+                    "Completely anechoic like synovial fluid",
+                    "Irregularly mineralised in every normal horse"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Normal tendons and ligaments show organised echogenic fibre structure."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "List alternative imaging methods for further examination of the equine distal limb and briefly explain the benefits and limitations of each method",
+        "quiz": [
+            {
+                "prompt": "Which imaging modality provides cross-sectional detail without superimposition in the equine distal limb?",
+                "options": [
+                    "Computed tomography",
+                    "Plain radiography only",
+                    "Thermography only",
+                    "Static endoscopy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. CT provides detailed cross-sectional imaging without superimposition."
+            },
+            {
+                "prompt": "What is a major limitation of radiography when compared with advanced imaging of the distal limb?",
+                "options": [
+                    "Superimposition of complex structures can obscure pathology",
+                    "It cannot image bone",
+                    "It is always more expensive than MRI",
+                    "It requires general anaesthesia in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Superimposition is a key limitation of radiography in complex anatomical regions."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the process of healing in a tendon with relation to collagen type, orientation and organization",
+        "quiz": [
+            {
+                "prompt": "During early tendon healing, which collagen type increases before later remodelling toward a stronger matrix?",
+                "options": [
+                    "Type III collagen",
+                    "Type II collagen",
+                    "Type IV collagen",
+                    "Type IX collagen"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Early repair tissue contains more type III collagen before remodelling progresses."
+            },
+            {
+                "prompt": "Which statement best explains why healed tendon is often biomechanically weaker than normal tendon?",
+                "options": [
+                    "Repaired tissue may have less organised collagen alignment than normal tendon",
+                    "It contains no collagen after injury",
+                    "Healing converts tendon entirely into cartilage",
+                    "All healed tendon becomes hyperelastic and stronger than before"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scar tissue tends to be less well organised than normal tendon matrix."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "State the time frame for tendon healing",
+        "quiz": [
+            {
+                "prompt": "How should tendon healing in the horse be viewed clinically?",
+                "options": [
+                    "As a prolonged process taking many months rather than days or a few weeks",
+                    "As complete within 48 hours",
+                    "As faster than epithelial wound healing",
+                    "As independent of lesion severity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tendon healing is prolonged and rehabilitation timelines are long."
+            },
+            {
+                "prompt": "Which statement best explains why the long healing time of equine tendon injuries matters for case management?",
+                "options": [
+                    "Return-to-work plans and monitoring must account for slow tissue remodelling",
+                    "It removes the need for follow-up imaging",
+                    "It means reinjury is impossible after the first month",
+                    "It has no effect on prognosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Slow healing affects prognosis, rehabilitation, and monitoring."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "State that the junction between scar and healthy tissue will be a weak point and predisposed to future injury",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why the junction between scar tissue and normal tendon is a common site of reinjury?",
+                "options": [
+                    "Mechanical properties change abruptly across the interface, creating a stress concentration",
+                    "Healthy tendon is less vascular than scar tissue",
+                    "The interface is always replaced by bone",
+                    "The tendon becomes insensitive to load at the junction"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Differences in tissue organisation and mechanics make the junction vulnerable."
+            },
+            {
+                "prompt": "What is the main clinical implication of a weak scar-normal tendon junction?",
+                "options": [
+                    "Graduated rehabilitation is important because premature loading increases the risk of re-injury",
+                    "The horse can return to full athletic work immediately once the swelling subsides",
+                    "Ultrasound monitoring has no value after injury",
+                    "Only the opposite limb is at risk"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The weak interface is one reason careful rehabilitation is essential."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "State the drugs licensed for sedation of horses in the UK",
+        "quiz": [
+            {
+                "prompt": "Which drug class is central to standing sedation of horses in routine clinical practice?",
+                "options": [
+                    "Alpha-2 agonists",
+                    "Loop diuretics",
+                    "Proton pump inhibitors",
+                    "Fluoroquinolones"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Alpha-2 agonists are central to routine standing equine sedation."
+            },
+            {
+                "prompt": "Which drug is a commonly licensed equine sedative in the UK?",
+                "options": [
+                    "Detomidine",
+                    "Cefalexin",
+                    "Lidocaine as sole sedative",
+                    "Carprofen"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Detomidine is one of the commonly used licensed equine sedatives."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Outline how you would approach sedating a \"needle-shy\" horse and outline options for oral administration of sedatives and intramuscular administration",
+        "quiz": [
+            {
+                "prompt": "What is a useful strategy when a horse is too needle-shy for immediate intravenous sedation?",
+                "options": [
+                    "Consider oral or intramuscular sedation as part of a low-stress handling plan",
+                    "Avoid sedation completely regardless of risk",
+                    "Proceed directly to general anaesthesia in the yard",
+                    "Use restraint alone without regard to welfare or safety"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Alternative routes may be needed when IV access is initially unsafe or impractical."
+            },
+            {
+                "prompt": "Which statement best explains why a staged sedation plan is important in a needle-shy horse?",
+                "options": [
+                    "It can improve safety for both handlers and horse while allowing procedures to proceed more calmly",
+                    "It guarantees that no monitoring is required",
+                    "It removes the need to think about drug onset time",
+                    "It ensures oral drugs act faster than intravenous drugs"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Planning route, onset, and handling is essential in difficult sedation cases."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Outline the costs associated with a visit to scan a horses tendon",
+        "quiz": [
+            {
+                "prompt": "Which factor contributes directly to the cost of an ambulatory tendon scan visit?",
+                "options": [
+                    "Travel time, equipment use, and professional interpretation",
+                    "Only the price of the ultrasound gel",
+                    "Only the cost of shoeing the horse",
+                    "The number of teeth in the horse's mouth"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ambulatory imaging costs include travel, professional time, equipment, and interpretation."
+            },
+            {
+                "prompt": "Which statement best explains the value of discussing expected costs before tendon imaging?",
+                "options": [
+                    "It supports informed decision-making and planning for follow-up care",
+                    "It is relevant only if the horse is insured",
+                    "It removes the need to explain likely findings",
+                    "It guarantees that no further scans will be needed"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cost discussion is part of good client communication and case planning."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Identify the qualifications that physiotherapists may have and the groups that they have membership of",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why it is important to know a physiotherapist's qualifications and professional affiliation?",
+                "options": [
+                    "It helps assess training, accountability, and whether referral is appropriate",
+                    "It determines the horse's vaccination status",
+                    "It replaces the need for veterinary diagnosis",
+                    "It is relevant only in human medicine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Qualifications and membership help assess professional standards and appropriateness."
+            },
+            {
+                "prompt": "A practitioner's professional membership is useful because it may indicate:",
+                "options": [
+                    "Standards of training, governance, or code-of-conduct expectations",
+                    "That veterinary referral is never needed",
+                    "That the practitioner can prescribe medicines independently",
+                    "That the practitioner may perform any surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Membership may indicate recognised standards and governance."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Identify the alternative practitioners which might advertise themselves for treatment of orthopaedic issues in horses",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why clinicians should recognise the range of alternative practitioners advertising orthopaedic treatments for horses?",
+                "options": [
+                    "Owners may seek or ask about them, so informed discussion of scope and evidence is important",
+                    "Because all alternative practitioners are legally equivalent to veterinary surgeons",
+                    "Because evidence appraisal is unnecessary if a treatment is popular",
+                    "Because orthopaedic cases never involve owner choice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners may encounter many advertised options, so clinicians should discuss evidence and limitations clearly."
+            },
+            {
+                "prompt": "What is the most important professional issue when discussing alternative practitioners with owners?",
+                "options": [
+                    "Understanding scope of practice and the evidence base behind the claimed treatment",
+                    "Assuming all advertised treatments are harmful",
+                    "Ignoring the owner's questions entirely",
+                    "Choosing solely on the basis of social media popularity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Scope, regulation, and evidence are central when discussing alternative practitioners."
+            }
+        ]
+    }
+]

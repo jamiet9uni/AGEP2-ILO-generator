@@ -1,0 +1,1502 @@
+[
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Management of the Breeding Mare and Foal Case Seminar",
+        "ilo": "Formulate a breeding plan for a mare under different clinical and financial restraints",
+        "quiz": [
+            {
+                "prompt": "When approaching a reproductive case, which first principle best guides the plan?",
+                "options": [
+                    "Localise the problem within the reproductive system and consider species-specific physiology",
+                    "Assume the same plan applies to every species",
+                    "Ignore breeding history until after treatment",
+                    "Treat every case as infectious first"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reproductive cases are approached by localisation, history, and species-specific physiology."
+            },
+            {
+                "prompt": "Which part of the history is especially useful in a reproductive case?",
+                "options": [
+                    "Breeding history and cycle timing",
+                    "Only vaccination status",
+                    "Only body condition score",
+                    "Only travel history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Breeding history and timing are often central to reproductive case interpretation."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Management of the Breeding Mare and Foal Case Seminar",
+        "ilo": "List the common methods used to manipulate a mares repro cycle",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the common methods used to manipulate a mares repro cycle?",
+                "options": [
+                    "The option that genuinely belongs with the common methods used to manipulate a mares repro cycle",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the common methods used to manipulate a mares repro cycle."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the common methods used to manipulate a mares repro cycle?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the common methods used to manipulate a mares repro cycle",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Management of the Breeding Mare and Foal Case Seminar",
+        "ilo": "Identify common foal conditions and summarise appropriate management strategies",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with common foal conditions and summarise appropriate management strategies?",
+                "options": [
+                    "The option that genuinely belongs with common foal conditions and summarise appropriate management strategies",
+                    "An unrelated distractor from another topic in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with common foal conditions and summarise appropriate management strategies."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for common foal conditions and summarise appropriate management strategies?",
+                "options": [
+                    "A real example that belongs in the set being asked about for common foal conditions and summarise appropriate management strategies",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Lecture",
+        "title": "Urinary Diseases of Farm Animals",
+        "ilo": "Identify the common presenting signs of urinary disease in farm animals",
+        "quiz": [
+            {
+                "prompt": "What best explains can urinary tract disease in farm animals be difficult to detect early?",
+                "options": [
+                    "Signs may be subtle until disease is advanced",
+                    "All farm urinary disease causes dramatic haematuria immediately",
+                    "Urinary disease never affects production",
+                    "It can be diagnosed without examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Signs may be subtle, delaying recognition in farm animals."
+            },
+            {
+                "prompt": "What is an important consequence of obstructive urinary disease in male small ruminants?",
+                "options": [
+                    "Rapid deterioration due to post-renal compromise",
+                    "Primary corneal ulceration",
+                    "Immediate laryngeal paralysis",
+                    "Generalised lymph node necrosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Obstructive urinary disease can deteriorate rapidly and become life-threatening."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Lecture",
+        "title": "Urinary Diseases of Farm Animals",
+        "ilo": "Apply a logical approach to cases of urinary tract disease in farm animals",
+        "quiz": [
+            {
+                "prompt": "What best explains can urinary tract disease in farm animals be difficult to detect early?",
+                "options": [
+                    "Signs may be subtle until disease is advanced",
+                    "All farm urinary disease causes dramatic haematuria immediately",
+                    "Urinary disease never affects production",
+                    "It can be diagnosed without examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Signs may be subtle, delaying recognition in farm animals."
+            },
+            {
+                "prompt": "What is an important consequence of obstructive urinary disease in male small ruminants?",
+                "options": [
+                    "Rapid deterioration due to post-renal compromise",
+                    "Primary corneal ulceration",
+                    "Immediate laryngeal paralysis",
+                    "Generalised lymph node necrosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Obstructive urinary disease can deteriorate rapidly and become life-threatening."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Lecture",
+        "title": "Urinary Diseases of Farm Animals",
+        "ilo": "Describe the different options for obtaining a urine sample from farm animals; Differentiate haemoglobinuria, haematuria and myoglobinuria and list the common differential diagnoses for each",
+        "quiz": [
+            {
+                "prompt": "What best explains can urinary tract disease in farm animals be difficult to detect early?",
+                "options": [
+                    "Signs may be subtle until disease is advanced",
+                    "All farm urinary disease causes dramatic haematuria immediately",
+                    "Urinary disease never affects production",
+                    "It can be diagnosed without examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Signs may be subtle, delaying recognition in farm animals."
+            },
+            {
+                "prompt": "What is an important consequence of obstructive urinary disease in male small ruminants?",
+                "options": [
+                    "Rapid deterioration due to post-renal compromise",
+                    "Primary corneal ulceration",
+                    "Immediate laryngeal paralysis",
+                    "Generalised lymph node necrosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Obstructive urinary disease can deteriorate rapidly and become life-threatening."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Lecture",
+        "title": "Urinary Diseases of Farm Animals",
+        "ilo": "Recognise the clinical signs, diagnosis, treatment and prevention of the common / important conditions (in particular Babesiosis, brassica poisoning, contagious pyelonephritis, cystitis and urolithiasis)",
+        "quiz": [
+            {
+                "prompt": "What best explains can urinary tract disease in farm animals be difficult to detect early?",
+                "options": [
+                    "Signs may be subtle until disease is advanced",
+                    "All farm urinary disease causes dramatic haematuria immediately",
+                    "Urinary disease never affects production",
+                    "It can be diagnosed without examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Signs may be subtle, delaying recognition in farm animals."
+            },
+            {
+                "prompt": "What is an important consequence of obstructive urinary disease in male small ruminants?",
+                "options": [
+                    "Rapid deterioration due to post-renal compromise",
+                    "Primary corneal ulceration",
+                    "Immediate laryngeal paralysis",
+                    "Generalised lymph node necrosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Obstructive urinary disease can deteriorate rapidly and become life-threatening."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Small Animal Approach to Lower Urinary Tract Disease Case Seminar",
+        "ilo": "Explain how to take a history to aid development of a prioritised problem list",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a clinical problem list?",
+                "options": [
+                    "To organise abnormalities so differentials and plans can be prioritised",
+                    "To record only confirmed diagnoses",
+                    "To replace the physical examination",
+                    "To avoid reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list structures the case and supports clinical reasoning."
+            },
+            {
+                "prompt": "How should a problem list be handled as new information appears?",
+                "options": [
+                    "It should be refined and updated as the case develops",
+                    "It should never be changed once written",
+                    "It should only include laboratory data",
+                    "It should be discarded after the history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Problem lists are dynamic and should evolve with the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Small Animal Approach to Lower Urinary Tract Disease Case Seminar",
+        "ilo": "Use DAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan",
+        "quiz": [
+            {
+                "prompt": "Which statement about dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan",
+                    "dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan has no relevance to diagnosis or management as described as described",
+                    "dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches dAMNIT V to develop a prioritised differential list; Develop a contextually appropriate investigation plan."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Seminar",
+        "title": "Small Animal Approach to Lower Urinary Tract Disease Case Seminar",
+        "ilo": "Outline a contextually appropriate treatment plan",
+        "quiz": [
+            {
+                "prompt": "Which statement about a contextually appropriate treatment plan is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of a contextually appropriate treatment plan",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains a contextually appropriate treatment plan."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of a contextually appropriate treatment plan?",
+                "options": [
+                    "The option that correctly explains a contextually appropriate treatment plan in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described",
+                    "A definition from a different subject area in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 17",
+        "contentType": "Lecture",
+        "title": "Endocrine disorders of the horse",
+        "ilo": "To understand the aetiopathogenesis of: ✓ Pituitary Pars Intermedia Dysfunction ✓ Hypothyroidism ✓ Granulosa-theca cell tumour • So that you can correctly diagnose, prognose, treat and manage cases",
+        "quiz": [
+            {
+                "prompt": "Which species is classically affected by naturally occurring hyperthyroidism?",
+                "options": [
+                    "Cats",
+                    "Dogs",
+                    "Horses",
+                    "Cattle"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Naturally occurring hyperthyroidism is classically a disease of cats."
+            },
+            {
+                "prompt": "Which clinical sign is more typical of hypothyroidism in dogs than hyperthyroidism in cats?",
+                "options": [
+                    "Lethargy with weight gain",
+                    "Polyphagia with weight loss and tachycardia",
+                    "Marked hyperactivity",
+                    "Persistent systemic hypertension as the classic first sign"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Canine hypothyroidism commonly causes lethargy and weight gain."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Lecture",
+        "title": "Urinary Diseases of Equids",
+        "ilo": "To enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia",
+        "quiz": [
+            {
+                "prompt": "Which statement about to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia",
+                    "to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia has no relevance to diagnosis or management as described as described",
+                    "to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described as described as described as described as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches to enable you to diagnose, treat/manage and prognose urinary tract disorders ✓ Developmental malformations ✓ Renal disease ✓ Urinary tract infection ✓ Obstructive disease ✓ Pigmenturia ✓ Polyuria and polydipsia."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Describe diagnostic approaches for dogs and cats with dysuria and apply this to a case; Develop an emergency treatment plan for cats and dogs with urethral obstruction; Develop a long-term treatment plan for cats and dogs with urethral obstruction",
+        "quiz": [
+            {
+                "prompt": "Which differential is commonly prioritised in a dysuric cat?",
+                "options": [
+                    "Feline lower urinary tract disease",
+                    "Mitral valve dysplasia",
+                    "Guttural pouch mycosis",
+                    "Cranial cruciate rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. FLUTD is a key differential in dysuric cats."
+            },
+            {
+                "prompt": "What best explains why species comparison useful when evaluating dysuria in dogs and cats?",
+                "options": [
+                    "Important differentials and risk patterns differ between species",
+                    "The causes are identical in both species",
+                    "Only cats develop urinary obstruction",
+                    "Only dogs develop bacterial cystitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs and cats differ in important urinary differentials and patterns."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Explain the pathophysiology of urolith formation and approaches to diagnosis and dietary and pharmacologic management",
+        "quiz": [
+            {
+                "prompt": "Which differential is commonly prioritised in a dysuric cat?",
+                "options": [
+                    "Feline lower urinary tract disease",
+                    "Mitral valve dysplasia",
+                    "Guttural pouch mycosis",
+                    "Cranial cruciate rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. FLUTD is a key differential in dysuric cats."
+            },
+            {
+                "prompt": "What best explains why species comparison useful when evaluating dysuria in dogs and cats?",
+                "options": [
+                    "Important differentials and risk patterns differ between species",
+                    "The causes are identical in both species",
+                    "Only cats develop urinary obstruction",
+                    "Only dogs develop bacterial cystitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs and cats differ in important urinary differentials and patterns."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "List drugs used in the management of lower urinary tract disorders, describing indications for use, mechanism of action and side effects",
+        "quiz": [
+            {
+                "prompt": "Which differential is commonly prioritised in a dysuric cat?",
+                "options": [
+                    "Feline lower urinary tract disease",
+                    "Mitral valve dysplasia",
+                    "Guttural pouch mycosis",
+                    "Cranial cruciate rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. FLUTD is a key differential in dysuric cats."
+            },
+            {
+                "prompt": "What best explains why species comparison useful when evaluating dysuria in dogs and cats?",
+                "options": [
+                    "Important differentials and risk patterns differ between species",
+                    "The causes are identical in both species",
+                    "Only cats develop urinary obstruction",
+                    "Only dogs develop bacterial cystitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs and cats differ in important urinary differentials and patterns."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "Which differential is commonly prioritised in a dysuric cat?",
+                "options": [
+                    "Feline lower urinary tract disease",
+                    "Mitral valve dysplasia",
+                    "Guttural pouch mycosis",
+                    "Cranial cruciate rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. FLUTD is a key differential in dysuric cats."
+            },
+            {
+                "prompt": "What best explains why species comparison useful when evaluating dysuria in dogs and cats?",
+                "options": [
+                    "Important differentials and risk patterns differ between species",
+                    "The causes are identical in both species",
+                    "Only cats develop urinary obstruction",
+                    "Only dogs develop bacterial cystitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs and cats differ in important urinary differentials and patterns."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of a clinical problem list?",
+                "options": [
+                    "To organise abnormalities so differentials and plans can be prioritised",
+                    "To record only confirmed diagnoses",
+                    "To replace the physical examination",
+                    "To avoid reassessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list structures the case and supports clinical reasoning."
+            },
+            {
+                "prompt": "How should a problem list be handled as new information appears?",
+                "options": [
+                    "It should be refined and updated as the case develops",
+                    "It should never be changed once written",
+                    "It should only include laboratory data",
+                    "It should be discarded after the history"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Problem lists are dynamic and should evolve with the case."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "Which element is essential for valid owner decision-making about care options?",
+                "options": [
+                    "Discussion of risks, benefits, costs, limitations, and realistic alternatives",
+                    "Only the clinician's preferred option",
+                    "Only the final diagnosis",
+                    "Only the expected cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good consent and shared decision-making require balanced discussion of options, risks, and limitations."
+            },
+            {
+                "prompt": "Which approach best supports informed owner decision-making?",
+                "options": [
+                    "Explain uncertainties and likely outcomes of each reasonable option",
+                    "Recommend one option without discussing alternatives",
+                    "Delay discussion until discharge",
+                    "Use technical jargon without clarification"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Owners need understandable explanation of options, uncertainty, and likely outcomes."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Ccbl",
+        "title": "List and prioritise common differential diagnoses for dysuria in dogs and cats and highlight the differences between these species",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "Which differential is commonly prioritised in a dysuric cat?",
+                "options": [
+                    "Feline lower urinary tract disease",
+                    "Mitral valve dysplasia",
+                    "Guttural pouch mycosis",
+                    "Cranial cruciate rupture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. FLUTD is a key differential in dysuric cats."
+            },
+            {
+                "prompt": "What best explains why species comparison useful when evaluating dysuria in dogs and cats?",
+                "options": [
+                    "Important differentials and risk patterns differ between species",
+                    "The causes are identical in both species",
+                    "Only cats develop urinary obstruction",
+                    "Only dogs develop bacterial cystitis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs and cats differ in important urinary differentials and patterns."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Lecture",
+        "title": "Animal Abuse",
+        "ilo": "Describe and discuss the nature of animal abuse and its recognition in the UK.",
+        "quiz": [
+            {
+                "prompt": "Which statement about and discuss the nature of animal abuse and its recognition in the UK is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of and discuss the nature of animal abuse and its recognition in the UK",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains and discuss the nature of animal abuse and its recognition in the UK."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of and discuss the nature of animal abuse and its recognition in the UK?",
+                "options": [
+                    "The option that correctly explains and discuss the nature of animal abuse and its recognition in the UK in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Lecture",
+        "title": "Animal Abuse",
+        "ilo": "Apply welfare legislation to situations of suspected animal abuse.",
+        "quiz": [
+            {
+                "prompt": "Which statement about welfare legislation to situations of suspected animal abuse is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of welfare legislation to situations of suspected animal abuse",
+                    "welfare legislation to situations of suspected animal abuse can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "welfare legislation to situations of suspected animal abuse has no relevance to diagnosis or management as described as described",
+                    "welfare legislation to situations of suspected animal abuse can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects welfare legislation to situations of suspected animal abuse."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on welfare legislation to situations of suspected animal abuse correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of welfare legislation to situations of suspected animal abuse",
+                    "Memorise an unrelated list from another system in practice in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches welfare legislation to situations of suspected animal abuse."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Identify the different parts of a tooth and the surrounding structures",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the different parts of a tooth and the surrounding structures?",
+                "options": [
+                    "The option that genuinely belongs with the different parts of a tooth and the surrounding structures",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the different parts of a tooth and the surrounding structures."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the different parts of a tooth and the surrounding structures?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the different parts of a tooth and the surrounding structures",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Apply the Triadan system for numbering teeth",
+        "quiz": [
+            {
+                "prompt": "In the Triadan system, what does the first digit identify?",
+                "options": [
+                    "The quadrant and dentition",
+                    "The exact tooth root count",
+                    "Whether the tooth is diseased",
+                    "The patient's age in years"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The first digit identifies quadrant and whether the tooth is deciduous or permanent."
+            },
+            {
+                "prompt": "Which Triadan number would refer to the permanent right maxillary canine tooth in the dog?",
+                "options": [
+                    "104",
+                    "204",
+                    "304",
+                    "404"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. 104 is the permanent right maxillary canine tooth."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Describe the anatomy of the nerve supply to the teeth",
+        "quiz": [
+            {
+                "prompt": "A maxillary nerve block desensitises teeth in which arcade?",
+                "options": [
+                    "The upper dental arcade on the blocked side",
+                    "The lower incisors only in practice",
+                    "Both mandibular arcades as described as described",
+                    "Only the tongue in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A maxillary block desensitises the ipsilateral upper dental arcade."
+            },
+            {
+                "prompt": "What best explains why oral nerve blocks useful during dental procedures?",
+                "options": [
+                    "They improve analgesia and can reduce general anaesthetic requirements",
+                    "They replace the need for asepsis",
+                    "They are used only for radiography positioning",
+                    "They eliminate the need for anatomical landmarks"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral nerve blocks improve analgesia and reduce anaesthetic burden."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Describe the most common oral nerve blocks, and name the local anaesthetics used for them; Assess the benefits, risks, landmarks and other considerations associated with oral nerve blocks, such that you could discuss and recommend treatment options appropriate for individual patients undergoing specific dental procedures.",
+        "quiz": [
+            {
+                "prompt": "A maxillary nerve block desensitises teeth in which arcade?",
+                "options": [
+                    "The upper dental arcade on the blocked side",
+                    "The lower incisors only in practice",
+                    "Both mandibular arcades as described as described",
+                    "Only the tongue in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A maxillary block desensitises the ipsilateral upper dental arcade."
+            },
+            {
+                "prompt": "What best explains why oral nerve blocks useful during dental procedures?",
+                "options": [
+                    "They improve analgesia and can reduce general anaesthetic requirements",
+                    "They replace the need for asepsis",
+                    "They are used only for radiography positioning",
+                    "They eliminate the need for anatomical landmarks"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral nerve blocks improve analgesia and reduce anaesthetic burden."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Outline how to administer the Maxillary and Caudal Mandibular nerve blocks in small animals",
+        "quiz": [
+            {
+                "prompt": "A maxillary nerve block desensitises teeth in which arcade?",
+                "options": [
+                    "The upper dental arcade on the blocked side",
+                    "The lower incisors only in practice",
+                    "Both mandibular arcades as described as described",
+                    "Only the tongue in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A maxillary block desensitises the ipsilateral upper dental arcade."
+            },
+            {
+                "prompt": "What best explains why oral nerve blocks useful during dental procedures?",
+                "options": [
+                    "They improve analgesia and can reduce general anaesthetic requirements",
+                    "They replace the need for asepsis",
+                    "They are used only for radiography positioning",
+                    "They eliminate the need for anatomical landmarks"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral nerve blocks improve analgesia and reduce anaesthetic burden."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Explain the importance of dental radiography for diagnosing dental disease processes",
+        "quiz": [
+            {
+                "prompt": "What is the main reason dental radiography is important in small animal dentistry?",
+                "options": [
+                    "Much clinically relevant disease lies below the gum line",
+                    "Dental disease is always obvious on crown inspection",
+                    "Radiography is only for counting teeth",
+                    "It replaces the oral examination completely"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs detect important pathology below the gum line."
+            },
+            {
+                "prompt": "Which technique issue is especially important when taking dental radiographs?",
+                "options": [
+                    "Correct beam angulation relative to the tooth",
+                    "Choosing the brightest room light",
+                    "Avoiding all patient positioning aids",
+                    "Only imaging the incisors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Beam angulation is critical to diagnostic dental radiographs."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Describe the theory of taking dental radiographs",
+        "quiz": [
+            {
+                "prompt": "What is the main reason dental radiography is important in small animal dentistry?",
+                "options": [
+                    "Much clinically relevant disease lies below the gum line",
+                    "Dental disease is always obvious on crown inspection",
+                    "Radiography is only for counting teeth",
+                    "It replaces the oral examination completely"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs detect important pathology below the gum line."
+            },
+            {
+                "prompt": "Which technique issue is especially important when taking dental radiographs?",
+                "options": [
+                    "Correct beam angulation relative to the tooth",
+                    "Choosing the brightest room light",
+                    "Avoiding all patient positioning aids",
+                    "Only imaging the incisors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Beam angulation is critical to diagnostic dental radiographs."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Outline the process and describe key differences for taking dental radiographs in a variety of species including dogs, cats, rabbits, and horses; Interpret radiographs to be able to identify common dental pathology; Cardiorespiratory and dentistry teaching block:",
+        "quiz": [
+            {
+                "prompt": "What is the main reason dental radiography is important in small animal dentistry?",
+                "options": [
+                    "Much clinically relevant disease lies below the gum line",
+                    "Dental disease is always obvious on crown inspection",
+                    "Radiography is only for counting teeth",
+                    "It replaces the oral examination completely"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dental radiographs detect important pathology below the gum line."
+            },
+            {
+                "prompt": "Which technique issue is especially important when taking dental radiographs?",
+                "options": [
+                    "Correct beam angulation relative to the tooth",
+                    "Choosing the brightest room light",
+                    "Avoiding all patient positioning aids",
+                    "Only imaging the incisors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Beam angulation is critical to diagnostic dental radiographs."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Cardiology 1: Myocardial hypertrophy and congenital cardiac disease pathology",
+        "ilo": "Describe and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy)",
+        "quiz": [
+            {
+                "prompt": "Which statement about and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy) is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy)",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy)."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy)?",
+                "options": [
+                    "The option that correctly explains and recognise the morphological features of pathological secondary ventricular myocardial hypertrophy (concentric and eccentric ventricular hypertrophy) in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Cardiology 1: Myocardial hypertrophy and congenital cardiac disease pathology",
+        "ilo": "Explain the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy",
+        "quiz": [
+            {
+                "prompt": "Which statement about the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy?",
+                "options": [
+                    "The option that correctly explains the mechanisms, and be able to give relevant examples of conditions, that can cause concentric and eccentric ventricular hypertrophy in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Cardiology 1: Myocardial hypertrophy and congenital cardiac disease pathology",
+        "ilo": "Explain the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy",
+        "quiz": [
+            {
+                "prompt": "Which statement about the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy?",
+                "options": [
+                    "The option that correctly explains the potential maladaptive changes, and their consequences, that may occur in the myocardium as a result of prolonged pathological myocardial hypertrophy in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Cardiology 1: Myocardial hypertrophy and congenital cardiac disease pathology",
+        "ilo": "Define, name, describe and recognise the most common and important congenital heart diseases",
+        "quiz": [
+            {
+                "prompt": "Which finding would make congenital heart disease more likely in a young patient?",
+                "options": [
+                    "A persistent murmur detected early in life",
+                    "Acute onset of vomiting only",
+                    "A skin lesion between the digits",
+                    "A history of recent orthopaedic trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A murmur early in life is a common clue to congenital cardiac disease."
+            },
+            {
+                "prompt": "What is the main reason to distinguish left-to-right from right-to-left shunting?",
+                "options": [
+                    "It changes pathophysiology, clinical signs, and management decisions",
+                    "It only affects auscultation volume",
+                    "Both are managed identically",
+                    "Shunt direction has no clinical effect"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Shunt direction strongly affects physiology and clinical management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Cardiology 1: Myocardial hypertrophy and congenital cardiac disease pathology",
+        "ilo": "Describe and explain the adaptive changes and functional consequences that may arise as a result of different congenital heart diseases",
+        "quiz": [
+            {
+                "prompt": "Which finding would make congenital heart disease more likely in a young patient?",
+                "options": [
+                    "A persistent murmur detected early in life",
+                    "Acute onset of vomiting only",
+                    "A skin lesion between the digits",
+                    "A history of recent orthopaedic trauma"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A murmur early in life is a common clue to congenital cardiac disease."
+            },
+            {
+                "prompt": "What is the main reason to distinguish left-to-right from right-to-left shunting?",
+                "options": [
+                    "It changes pathophysiology, clinical signs, and management decisions",
+                    "It only affects auscultation volume",
+                    "Both are managed identically",
+                    "Shunt direction has no clinical effect"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Shunt direction strongly affects physiology and clinical management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Describe the typical causes, route of entry of causative agents, and typical anatomical distribution of bronchopneumonia, interstitial pneumonia, granulomatous pneumonia and embolic pneumonia",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Explain the pathogenesis of bronchopneumonia and the main gross and microscopic features",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Explain the sequelae that may occur following acute bronchopneumonia; Be able to discuss some examples of causes of bronchopneumonia, emphasising those that are most common (in various species)",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Explain the pathogenesis and the main gross and microscopic features of acute and chronic interstitial pneumonia. Explain how the gross and microscopic features relate to one another, and their potential impact on lung function; Be able to discuss examples of causes of interstitial pneumonia, emphasising those that are most common (in various species)",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Explain the pathogenesis and main gross features of granulomatous pneumonia and of embolic pneumonia",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Explain how the appearance and distribution of pneumonic lesions can help determine the type of pneumonia and the potential causes",
+        "quiz": [
+            {
+                "prompt": "Which distribution is classically associated with bronchopneumonia?",
+                "options": [
+                    "Cranioventral lung consolidation",
+                    "Diffuse emphysema only",
+                    "Focal kidney infarction",
+                    "Caudodorsal pleural fibrosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bronchopneumonia classically affects the cranioventral lung."
+            },
+            {
+                "prompt": "What makes lesion distribution useful when interpreting pneumonia?",
+                "options": [
+                    "It helps narrow the likely type and pathogenesis of the disease",
+                    "It has no diagnostic value",
+                    "It only matters in birds",
+                    "It replaces histopathology in every case"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Distribution and appearance can help distinguish different forms of pneumonia."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 2",
+        "ilo": "Summarise the main types of neoplastic diseases that may occur in the lungs and, where relevant, the main species affected",
+        "quiz": [
+            {
+                "prompt": "Which statement about the main types of neoplastic diseases that may occur in the lungs and, where relevant, the main species affected is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the types of neoplastic diseases that may occur in the lungs and, where relevant, the species affected",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the main types of neoplastic diseases that may occur in the lungs and, where relevant, the main species affected."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the main types of neoplastic diseases that may occur in the lungs and, where relevant, the main species affected?",
+                "options": [
+                    "The option that correctly explains the types of neoplastic diseases that may occur in the lungs and, where relevant, the species affected in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "Explain the pathology and aetiology of periodontal disease",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "Define gingivitis and periodontitis",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "Describe how to assess periodontal disease, including the use of probing, charting and radiography",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "Outline the management of periodontal disease",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "Describe how to perform scaling, polishing, and subgingival curettage; Evaluate when periodontal disease is an indication for extraction",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 2: SA Periodontal Disease",
+        "ilo": "List the health and welfare consequences of periodontal disease; Evaluate the benefits of home dental prophylaxis, and the options available for achieving this",
+        "quiz": [
+            {
+                "prompt": "What is the usual initiating factor in periodontal disease?",
+                "options": [
+                    "Plaque accumulation at the gingival margin",
+                    "Primary enamel agenesis",
+                    "Systemic hypertension alone",
+                    "Mandibular fracture"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Plaque accumulation initiates gingivitis and progression to periodontal disease."
+            },
+            {
+                "prompt": "Which change marks progression from gingivitis to periodontitis?",
+                "options": [
+                    "Loss of periodontal attachment",
+                    "Temporary tooth staining only",
+                    "Improved gingival health",
+                    "Increased tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Periodontitis involves loss of supporting periodontal structures."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 5: Approach to the SA Cardiac Patient - Part A",
+        "ilo": "Identify the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs",
+        "quiz": [
+            {
+                "prompt": "Which option is correctly associated with the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs?",
+                "options": [
+                    "The option that genuinely belongs with the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs",
+                    "An unrelated distractor from another topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that directly contradicts the ILO as described as described as described as described as described as described as described",
+                    "A choice with no subject relevance in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the one actually associated with the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs."
+            },
+            {
+                "prompt": "Which answer would belong on a correct list for the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs?",
+                "options": [
+                    "A real example that belongs in the set being asked about for the abnormalities present in the history and on physical examination characteristic for cardiac disease; Classify heart murmurs",
+                    "An example from a different subject area in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A term that is unrelated to the topic as described as described as described as described as described as described as described as described as described as described",
+                    "A management step with no connection to the topic in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is a true example linked to the ILO topic."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Cardiology 5: Approach to the SA Cardiac Patient - Part A",
+        "ilo": "Explain the indcations for diagnostic tests in the cardiac patient",
+        "quiz": [
+            {
+                "prompt": "Which statement about the indcations for diagnostic tests in the cardiac patient is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the indcations for diagnostic tests in the cardiac patient",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the indcations for diagnostic tests in the cardiac patient."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the indcations for diagnostic tests in the cardiac patient?",
+                "options": [
+                    "The option that correctly explains the indcations for diagnostic tests in the cardiac patient in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    }
+]

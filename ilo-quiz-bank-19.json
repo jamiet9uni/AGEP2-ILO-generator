@@ -1,0 +1,242 @@
+[
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe suitable housing, diet and group size for guinea pigs as domestic pets.",
+        "quiz": [
+            {
+                "prompt": "Which diet component is essential for guinea pigs because they cannot synthesise it?",
+                "options": [
+                    "Vitamin C",
+                    "Vitamin D produced by the liver",
+                    "Taurine",
+                    "Carnitine"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Guinea pigs require dietary vitamin C."
+            },
+            {
+                "prompt": "Which statement best explains why guinea pigs should generally be kept with compatible companions rather than housed alone?",
+                "options": [
+                    "They are social animals and inappropriate solitary housing can impair welfare",
+                    "They require a group to maintain corneal transparency",
+                    "Single housing prevents all dietary problems",
+                    "Housing size is irrelevant if more than one guinea pig is present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Guinea pigs are social animals and housing decisions should reflect that."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe the structures surrounding the eye, including the orbit and orbital fascia, eyelids, lacrimal apparatus, extrinsic muscles, nerves and blood vessels.",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the lacrimal apparatus?",
+                "options": [
+                    "Nasolacrimal duct",
+                    "Tapetum lucidum",
+                    "Pectinate ligament",
+                    "Ciliary cleft"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The nasolacrimal duct is part of the lacrimal drainage system."
+            },
+            {
+                "prompt": "What is the main function of the eyelids in ocular health?",
+                "options": [
+                    "Protect the globe and distribute the tear film",
+                    "Produce aqueous humour",
+                    "Focus light onto the retina",
+                    "Drain vitreous humour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Eyelids protect the eye and help maintain a healthy tear film."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe the structure and function of the fibrous layer of the eye, including a description of the four layers of the cornea",
+        "quiz": [
+            {
+                "prompt": "Which structure belongs to the fibrous tunic of the eye?",
+                "options": [
+                    "Cornea",
+                    "Retina",
+                    "Iris",
+                    "Lens capsule only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The cornea and sclera form the fibrous tunic."
+            },
+            {
+                "prompt": "What is the main optical function of the cornea?",
+                "options": [
+                    "Refraction of incoming light",
+                    "Production of aqueous humour",
+                    "Detection of colour by photoreceptors",
+                    "Drainage of tears into the nasal cavity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The cornea is a major refractive surface of the eye."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Briefly state the ways in which corneal transparency is maintained",
+        "quiz": [
+            {
+                "prompt": "Which feature helps maintain corneal transparency?",
+                "options": [
+                    "Relative corneal dehydration maintained by endothelial pump function",
+                    "Dense corneal vascularisation throughout the stroma",
+                    "Regular accumulation of pigment within the cornea",
+                    "High numbers of keratinised superficial cells"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Endothelial pump function and stromal organisation are key to transparency."
+            },
+            {
+                "prompt": "Which statement best explains why stromal oedema reduces corneal transparency?",
+                "options": [
+                    "It disrupts the regular arrangement of stromal collagen",
+                    "It increases the refractive index of the lens",
+                    "It causes retinal detachment immediately",
+                    "It prevents tear production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Loss of stromal organisation scatters light and reduces transparency."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Name the structures make up the uveal tract and briefly state their function",
+        "quiz": [
+            {
+                "prompt": "Which structure is part of the uveal tract?",
+                "options": [
+                    "Choroid",
+                    "Corneal epithelium",
+                    "Optic disc",
+                    "Orbital ligament"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The iris, ciliary body, and choroid make up the uveal tract."
+            },
+            {
+                "prompt": "What is a major function of the ciliary body?",
+                "options": [
+                    "Production of aqueous humour",
+                    "Drainage of tears",
+                    "Formation of photoreceptor outer segments",
+                    "Protection of the eyelid margin"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The ciliary body is important in aqueous humour production."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Identify differences in the fundus of carnivores, equids and production animals; Produce a labelled diagram of a sagittal section of the globe and its associated structures",
+        "quiz": [
+            {
+                "prompt": "Which fundic feature differs between species and may be absent in some animals?",
+                "options": [
+                    "Tapetum lucidum",
+                    "Retinal blood vessels",
+                    "Lens capsule",
+                    "Optic nerve head"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The presence and appearance of the tapetum vary between species."
+            },
+            {
+                "prompt": "In a sagittal section of the globe, which structure lies immediately behind the iris?",
+                "options": [
+                    "Lens",
+                    "Optic chiasm",
+                    "Lacrimal gland",
+                    "Nasolacrimal duct"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The lens sits posterior to the iris."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Summarise the embryology of the eye and its clinical relevance.",
+        "quiz": [
+            {
+                "prompt": "The retina develops embryologically as an outgrowth of which structure?",
+                "options": [
+                    "Diencephalon",
+                    "Maxillary process",
+                    "First pharyngeal pouch",
+                    "Somitic mesoderm only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The optic vesicle is an outgrowth of the diencephalon."
+            },
+            {
+                "prompt": "Which statement best explains why ocular embryology is clinically relevant?",
+                "options": [
+                    "Developmental errors can explain congenital eye abnormalities",
+                    "It matters only for lens extraction technique",
+                    "It is unrelated to normal anatomy",
+                    "Embryology cannot influence adult eye disease"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Many congenital ocular abnormalities reflect disrupted development."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "CBL",
+        "title": "The Squinting Guinea Pig",
+        "ilo": "Describe how the structures along the visual axis adapt light into vision.",
+        "quiz": [
+            {
+                "prompt": "Which sequence best follows the visual axis for incoming light?",
+                "options": [
+                    "Cornea, pupil, lens, retina",
+                    "Lens, retina, cornea, iris",
+                    "Pupil, eyelid, vitreous, orbit",
+                    "Cornea, retina, optic nerve, pupil"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Light passes through the cornea and pupil, then lens, before reaching the retina."
+            },
+            {
+                "prompt": "Which retinal cell type converts light into neural signals?",
+                "options": [
+                    "Photoreceptors",
+                    "Goblet cells",
+                    "Myocytes",
+                    "Fibroblasts"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rods and cones are the photoreceptors that transduce light."
+            }
+        ]
+    }
+]

@@ -1,0 +1,182 @@
+[
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Briefly describe and explain how the neuromuscular junction works.",
+        "quiz": [
+            {
+                "prompt": "Which neurotransmitter is released at the neuromuscular junction in skeletal muscle?",
+                "options": [
+                    "Acetylcholine",
+                    "Dopamine",
+                    "GABA",
+                    "Serotonin"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Acetylcholine is the neurotransmitter released at the skeletal neuromuscular junction."
+            },
+            {
+                "prompt": "What is the immediate effect of acetylcholine binding at the motor end plate?",
+                "options": [
+                    "Depolarisation of the muscle membrane",
+                    "Inhibition of calcium release from the sarcoplasmic reticulum",
+                    "Breakdown of myelin",
+                    "Closure of all sodium channels"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Acetylcholine binding depolarises the motor end plate and initiates contraction."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Define and describe the term lower motor neuron.",
+        "quiz": [
+            {
+                "prompt": "Which sign best supports a lower motor neuron lesion?",
+                "options": [
+                    "Reduced spinal reflexes with decreased muscle tone",
+                    "Increased extensor tone with normal muscle bulk",
+                    "Compulsive circling",
+                    "Vertical nystagmus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lower motor neuron lesions typically reduce reflexes and muscle tone."
+            },
+            {
+                "prompt": "What causes rapid muscle atrophy in many lower motor neuron lesions?",
+                "options": [
+                    "Loss of innervation removes trophic support to the muscle",
+                    "They increase motor unit recruitment",
+                    "They cause primary glomerular disease",
+                    "They improve neuromuscular transmission"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Denervation causes rapid neurogenic muscle atrophy."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Describe the stereotypical clinical signs of lower motor neuron disease.",
+        "quiz": [
+            {
+                "prompt": "Which sign best supports a lower motor neuron lesion?",
+                "options": [
+                    "Reduced spinal reflexes with decreased muscle tone",
+                    "Increased extensor tone with normal muscle bulk",
+                    "Compulsive circling",
+                    "Vertical nystagmus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lower motor neuron lesions typically reduce reflexes and muscle tone."
+            },
+            {
+                "prompt": "What causes rapid muscle atrophy in many lower motor neuron lesions?",
+                "options": [
+                    "Loss of innervation removes trophic support to the muscle",
+                    "They increase motor unit recruitment",
+                    "They cause primary glomerular disease",
+                    "They improve neuromuscular transmission"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Denervation causes rapid neurogenic muscle atrophy."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Define and describe the term upper motor neuron.",
+        "quiz": [
+            {
+                "prompt": "Which sign best supports an upper motor neuron lesion?",
+                "options": [
+                    "Increased tone with normal or exaggerated spinal reflexes",
+                    "Flaccid paresis with absent reflexes",
+                    "Loss of menace response only",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor neuron lesions usually produce increased tone and retained or exaggerated reflexes."
+            },
+            {
+                "prompt": "What is the main effect of upper motor neuron lesions on gait?",
+                "options": [
+                    "Paresis with spasticity",
+                    "Purely vestibular ataxia",
+                    "Only cranial nerve deficits",
+                    "Marked regenerative anaemia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor neuron disease commonly causes spastic paresis."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Describe the stereotypical signs of the upper motor neuron.",
+        "quiz": [
+            {
+                "prompt": "Which sign best supports an upper motor neuron lesion?",
+                "options": [
+                    "Increased tone with normal or exaggerated spinal reflexes",
+                    "Flaccid paresis with absent reflexes",
+                    "Loss of menace response only",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor neuron lesions usually produce increased tone and retained or exaggerated reflexes."
+            },
+            {
+                "prompt": "What is the main effect of upper motor neuron lesions on gait?",
+                "options": [
+                    "Paresis with spasticity",
+                    "Purely vestibular ataxia",
+                    "Only cranial nerve deficits",
+                    "Marked regenerative anaemia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor neuron disease commonly causes spastic paresis."
+            }
+        ]
+    },
+    {
+        "week": "Week 5",
+        "contentType": "Lecture",
+        "title": "Overview of Musculoskeletal and Neurological Integration",
+        "ilo": "Briefly describe and explain the hierarchy of CNS control of movement.",
+        "quiz": [
+            {
+                "prompt": "Which part of the nervous system is most directly responsible for final common pathway activation of skeletal muscle?",
+                "options": [
+                    "Lower motor neurons",
+                    "The choroid plexus",
+                    "Renal tubules",
+                    "The sinoatrial node"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lower motor neurons are the final common pathway to skeletal muscle."
+            },
+            {
+                "prompt": "What is the main role of upper motor systems in movement?",
+                "options": [
+                    "Modulate and organise voluntary movement and posture",
+                    "Directly secrete neurotransmitter into muscle",
+                    "Produce cerebrospinal fluid",
+                    "Control platelet activation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Upper motor systems organise and modulate voluntary movement and posture."
+            }
+        ]
+    }
+]

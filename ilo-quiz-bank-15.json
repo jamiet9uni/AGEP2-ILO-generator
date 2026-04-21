@@ -1,0 +1,1502 @@
+[
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Describe the structure and function of the sacroiliac joint.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of the sacroiliac joint?",
+                "options": [
+                    "Transmit propulsive forces from the hindlimb to the axial skeleton",
+                    "Allow wide circumduction like the hip in practice",
+                    "Act as a hinge for digital flexion as described",
+                    "Generate synovial fluid for the stifle in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The sacroiliac joint is important for force transmission and pelvic stability."
+            },
+            {
+                "prompt": "The sacroiliac joint is formed between the sacrum and which part of the os coxae?",
+                "options": [
+                    "Ilium",
+                    "Ischium",
+                    "Pubis",
+                    "Acetabulum only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The ilium articulates with the sacrum at the sacroiliac joint."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Describe the gross anatomical arrangement of the hip joint.",
+        "quiz": [
+            {
+                "prompt": "What type of synovial joint is the hip?",
+                "options": [
+                    "Ball-and-socket joint",
+                    "Hinge joint",
+                    "Pivot joint",
+                    "Plane joint"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The hip is a ball-and-socket synovial joint."
+            },
+            {
+                "prompt": "Which structure deepens the acetabulum and improves hip stability?",
+                "options": [
+                    "Acetabular labrum",
+                    "Medial meniscus",
+                    "Patellar ligament",
+                    "Dorsal annulus fibrosus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The acetabular labrum deepens the socket and improves stability."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Describe the gross anatomical arrangement of the stifle joint.",
+        "quiz": [
+            {
+                "prompt": "Which bones form the main femorotibial part of the stifle?",
+                "options": [
+                    "Femur and tibia",
+                    "Femur and fibula",
+                    "Tibia and tarsus",
+                    "Patella and fibula"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The femorotibial articulation is between the femur and tibia."
+            },
+            {
+                "prompt": "Which fibrocartilaginous structures improve congruity within the stifle joint?",
+                "options": [
+                    "Menisci",
+                    "Acetabular labra",
+                    "Intervertebral discs",
+                    "Coronary bands"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The menisci improve congruity and load distribution in the stifle."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Explain the movements of the stifle joint and relate this to ligament placement.",
+        "quiz": [
+            {
+                "prompt": "Which movement is most strongly limited by the cruciate ligaments in the stifle?",
+                "options": [
+                    "Excessive cranial-caudal translation and rotation",
+                    "Abduction of the digits",
+                    "Extension of the elbow",
+                    "Flexion of the shoulder"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cruciate ligaments limit abnormal translation and rotational instability."
+            },
+            {
+                "prompt": "What best explains why the stifle ligaments arranged in relation to joint movement?",
+                "options": [
+                    "They stabilise the joint through its range of flexion and extension",
+                    "They produce synovial fluid during motion in practice in practice",
+                    "They replace the need for menisci as described as described",
+                    "They allow unrestricted internal rotation in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Ligament placement reflects the need to stabilise the moving joint."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Compare and contrast the canine patellar ligament to the equine and bovine patellar ligament.",
+        "quiz": [
+            {
+                "prompt": "What is a key difference between the canine patellar ligament and that of the horse?",
+                "options": [
+                    "Dogs have a single patellar ligament whereas horses have three",
+                    "Dogs have no patellar ligament",
+                    "Horses lack a tibial tuberosity",
+                    "Bovines have a single patellar ligament like the dog"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dogs have one patellar ligament; horses have three."
+            },
+            {
+                "prompt": "The multiple patellar ligaments of the horse are functionally important because they contribute to:",
+                "options": [
+                    "The stay apparatus and patellar locking mechanism",
+                    "Formation of the hock point",
+                    "Flexion of the fetlock",
+                    "Innervation of the quadriceps"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The equine patellar ligaments contribute to the stay apparatus."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 1",
+        "ilo": "Recognise the cruciate ligaments are fundamental to the stability of the stifle joint by preventing internal rotation",
+        "quiz": [
+            {
+                "prompt": "Which abnormal movement is specifically resisted by intact cruciate ligaments in the stifle?",
+                "options": [
+                    "Internal rotation and cranial-caudal instability",
+                    "Extension of the tarsus",
+                    "Abduction of the hip",
+                    "Retraction of the limb"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cruciate ligaments are fundamental to resisting rotational and translational instability."
+            },
+            {
+                "prompt": "Rupture of the cranial cruciate ligament most directly compromises which feature of the stifle?",
+                "options": [
+                    "Joint stability",
+                    "Digital flexion strength",
+                    "Pelvic symmetry",
+                    "Sciatic nerve function"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial cruciate rupture causes mechanical instability of the stifle."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Lecture",
+        "title": "Hindlimb 2",
+        "ilo": "Describe the course of the main blood vessels and apply this anatomy to blood sampling, pulse palpation, and i/v cannulation",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 1 practical",
+        "ilo": "Identify the muscles of the hip and thigh on a cadaver.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 1 practical",
+        "ilo": "Briefly state the origin, insertion, action, and innervation of the hip and thigh muscles.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 2 practical",
+        "ilo": "Identify the muscles of the crus on a cadaver.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 2 practical",
+        "ilo": "Briefly state the origin, insertion, action, and innervation of the muscles of the crus.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 2 practical",
+        "ilo": "Identify the ligaments of the stifle joint on a cadaver.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 1",
+        "contentType": "Practical",
+        "title": "Hindlimb 2 practical",
+        "ilo": "Explain which meniscus is most likely to be damaged upon rupture of the cranial cruciate ligament.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "Equine Distal Limb",
+        "ilo": "Describe the nerves of the distal fore/hindlimb, and apply knowledge of their location to diagnostic nerve blocks in lameness investigation.",
+        "quiz": [
+            {
+                "prompt": "Which vessel is commonly palpated for a pulse in the distal hindlimb of large animals?",
+                "options": [
+                    "Dorsal pedal artery",
+                    "Brachial artery",
+                    "Lingual artery",
+                    "Facial vein"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal pedal artery is a common distal hindlimb pulse site."
+            },
+            {
+                "prompt": "What best explains why detailed hindlimb vascular anatomy clinically relevant?",
+                "options": [
+                    "It guides blood sampling, pulse palpation, and intravenous access",
+                    "It only matters for histology revision",
+                    "It replaces musculoskeletal examination",
+                    "It has no application in practice"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vascular anatomy informs sampling, pulse palpation, and cannulation."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "Fluid Therapy 3 Decision Making : Part A",
+        "ilo": "Describe the four types of acid-base disturbance",
+        "quiz": [
+            {
+                "prompt": "Which acid-base disturbance is characterised by decreased blood bicarbonate?",
+                "options": [
+                    "Metabolic acidosis",
+                    "Metabolic alkalosis",
+                    "Respiratory acidosis only",
+                    "Respiratory alkalosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Metabolic acidosis is characterised by decreased bicarbonate."
+            },
+            {
+                "prompt": "What best explains might potassium chloride supplementation be added to a fluid plan?",
+                "options": [
+                    "To correct or prevent clinically important hypokalaemia",
+                    "To treat hypercalcaemia directly",
+                    "To sterilise the fluid bag",
+                    "To increase colloid oncotic pressure"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Potassium supplementation is used to address hypokalaemia when appropriate."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "Fluid Therapy 3 Decision Making : Part A",
+        "ilo": "Explain how common acid-base and electrolyte abnormalities would affect fluid therapy decisions with reference to common adjuncts and supplements e.g. potassium chloride",
+        "quiz": [
+            {
+                "prompt": "Which acid-base disturbance is characterised by decreased blood bicarbonate?",
+                "options": [
+                    "Metabolic acidosis",
+                    "Metabolic alkalosis",
+                    "Respiratory acidosis only",
+                    "Respiratory alkalosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Metabolic acidosis is characterised by decreased bicarbonate."
+            },
+            {
+                "prompt": "What best explains might potassium chloride supplementation be added to a fluid plan?",
+                "options": [
+                    "To correct or prevent clinically important hypokalaemia",
+                    "To treat hypercalcaemia directly",
+                    "To sterilise the fluid bag",
+                    "To increase colloid oncotic pressure"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Potassium supplementation is used to address hypokalaemia when appropriate."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Lecture",
+        "title": "Incisions and Retractions",
+        "ilo": "Describe how to achieve Halsted’s Principles through appropriate:; Incisions; Dissections; Haemostasis; Tissue retraction; Tissue handling; Lavage and Suction",
+        "quiz": [
+            {
+                "prompt": "Which principle best reflects Halsted's approach to tissue handling?",
+                "options": [
+                    "Minimise trauma and preserve tissue viability",
+                    "Retract as forcefully as possible",
+                    "Prioritise speed over haemostasis",
+                    "Avoid lavage in contaminated surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Halsted's principles emphasise gentle technique and preservation of tissue viability."
+            },
+            {
+                "prompt": "What best explains why effective haemostasis important during surgery?",
+                "options": [
+                    "It improves visibility and reduces tissue damage from uncontrolled bleeding",
+                    "It eliminates the need for asepsis",
+                    "It makes tissue retraction unnecessary",
+                    "It replaces postoperative monitoring"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Good haemostasis improves visibility and limits avoidable tissue trauma."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "Fluid Therapy 3 Decision Making : Part B",
+        "ilo": "Select and explain the appropriate fluid route(s), products and adjuncts for common clinical scenarios",
+        "quiz": [
+            {
+                "prompt": "Which acid-base disturbance is characterised by decreased blood bicarbonate?",
+                "options": [
+                    "Metabolic acidosis",
+                    "Metabolic alkalosis",
+                    "Respiratory acidosis only",
+                    "Respiratory alkalosis only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Metabolic acidosis is characterised by decreased bicarbonate."
+            },
+            {
+                "prompt": "What best explains might potassium chloride supplementation be added to a fluid plan?",
+                "options": [
+                    "To correct or prevent clinically important hypokalaemia",
+                    "To treat hypercalcaemia directly",
+                    "To sterilise the fluid bag",
+                    "To increase colloid oncotic pressure"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Potassium supplementation is used to address hypokalaemia when appropriate."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "Flipped Classroom",
+        "title": "How do you monitor general anaesthesia? Part B",
+        "ilo": "Describe the importance of monitoring body temperature during anaesthesia ; You should have already engaged with the flipped classroom material prior to attending this lecture; Please review/ refer to previous lecture titled ‘monitoring the cardiorespiratory system’ with Dr Emma Love",
+        "quiz": [
+            {
+                "prompt": "What best explains why anaesthetic monitoring important?",
+                "options": [
+                    "It helps detect developing problems before they become severe",
+                    "It only documents the case after recovery",
+                    "Monitoring is optional in short procedures",
+                    "It replaces pre-anaesthetic assessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Monitoring helps detect physiological compromise early."
+            },
+            {
+                "prompt": "What is the value of an anaesthetic record?",
+                "options": [
+                    "It provides a structured record of trends, interventions, and events",
+                    "It is only for legal disputes",
+                    "It replaces direct patient observation",
+                    "It is unnecessary if digital monitors are present"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The anaesthetic record tracks trends and interventions."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Lecture",
+        "title": "Equine Foot",
+        "ilo": "State the functions of the hoof.",
+        "quiz": [
+            {
+                "prompt": "What is a major function of the equine hoof capsule?",
+                "options": [
+                    "Protect internal structures while transmitting and dissipating weight-bearing forces",
+                    "Produce synovial fluid for the distal interphalangeal joint",
+                    "Generate propulsion without help from tendons",
+                    "Prevent digital blood flow during stance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The hoof protects internal tissues and helps manage load and shock."
+            },
+            {
+                "prompt": "What best explains why hoof function important to lameness assessment?",
+                "options": [
+                    "Abnormal hoof form or loading can alter biomechanics and cause pain",
+                    "The hoof has no influence on distal limb mechanics",
+                    "Only the frog is clinically relevant",
+                    "Hoof problems cannot affect gait"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof form and function are central to distal limb biomechanics and lameness."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Lecture",
+        "title": "Equine Foot",
+        "ilo": "Describe the components of the hoof and their relationships to each other and to function; Give an overview of the major histological features of the hoof (stratum externum, stratum medium, stratum internum).",
+        "quiz": [
+            {
+                "prompt": "Which layer of the hoof wall contains the insensitive horn laminae associated with the stratum internum?",
+                "options": [
+                    "Stratum internum",
+                    "Stratum medium",
+                    "Stratum corneum of skin only",
+                    "Subcutis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The stratum internum forms the laminar interface."
+            },
+            {
+                "prompt": "What is the main relationship between hoof structure and function?",
+                "options": [
+                    "Different hoof components distribute load and protect internal tissues in different ways",
+                    "All hoof layers have the same role in practice in practice",
+                    "The frog has no biomechanical importance as described as described",
+                    "The hoof wall exists only for pigmentation in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof components have distinct structural and biomechanical roles."
+            }
+        ]
+    },
+    {
+        "week": "Week 3",
+        "contentType": "Practical",
+        "title": "Further Clinical Skills 1",
+        "ilo": "Describe the common bandaging mistakes, their consequences and how to avoid them; Perform anal gland expression using a canine model; Introduce a stomach tube/pump to an adult cow for administration of fluid therapy using a model; Safely place simple interrupted sutures in a standing leg model.",
+        "quiz": [
+            {
+                "prompt": "What is a common consequence of an excessively tight distal limb bandage?",
+                "options": [
+                    "Distal swelling and impaired perfusion",
+                    "Improved circulation",
+                    "Guaranteed wound healing",
+                    "Loss of all pain sensation permanently"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tight bandages can impair perfusion and cause distal swelling."
+            },
+            {
+                "prompt": "What best explains why the toes often be visible after a paw bandage is applied should be considered?",
+                "options": [
+                    "They can be monitored for swelling or vascular compromise",
+                    "They improve the strength of the bandage",
+                    "They prevent all contamination",
+                    "They are needed to secure the primary layer"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Visible toes help monitor for distal swelling and vascular compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Bovine Distal Limb",
+        "ilo": "Correctly apply anatomical terminology of the bovine distal limb.",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Bovine Distal Limb",
+        "ilo": "Describe the ligaments and tendons of the bovine distal limb.",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Bovine Distal Limb",
+        "ilo": "Describe key vessels and nerves of the bovine distal limb.",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Bovine Distal Limb",
+        "ilo": "List the important structures of the foot (focus on the hoof and corium).",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Lecture",
+        "title": "Bovine Distal Limb",
+        "ilo": "Describe the anatomy of each of the important structures of the foot (focus on the hoof and corium); Relate the anatomy of the foot to routine foot trimming",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 4",
+        "contentType": "Practical",
+        "title": "Bovine Distal Limb",
+        "ilo": "Identify the major ligaments and tendons of the bovine distal limb on a cadaver; Begin to apply knowledge of the distal veins to the technique of intravenous regional anaesthesia (IVRA) and digit amputation.",
+        "quiz": [
+            {
+                "prompt": "Which tissue of the bovine foot is responsible for producing horn?",
+                "options": [
+                    "Corium",
+                    "Pleura",
+                    "Periosteum of the mandible",
+                    "Retina"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The corium is responsible for horn production."
+            },
+            {
+                "prompt": "What best explains why detailed distal limb anatomy important for routine bovine foot trimming?",
+                "options": [
+                    "It helps preserve functional weight-bearing surfaces and avoid iatrogenic damage",
+                    "It only matters during postmortem",
+                    "It removes the need to assess lameness",
+                    "It is relevant only in calves"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hoof anatomy guides safe trimming and preservation of function."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "Recognise the pathological principles that underpin abortion",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "Describe the common causes of ovine abortion, their relative importance, zoonotic potential and pathology at postmortem",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "Recognise how to investigate an ovine outbreak of abortion on farm and minimise VPH risks",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "Explain how to control an ovine abortion outbreak and explain the limitations of some treatment options",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "List the other causes of abortion in sheep",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 13",
+        "contentType": "Lecture",
+        "title": "Case Study of Ovine Abortion, VPH and Pathology",
+        "ilo": "Identify the comparative pathology aspects of investigation of abortion in other species",
+        "quiz": [
+            {
+                "prompt": "What best explains why zoonotic risk be considered when investigating ovine abortion must be considered?",
+                "options": [
+                    "Some abortifacient agents in sheep can infect people",
+                    "Abortion outbreaks are never infectious",
+                    "Zoonotic risk applies only after lambing is finished",
+                    "It is relevant only to abattoir staff"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Several important causes of ovine abortion are zoonotic."
+            },
+            {
+                "prompt": "What is a key first step when investigating an abortion outbreak in sheep?",
+                "options": [
+                    "Collect an appropriate history and submit suitable fetal and placental material safely",
+                    "Immediately vaccinate the whole flock without sampling",
+                    "Assume nutrition is always the cause",
+                    "Cull unaffected ewes before examination"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Investigation starts with history, biosecurity, and appropriate sample collection."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Describe the most common oral nerve blocks, and name the local anaesthetics used for them; Assess the benefits, risks, landmarks and other considerations associated with oral nerve blocks, such that you could discuss and recommend treatment options appropriate for individual patients undergoing specific dental procedures.",
+        "quiz": [
+            {
+                "prompt": "A maxillary nerve block desensitises teeth in which arcade?",
+                "options": [
+                    "The upper dental arcade on the blocked side",
+                    "The lower incisors only in practice",
+                    "Both mandibular arcades as described as described",
+                    "Only the tongue in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A maxillary block desensitises the ipsilateral upper dental arcade."
+            },
+            {
+                "prompt": "What best explains why oral nerve blocks useful during dental procedures?",
+                "options": [
+                    "They improve analgesia and can reduce general anaesthetic requirements",
+                    "They replace the need for asepsis",
+                    "They are used only for radiography positioning",
+                    "They eliminate the need for anatomical landmarks"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral nerve blocks improve analgesia and reduce anaesthetic burden."
+            }
+        ]
+    },
+    {
+        "week": "Week 18",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 1: Fundamentals - Part A and B",
+        "ilo": "Outline how to administer the Maxillary and Caudal Mandibular nerve blocks in small animals",
+        "quiz": [
+            {
+                "prompt": "A maxillary nerve block desensitises teeth in which arcade?",
+                "options": [
+                    "The upper dental arcade on the blocked side",
+                    "The lower incisors only in practice",
+                    "Both mandibular arcades as described as described",
+                    "Only the tongue in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A maxillary block desensitises the ipsilateral upper dental arcade."
+            },
+            {
+                "prompt": "What best explains why oral nerve blocks useful during dental procedures?",
+                "options": [
+                    "They improve analgesia and can reduce general anaesthetic requirements",
+                    "They replace the need for asepsis",
+                    "They are used only for radiography positioning",
+                    "They eliminate the need for anatomical landmarks"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oral nerve blocks improve analgesia and reduce anaesthetic burden."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Lecture",
+        "title": "Respiratory system pathology 1",
+        "ilo": "Explain how compromise of the respiratory defence mechanisms predisposes to the development of respiratory disease",
+        "quiz": [
+            {
+                "prompt": "What is a major consequence of impaired respiratory defence mechanisms?",
+                "options": [
+                    "Increased susceptibility to infection and airway disease",
+                    "Improved clearance of inhaled pathogens",
+                    "Guaranteed sterility of the airways",
+                    "Elimination of mucus production"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Failure of respiratory defences predisposes to infection and inflammation."
+            },
+            {
+                "prompt": "What best explains why mucociliary clearance important in the respiratory tract?",
+                "options": [
+                    "It helps remove inhaled particles and microorganisms",
+                    "It is responsible for surfactant synthesis",
+                    "It directly drives diaphragmatic contraction",
+                    "It generates the cough reflex in the cerebellum"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Mucociliary clearance helps remove inhaled pathogens and debris."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the different types of fracture; Construct an appropriate management plan for a fractured tooth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise dental abrasion/attrition and how to assess these teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe appropriate management for a discoloured tooth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Explain the difference between deciduous and permanent teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the normal exfoliation times for deciduous teeth",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise when extraction of deciduous teeth may be indicated",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Recognise common malocclusions",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 19",
+        "contentType": "Flipped Classroom",
+        "title": "Dentistry 4: SA Deciduous teeth, fractured teeth, and malocclusions",
+        "ilo": "Describe the clinical significance and possible treatment options for common malocclusions",
+        "quiz": [
+            {
+                "prompt": "What best explains why a complicated crown fracture usually require treatment rather than monitoring alone?",
+                "options": [
+                    "Pulp exposure increases the risk of pain and endodontic infection",
+                    "The enamel will reliably regenerate",
+                    "The fracture always seals itself within days",
+                    "It cannot affect the tooth root"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure risks pain and ascending infection, so treatment is usually needed."
+            },
+            {
+                "prompt": "Which factor most strongly influences management of a fractured tooth?",
+                "options": [
+                    "Whether the fracture exposes the pulp and the strategic importance of the tooth",
+                    "The colour of the tongue",
+                    "Whether the patient ate breakfast",
+                    "Whether the owner noticed the fracture on the same day"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Pulp exposure and tooth significance are central to fracture management."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Describe how to perform thoracocentesis​",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of thoracocentesis?",
+                "options": [
+                    "Remove air or fluid from the pleural space",
+                    "Sample alveolar surfactant directly in practice",
+                    "Repair diaphragmatic tears as described as described",
+                    "Assess cardiac electrical activity in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracocentesis is used to remove pleural air or fluid."
+            },
+            {
+                "prompt": "Thoracocentesis is most directly indicated in which condition?",
+                "options": [
+                    "Clinically significant pleural effusion or pneumothorax",
+                    "Uncomplicated rhinitis in practice",
+                    "Stable laryngeal paralysis as described",
+                    "Isolated tracheitis in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracocentesis is indicated for pleural space disease such as effusion or pneumothorax."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Describe how to select, place and manage a chest drain, including the recognition and management of associated complications​",
+        "quiz": [
+            {
+                "prompt": "What best explains would a chest drain be preferred over repeated thoracocentesis in some patients?",
+                "options": [
+                    "It allows ongoing evacuation and monitoring of pleural air or fluid",
+                    "It eliminates the need for asepsis in practice in practice",
+                    "It is used only for upper airway disease as described",
+                    "It prevents all analgesic requirements in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chest drains are useful when repeated drainage or monitoring is needed."
+            },
+            {
+                "prompt": "Which complication should be monitored for after chest drain placement?",
+                "options": [
+                    "Drain blockage or iatrogenic infection",
+                    "Immediate hyperthyroidism",
+                    "Loss of patellar stability",
+                    "Corneal ulceration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Drain malfunction and infection are recognised complications."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Compare and contrast lateral thoracotomy and sternotomy considering their indications and associated complications​",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of median sternotomy compared with a lateral thoracotomy?",
+                "options": [
+                    "Bilateral access to the thoracic cavity",
+                    "It avoids entering the thorax",
+                    "It is always less painful",
+                    "It removes the need for postoperative drainage"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Median sternotomy provides broad bilateral thoracic access."
+            },
+            {
+                "prompt": "A lateral thoracotomy is often preferred when:",
+                "options": [
+                    "A lesion is localised to one hemithorax",
+                    "The abdomen needs the main surgical approach",
+                    "The problem is limited to the oral cavity",
+                    "Only ECG monitoring is required"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Lateral thoracotomy is commonly chosen for unilateral thoracic access."
+            }
+        ]
+    },
+    {
+        "week": "Week 21",
+        "contentType": "Lecture",
+        "title": "Small Animal Lower Respiratory Tract Surgery",
+        "ilo": "Briefly describe the clinical signs, diagnosis and treatment of the following surgical thoracic conditions:; Diaphragmatic rupture​; Pyothorax​; Pericardial effusions​; Pulmonary neoplasia; Mediastinal mass​; Spontaneous pneumothorax​; Thoracic oesophageal FBs​; Peritoneo-pericardial diaphragmatic hernia (PPDH)",
+        "quiz": [
+            {
+                "prompt": "Which condition is a recognised indication for lower respiratory or thoracic surgery in small animals?",
+                "options": [
+                    "Pyothorax or spontaneous pneumothorax in selected cases",
+                    "Uncomplicated flea infestation in practice",
+                    "Stable chronic gingivitis only as described",
+                    "Isolated otitis externa in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracic surgery may be indicated for conditions such as pyothorax or spontaneous pneumothorax."
+            },
+            {
+                "prompt": "What best explains why postoperative monitoring especially important after thoracic surgery?",
+                "options": [
+                    "Respiratory compromise and pleural complications can develop rapidly",
+                    "Thoracic surgery has no specific postoperative risks",
+                    "It is only important if the incision is on the left side",
+                    "Pain assessment is unnecessary once extubated"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thoracic patients require close monitoring for respiratory and pleural complications."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "CCBL",
+        "title": "Select appropriate diagnostic tests in a case of equine nasal discharge",
+        "ilo": "Create a suitable plan for anaesthesia and analgesia when performing equine dental procedures; including descriptions of the commonly used nerve blocks of the equine head",
+        "quiz": [
+            {
+                "prompt": "A palmar digital nerve block primarily desensitises structures in which region?",
+                "options": [
+                    "The most distal part of the digit",
+                    "The shoulder region",
+                    "The stifle only",
+                    "The dorsal thoracic wall"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Palmar digital blocks desensitise the distal digit."
+            },
+            {
+                "prompt": "What best explains why precise knowledge of nerve location important in distal limb lameness work-up?",
+                "options": [
+                    "It allows sequential diagnostic blocks to localise pain",
+                    "It removes the need for gait examination",
+                    "It guarantees imaging diagnosis",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Accurate nerve blocks help localise the source of pain."
+            }
+        ]
+    }
+]

@@ -1,0 +1,272 @@
+[
+    {
+        "week": "Week 4",
+        "contentType": "Flipped Classroom",
+        "title": "Blood Transfusion : Part B",
+        "ilo": "Identify reputable sources of information on veterinary transfusion therapy and apply this information to create a transfusion therapy plan; Neurological teaching block:",
+        "quiz": [
+            {
+                "prompt": "When building a transfusion plan for a dog with acute blood loss, which step is most important before product selection?",
+                "options": [
+                    "Define the indication, patient status, and transfusion goal",
+                    "Choose the cheapest blood product available",
+                    "Skip compatibility checks if the anaemia is severe",
+                    "Base the plan only on the owner's preference"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A sound transfusion plan starts with the clinical indication, urgency, and the specific goal of treatment."
+            },
+            {
+                "prompt": "Which source would be the strongest basis for a veterinary transfusion therapy plan?",
+                "options": [
+                    "Evidence-based guidelines and recognised veterinary transfusion references",
+                    "An unreferenced online forum comment",
+                    "A product advert alone",
+                    "A protocol from a different species with no adjustment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Reputable guidelines and veterinary references are the best basis for a defensible transfusion plan."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Diagnostics - Elisa & Pcr",
+        "ilo": "Explain the advantages and disadvantages of using different classes of diagnostic test â€“ DNA/antibody/biochemically based â€“ to detect disease.",
+        "quiz": [
+            {
+                "prompt": "Which test class is most directly aimed at detecting pathogen nucleic acid?",
+                "options": [
+                    "PCR-based testing",
+                    "Antibody serology only",
+                    "Serum biochemistry only",
+                    "Packed cell volume"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. PCR targets pathogen nucleic acid directly."
+            },
+            {
+                "prompt": "What is a key limitation of antibody-based tests when diagnosing infectious disease?",
+                "options": [
+                    "They may reflect host exposure or response rather than current pathogen presence",
+                    "They can never be used in veterinary medicine",
+                    "They only work in cattle",
+                    "They always identify antimicrobial resistance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Serology often reflects immune response and may not prove active pathogen presence."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Lecture",
+        "title": "Match a test with its target; explain which tests detect a pathogen and which detect a response to a pathogen.",
+        "ilo": "Explain the advantages and disadvantages of using different classes of diagnostic test â€“ DNA/antibody/biochemically based â€“ to detect disease.",
+        "quiz": [
+            {
+                "prompt": "Which diagnostic method is best matched to direct detection of pathogen nucleic acid?",
+                "options": [
+                    "PCR-based testing",
+                    "Antibody serology alone",
+                    "Serum biochemistry alone",
+                    "Urine specific gravity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. PCR is designed to detect pathogen nucleic acid directly."
+            },
+            {
+                "prompt": "What is an important disadvantage of antibody-based tests in infectious disease diagnosis?",
+                "options": [
+                    "They may indicate host response or prior exposure rather than active infection",
+                    "They cannot be used in animals",
+                    "They directly identify every pathogen strain present",
+                    "They always outperform direct pathogen detection tests"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Antibody tests may reflect exposure or immune response rather than current pathogen presence."
+            }
+        ]
+    },
+    {
+        "week": "Week 20",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory medicine 3: How to Approach the Dyspnoeic Patient - Part A",
+        "ilo": "Define the terminology used in patients with respiratory distress",
+        "quiz": [
+            {
+                "prompt": "Which term describes difficult or laboured breathing?",
+                "options": [
+                    "Dyspnoea",
+                    "Apnoea",
+                    "Eupnoea",
+                    "Bradycardia"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Dyspnoea is difficult or laboured breathing."
+            },
+            {
+                "prompt": "Which term is used for complete cessation of breathing?",
+                "options": [
+                    "Apnoea",
+                    "Tachypnoea",
+                    "Orthopnoea",
+                    "Hyperpnoea"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Apnoea is the absence of breathing."
+            }
+        ]
+    },
+    {
+        "week": "Week 20",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory medicine 3: How to Approach the Dyspnoeic Patient - Part A",
+        "ilo": "Explain the pathophysiologic processes that lead to dyspnoea",
+        "quiz": [
+            {
+                "prompt": "Which statement about the pathophysiologic processes that lead to dyspnoea is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the pathophysiologic processes that lead to dyspnoea",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the pathophysiologic processes that lead to dyspnoea."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the pathophysiologic processes that lead to dyspnoea?",
+                "options": [
+                    "The option that correctly explains the pathophysiologic processes that lead to dyspnoea in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 20",
+        "contentType": "Flipped Classroom",
+        "title": "SA Respiratory medicine 3: How to Approach the Dyspnoeic Patient - Part A",
+        "ilo": "Describe the pros and cons of different methods of oxygen supplementation",
+        "quiz": [
+            {
+                "prompt": "What is a major advantage of flow-by oxygen in a dyspnoeic patient?",
+                "options": [
+                    "It can be started immediately with minimal restraint",
+                    "It delivers the highest FiO2 of all methods",
+                    "It works only if the patient is intubated",
+                    "It avoids oxygen wastage completely"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Flow-by oxygen is quick to start and useful when the patient will not tolerate much handling."
+            },
+            {
+                "prompt": "What is a common disadvantage of oxygen cages compared with more direct delivery methods?",
+                "options": [
+                    "Access to the patient is reduced during stabilisation and monitoring",
+                    "They provide no oxygen enrichment at all",
+                    "They can only be used in horses",
+                    "They are always less stressful than every other method"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Oxygen cages can reduce patient stress, but they also make rapid access and intervention harder."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Episodic Collapse",
+        "ilo": "Explain pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)",
+        "quiz": [
+            {
+                "prompt": "Which statement about pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms) is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms)?",
+                "options": [
+                    "The option that correctly explains pathophysiologic processes that lead to sudden collapse in dogs and cats (physiology, anatomy, homeostatic mechanisms) in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Episodic Collapse",
+        "ilo": "Create a logical differential diagnosis list for patients with episodic collapse",
+        "quiz": [
+            {
+                "prompt": "Which grouping is most logical when building differentials for episodic collapse?",
+                "options": [
+                    "Cardiovascular, neurological, metabolic, and toxic causes",
+                    "Only orthopaedic and dermatological causes",
+                    "Alphabetical order of diseases only",
+                    "Breed colour categories"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Episodic collapse is approached by structured categories such as cardiovascular, neurological, metabolic, and toxic causes."
+            },
+            {
+                "prompt": "Which feature would make syncope rise higher on a differential list for collapse?",
+                "options": [
+                    "Brief loss of consciousness with rapid recovery and exercise association",
+                    "Progressive chronic lameness only",
+                    "Persistent polyphagia as the sole sign",
+                    "Isolated skin pruritus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A brief event with rapid recovery, especially around exertion, supports syncope as an important differential."
+            }
+        ]
+    },
+    {
+        "week": "Week 22",
+        "contentType": "Lecture",
+        "title": "Episodic Collapse",
+        "ilo": "Outline an appropriate diagnostic approach",
+        "quiz": [
+            {
+                "prompt": "What is the best first step in the diagnostic approach to episodic collapse?",
+                "options": [
+                    "Take a focused history and decide whether the event is more consistent with syncope, seizure, or weakness",
+                    "Start treatment before obtaining any history",
+                    "Assume every collapse event is epileptic",
+                    "Skip cardiovascular assessment"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. History and event characterisation are central to deciding the most appropriate diagnostic path."
+            },
+            {
+                "prompt": "Which investigation would be especially relevant if episodic collapse is suspected to be cardiogenic?",
+                "options": [
+                    "Electrocardiography",
+                    "Skin scrape",
+                    "Faecal flotation",
+                    "Tonometry"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. ECG is particularly useful when arrhythmia or other cardiogenic causes are suspected."
+            }
+        ]
+    }
+]

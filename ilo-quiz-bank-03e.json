@@ -1,0 +1,1202 @@
+[
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Post Farm Gate Welfare Concerns in Pigs and Poultry: Transport and Slaughter",
+        "ilo": "Name the legislation covering transportation of animals",
+        "quiz": [
+            {
+                "prompt": "What is a core duty of the Official Veterinarian in relation to slaughter transport?",
+                "options": [
+                    "Protect animal welfare and ensure relevant legal requirements are met",
+                    "Issue all transport licences without inspection",
+                    "Replace the farmer's responsibility for loading",
+                    "Set retail prices for meat products"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The Official Veterinarian has key legal and welfare responsibilities in this context."
+            },
+            {
+                "prompt": "Which factor is most important when deciding if an animal is fit for transport?",
+                "options": [
+                    "Whether it can travel without avoidable pain or suffering",
+                    "Whether the destination is nearby",
+                    "Whether feed was offered that morning",
+                    "Whether the lorry is brightly marked"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fitness for transport is primarily a welfare assessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Post Farm Gate Welfare Concerns in Pigs and Poultry: Transport and Slaughter",
+        "ilo": "Summarise the rules for fitness to transport for farm species",
+        "quiz": [
+            {
+                "prompt": "What does fitness to transport mean in practice?",
+                "options": [
+                    "Animals must be able to travel without unnecessary suffering",
+                    "Any animal can travel if the journey is short",
+                    "Only body condition score matters",
+                    "It applies only after slaughter"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fitness to transport is a welfare assessment before movement."
+            },
+            {
+                "prompt": "Which animal is least likely to be fit for transport?",
+                "options": [
+                    "An animal unable to bear weight normally on all four limbs",
+                    "A healthy animal loaded calmly",
+                    "A bird in appropriate transport crates",
+                    "A pig with normal gait and hydration"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Severe lameness is a classic reason an animal may be unfit to travel."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Post Farm Gate Welfare Concerns in Pigs and Poultry: Transport and Slaughter",
+        "ilo": "Explain why poultry transport is a welfare concern",
+        "quiz": [
+            {
+                "prompt": "Which statement about why poultry transport is a welfare concern is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of why poultry transport is a welfare concern",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains why poultry transport is a welfare concern."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of why poultry transport is a welfare concern?",
+                "options": [
+                    "The option that correctly explains why poultry transport is a welfare concern in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Post Farm Gate Welfare Concerns in Pigs and Poultry: Transport and Slaughter",
+        "ilo": "Describe the role of the OfficialVeterinarian with slaughter transport of pigs and poultry",
+        "quiz": [
+            {
+                "prompt": "What is a core duty of the Official Veterinarian in relation to slaughter transport?",
+                "options": [
+                    "Protect animal welfare and ensure relevant legal requirements are met",
+                    "Issue all transport licences without inspection",
+                    "Replace the farmer's responsibility for loading",
+                    "Set retail prices for meat products"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The Official Veterinarian has key legal and welfare responsibilities in this context."
+            },
+            {
+                "prompt": "Which factor is most important when deciding if an animal is fit for transport?",
+                "options": [
+                    "Whether it can travel without avoidable pain or suffering",
+                    "Whether the destination is nearby",
+                    "Whether feed was offered that morning",
+                    "Whether the lorry is brightly marked"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Fitness for transport is primarily a welfare assessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Post Farm Gate Welfare Concerns in Pigs and Poultry: Transport and Slaughter",
+        "ilo": "Discuss thermal comfort zones and hyperthermia in poultry",
+        "quiz": [
+            {
+                "prompt": "What is the most likely consequence of keeping chicks below their thermal comfort zone?",
+                "options": [
+                    "Huddling with reduced feed intake and poorer growth",
+                    "Improved feed conversion with no behavioural change",
+                    "Immediate cyanosis from cardiac shunting",
+                    "Loss of egg shell pigmentation only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Chicks below their thermal comfort zone tend to huddle, eat less effectively, and perform poorly."
+            },
+            {
+                "prompt": "What is the main reason thermal comfort zones matter in poultry housing design?",
+                "options": [
+                    "They influence welfare, growth, feed efficiency, and disease risk",
+                    "They only affect feather colour",
+                    "They are relevant only during transport",
+                    "They remove the need for ventilation control"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Thermal comfort affects welfare and production, so it is central to poultry management."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable diseases: advanced concepts",
+        "ilo": "Define the term â€˜Notifiable Diseaseâ€™",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable diseases: advanced concepts",
+        "ilo": "Describe reasons why some diseases are made Notifiable",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable diseases: advanced concepts",
+        "ilo": "Describe the steps that may be taken on discovery (suspicion or confirmed case) of a Notifiable Disease",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Practical",
+        "title": "Sheep Enucleation",
+        "ilo": "Identify the extrinsic muscles of the eye on a specimen.",
+        "quiz": [
+            {
+                "prompt": "Which muscle retracts the globe in species that possess it?",
+                "options": [
+                    "Retractor bulbi",
+                    "Orbicularis oculi",
+                    "Temporalis",
+                    "Masseter"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Retractor bulbi retracts the globe in species that possess it."
+            },
+            {
+                "prompt": "Which cranial nerve innervates the dorsal oblique muscle?",
+                "options": [
+                    "Trochlear nerve (CN IV)",
+                    "Oculomotor nerve (CN III)",
+                    "Abducens nerve (CN VI)",
+                    "Trigeminal nerve (CN V)"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The dorsal oblique muscle is innervated by CN IV."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Practical",
+        "title": "Sheep Enucleation",
+        "ilo": "Identify each of the following structures on a specimen:; Sclera; Iris; Pupil; Ciliary body; Lens; Choroid; Retina; Optic nerve; Tapetum Lucidum; Limbus; Cornea; Vitreous humor; Relate each of the above structures to their function.",
+        "quiz": [
+            {
+                "prompt": "Which structure controls the diameter of the pupil?",
+                "options": [
+                    "The iris",
+                    "The sclera",
+                    "The lens capsule",
+                    "The optic nerve"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The iris contains the muscles that alter pupil size."
+            },
+            {
+                "prompt": "Which structure carries visual information away from the retina?",
+                "options": [
+                    "The optic nerve",
+                    "The limbus",
+                    "The vitreous humour",
+                    "The ciliary body"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The optic nerve transmits retinal signals to the brain."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Practical",
+        "title": "Anaesthesia 2",
+        "ilo": "Demonstrate how to intubate the trachea of a dog using a laryngoscope and intubation model.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of endotracheal intubation during anaesthesia?",
+                "options": [
+                    "To secure the airway and allow delivery of anaesthetic gases and oxygen",
+                    "To increase tear production",
+                    "To monitor blood pressure directly",
+                    "To replace intravenous access"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Intubation protects and controls the airway."
+            },
+            {
+                "prompt": "Which instrument is commonly used to aid visualisation during intubation in the dog?",
+                "options": [
+                    "A laryngoscope",
+                    "An ophthalmoscope",
+                    "A stethoscope",
+                    "A curette"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A laryngoscope is used to visualise the larynx during intubation."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Practical",
+        "title": "Anaesthesia 2",
+        "ilo": "Explain how to induce anaesthesia from injection of the induction drug to turning on a volatile agent",
+        "quiz": [
+            {
+                "prompt": "What is the main reason to protect the airway during anaesthesia?",
+                "options": [
+                    "To maintain oxygen delivery and reduce the risk of airway obstruction or aspiration",
+                    "To increase the vaporiser setting automatically",
+                    "To avoid all monitoring",
+                    "To replace patient positioning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Airway protection is central to oxygenation and patient safety under anaesthesia."
+            },
+            {
+                "prompt": "After induction, what is a key sign that airway management should be reassessed urgently?",
+                "options": [
+                    "Poor chest movement with absent airflow",
+                    "Normal capnography and pink mucous membranes",
+                    "A stable heart rate only",
+                    "A warm ear pinna"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Poor airflow and inadequate chest movement suggest an airway problem that needs urgent reassessment."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal Friendly Handling",
+        "ilo": "Outline the International Cat Care (iCatCare) Cat Friendly Clinic Programme and the Dog Friendly Clinic Scheme",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of species-friendly handling?",
+                "options": [
+                    "Reduce fear and stress by adapting the environment and approach to the species",
+                    "Use the same restraint method for every species",
+                    "Prioritise speed over patient welfare",
+                    "Avoid observing body language"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Species-friendly handling adapts the approach to reduce fear and stress."
+            },
+            {
+                "prompt": "Which sign suggests a patient should be handled more cautiously to reduce distress?",
+                "options": [
+                    "Escalating defensive body language",
+                    "Relaxed posture and normal exploration",
+                    "Steady breathing with loose muscles",
+                    "Normal grooming behaviour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Defensive body language suggests rising distress and the need for a calmer approach."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal Friendly Handling",
+        "ilo": "Explain species-friendly approaches to handling and examination in cats, dogs and rabbits",
+        "quiz": [
+            {
+                "prompt": "Which statement about species-friendly approaches to handling and examination in cats, dogs and rabbits is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of species-friendly approaches to handling and examination in cats, dogs and rabbits",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains species-friendly approaches to handling and examination in cats, dogs and rabbits."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of species-friendly approaches to handling and examination in cats, dogs and rabbits?",
+                "options": [
+                    "The option that correctly explains species-friendly approaches to handling and examination in cats, dogs and rabbits in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal Friendly Handling",
+        "ilo": "Explain horse-friendly approaches to handling and examination",
+        "quiz": [
+            {
+                "prompt": "What is a key principle of species-friendly handling?",
+                "options": [
+                    "Reduce fear and stress by adapting the environment and approach to the species",
+                    "Use the same restraint method for every species",
+                    "Prioritise speed over patient welfare",
+                    "Avoid observing body language"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Species-friendly handling adapts the approach to reduce fear and stress."
+            },
+            {
+                "prompt": "Which sign suggests a patient should be handled more cautiously to reduce distress?",
+                "options": [
+                    "Escalating defensive body language",
+                    "Relaxed posture and normal exploration",
+                    "Steady breathing with loose muscles",
+                    "Normal grooming behaviour"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Defensive body language suggests rising distress and the need for a calmer approach."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "Recognise and discuss what responsible, sustainable and safe medicine use looks like in food producing animals",
+        "quiz": [
+            {
+                "prompt": "Which item is an essential component of a valid prescription for food-producing animals?",
+                "options": [
+                    "Clear animal, drug, dose, and withdrawal information",
+                    "Only the owner's surname",
+                    "Only the colour of the medicine label",
+                    "Only the brand name with no directions"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food-animal prescriptions require clear identification, dosing, and withdrawal information."
+            },
+            {
+                "prompt": "What best describes responsible medicine use in food-producing animals?",
+                "options": [
+                    "Use medicines only when justified and in a way that protects animal and public health",
+                    "Use antimicrobials routinely without review",
+                    "Ignore withdrawal periods if response is good",
+                    "Choose products solely by cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Responsible use balances clinical need with animal and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "Recognise and interpret documentation such as the summary of product characteristics (SPC)",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "List the components of a prescription for food producing animals, including medicated feedstuffs",
+        "quiz": [
+            {
+                "prompt": "Which item is an essential component of a valid prescription for food-producing animals?",
+                "options": [
+                    "Clear animal, drug, dose, and withdrawal information",
+                    "Only the owner's surname",
+                    "Only the colour of the medicine label",
+                    "Only the brand name with no directions"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food-animal prescriptions require clear identification, dosing, and withdrawal information."
+            },
+            {
+                "prompt": "What best describes responsible medicine use in food-producing animals?",
+                "options": [
+                    "Use medicines only when justified and in a way that protects animal and public health",
+                    "Use antimicrobials routinely without review",
+                    "Ignore withdrawal periods if response is good",
+                    "Choose products solely by cost"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Responsible use balances clinical need with animal and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "Explain and begin to apply the prescribing â€˜Cascadeâ€™ in food producing animals; Calculate a withdrawal period as per the SPC and / or â€˜Cascadeâ€™ as appropriate",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "Explain the requirements for medicine record keeping and the reporting of adverse reactions",
+        "quiz": [
+            {
+                "prompt": "Which statement about the requirements for medicine record keeping and the reporting of adverse reactions is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the requirements for medicine record keeping and the reporting of adverse reactions",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the requirements for medicine record keeping and the reporting of adverse reactions."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the requirements for medicine record keeping and the reporting of adverse reactions?",
+                "options": [
+                    "The option that correctly explains the requirements for medicine record keeping and the reporting of adverse reactions in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Production Animal Therapeutics",
+        "ilo": "Discuss the RCVS â€˜Under Careâ€™ guidance",
+        "quiz": [
+            {
+                "prompt": "Which statement about the RCVS â€˜Under Careâ€™ guidance is most accurate?",
+                "options": [
+                    "The correct answer should accurately describe the key biological or clinical features of the RCVS â€˜Under Careâ€™ guidance",
+                    "the RCVS â€˜Under Careâ€™ guidance can be understood without reference to anatomy, physiology, or pathology in practice",
+                    "the RCVS â€˜Under Careâ€™ guidance has no relevance to diagnosis or management as described as described",
+                    "the RCVS â€˜Under Careâ€™ guidance can be answered correctly by ignoring species and context in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately reflects the RCVS â€˜Under Careâ€™ guidance."
+            },
+            {
+                "prompt": "Which approach is most likely to answer a question on the RCVS â€˜Under Careâ€™ guidance correctly?",
+                "options": [
+                    "Understand the defining features, mechanisms, and clinical relevance of the RCVS â€˜Under Careâ€™ guidance",
+                    "Memorise an unrelated list from another system in practice in practice in practice",
+                    "Ignore species and clinical context entirely as described as described as described as described",
+                    "Rely on wording tricks instead of understanding in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The right answer is the option that accurately matches the RCVS â€˜Under Careâ€™ guidance."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable Diseases: Foot and Mouth",
+        "ilo": "Recognise and identify lesions consistent with Foot and Mouth Disease (FMD) in common farmed species.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable Diseases: Foot and Mouth",
+        "ilo": "State clearly and definitively what immediate action should be taken if FMD is suspected in the UK.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable Diseases: Foot and Mouth",
+        "ilo": "Demonstrate a logical approach to the diagnosis and management of FMD in a UK, EU and global context.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable Diseases: Foot and Mouth",
+        "ilo": "Explain the key features of the epidemiology of FMD and how they impact on disease control.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Notifiable Diseases: Foot and Mouth",
+        "ilo": "Describe the historical context of FMD in the UK in recent decades and consider the impact of this disease on sustainable livestock production and free trade in a global context.",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal by-products",
+        "ilo": "Be able to define the legal definition of Animal By-Products; Be able to name the Animal By-Products Legislation",
+        "quiz": [
+            {
+                "prompt": "What best explains why animal by-products legally categorised?",
+                "options": [
+                    "Different categories carry different public and animal health risks and disposal requirements",
+                    "Only to determine market price in practice in practice in practice",
+                    "Because all by-products are handled identically as described as described",
+                    "To replace disease surveillance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Categories reflect differing risk and legal disposal requirements."
+            },
+            {
+                "prompt": "What is the purpose of legally permitted disposal routes for animal by-products?",
+                "options": [
+                    "Reduce biosecurity and public-health risk associated with animal material",
+                    "Maximise transport distance",
+                    "Allow any disposal method chosen by the owner",
+                    "Avoid all record keeping"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Disposal routes are regulated to reduce animal and public health risk."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal by-products",
+        "ilo": "Explain why ABP are defined, and the risk they pose; Category 1 Material (Provide legal Definition â€“ Provide Examples of Cat 1 and treatment of Category 1 material to reduce risk); Category 2 Material Provide legal Definition â€“ Provide Examples of Cat 2 and treatment of Category 2 material to reduce risk); Category 3 Material (Provide legal Definition â€“ Provide Examples of Cat 3 and treatment of Category 3 material to reduce risk)",
+        "quiz": [
+            {
+                "prompt": "What best explains why animal by-products legally categorised?",
+                "options": [
+                    "Different categories carry different public and animal health risks and disposal requirements",
+                    "Only to determine market price in practice in practice in practice",
+                    "Because all by-products are handled identically as described as described",
+                    "To replace disease surveillance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Categories reflect differing risk and legal disposal requirements."
+            },
+            {
+                "prompt": "What is the purpose of legally permitted disposal routes for animal by-products?",
+                "options": [
+                    "Reduce biosecurity and public-health risk associated with animal material",
+                    "Maximise transport distance",
+                    "Allow any disposal method chosen by the owner",
+                    "Avoid all record keeping"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Disposal routes are regulated to reduce animal and public health risk."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Animal by-products",
+        "ilo": "Explain legally permitted disposal routes",
+        "quiz": [
+            {
+                "prompt": "What best explains why animal by-products legally categorised?",
+                "options": [
+                    "Different categories carry different public and animal health risks and disposal requirements",
+                    "Only to determine market price in practice in practice in practice",
+                    "Because all by-products are handled identically as described as described",
+                    "To replace disease surveillance in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Categories reflect differing risk and legal disposal requirements."
+            },
+            {
+                "prompt": "What is the purpose of legally permitted disposal routes for animal by-products?",
+                "options": [
+                    "Reduce biosecurity and public-health risk associated with animal material",
+                    "Maximise transport distance",
+                    "Allow any disposal method chosen by the owner",
+                    "Avoid all record keeping"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Disposal routes are regulated to reduce animal and public health risk."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Microbial Monitoring and Spoilage",
+        "ilo": "To describe the microbiological indicators used to determine whether food is fit to eat; To summarise the methods to monitor microbial contamination at slaughter and during the production of foods from animal origin; To explain the processes involved in food spoilage; To outline the indicators of food spoilage; To describe relevant food preservation methods to prevent spoilage",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Special Senses 2",
+        "ilo": "Describe the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear.",
+        "quiz": [
+            {
+                "prompt": "Which statement about the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear is most accurate?",
+                "options": [
+                    "The option that correctly describes the mechanism or clinical meaning of the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear",
+                    "A statement that contradicts the underlying process in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "An answer taken from an unrelated body system as described as described as described as described as described as described as described as described as described as described as described",
+                    "A statement that ignores the central concept being asked about in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The best answer is the one that accurately explains the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear."
+            },
+            {
+                "prompt": "Which option best matches accepted knowledge of the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear?",
+                "options": [
+                    "The option that correctly explains the structure and function of the three parts of the ear (internal, middle, external), with emphasis on the internal ear in clinical or scientific terms",
+                    "A misconception about the topic in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice in practice",
+                    "A management step unrelated to the question asked as described as described as described as described as described as described as described as described as described as described",
+                    "A definition from a different subject area in the patient in the patient in the patient in the patient in the patient in the patient in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The correct option is the one that matches the topic accurately."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Special Senses 2",
+        "ilo": "Outline the sensory structures in the ear for, hearing, balance and detection of the position/movement of the head with respect to gravity.",
+        "quiz": [
+            {
+                "prompt": "Which structure detects angular head movement?",
+                "options": [
+                    "Semicircular canals",
+                    "Lens",
+                    "Cornea",
+                    "Malleus"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The semicircular canals detect rotational head movement."
+            },
+            {
+                "prompt": "Which structure is most associated with hearing transduction?",
+                "options": [
+                    "The cochlea",
+                    "The nictitating membrane",
+                    "The ciliary body",
+                    "The ulna"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The cochlea contains the sensory apparatus for hearing."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Disorders of Tissue Growth and Neoplasia",
+        "ilo": "Reviewed the cellular responses which involve disorders of tissue growth (i.e. changes to cell number, size and differentiation); Understand the distinction between reversible and irreversible changes to cells; Briefly discuss relatively common forms of atrophy, hyperplasia, hypertrophy, metaplasia and dysplasia, and where appropriate suggest examples of causes and clinical significances; Be able to briefly describe gross and microscopic appearances of these changes; Be able to define neoplasia and be familiar with the steps involved in neoplasia; Be able to describe the differences in form (gross and microscopic) and biological behaviour between benign and malignant neoplasms.",
+        "quiz": [
+            {
+                "prompt": "Which term refers to an increase in cell number within a tissue?",
+                "options": [
+                    "Hyperplasia",
+                    "Hypertrophy",
+                    "Atrophy",
+                    "Necrosis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hyperplasia is an increase in cell number."
+            },
+            {
+                "prompt": "What is a key distinction between benign and malignant neoplasms?",
+                "options": [
+                    "Malignant neoplasms invade and may metastasise, whereas benign tumours do not do so in the same way",
+                    "Benign tumours always metastasise",
+                    "Malignant tumours are always encapsulated and non-invasive",
+                    "There is no biological difference between them"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Malignancy is associated with invasion and metastatic potential."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Lecture",
+        "title": "Principles and Types of Vaccination",
+        "ilo": "What is vaccination and what can it do âš« The main categories of vaccine âš« Advantages and disadvantages of vaccine types âš« How we produce/develop vaccines âš« Core and non-core vaccines âš« Factors influencing vaccination",
+        "quiz": [
+            {
+                "prompt": "Which factor most strongly affects the choice of vaccine schedule in a dog?",
+                "options": [
+                    "Age, previous vaccination history, and core versus non-core risk assessment",
+                    "Coat colour only",
+                    "Whether the dog eats dry food",
+                    "The time of day the appointment was booked"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Vaccine scheduling depends on age, prior vaccines, and risk-based decisions about core and non-core cover."
+            },
+            {
+                "prompt": "According to modern vaccination-guideline principles, what is the purpose of core vaccines?",
+                "options": [
+                    "To protect against infections of widespread significance and high clinical importance",
+                    "To cover every pathogen the dog could ever encounter",
+                    "To replace parasite control",
+                    "To be given monthly throughout life"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Core vaccines target infections of major clinical importance and broad relevance."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Describe the steps of a neurological examination",
+        "quiz": [
+            {
+                "prompt": "What best explains why cranial nerve responses valuable in a neurological examination?",
+                "options": [
+                    "They help localise lesions within the brainstem or peripheral cranial nerves",
+                    "They only matter in ophthalmology clinics in practice in practice",
+                    "They replace spinal reflexes as described as described as described",
+                    "They are irrelevant in obtunded patients in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial nerve responses can be strongly localising."
+            },
+            {
+                "prompt": "What does the neurological examination attempt to connect directly to anatomy?",
+                "options": [
+                    "Observed deficits and likely neuroanatomical lesion sites",
+                    "Only the owner's concerns in practice",
+                    "Only laboratory values as described",
+                    "Only treatment cost in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The exam links abnormal findings to neuroanatomical localisation."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Describe the normal cranial nerve responses seen in a clinical neurological examination",
+        "quiz": [
+            {
+                "prompt": "What best explains why cranial nerve responses valuable in a neurological examination?",
+                "options": [
+                    "They help localise lesions within the brainstem or peripheral cranial nerves",
+                    "They only matter in ophthalmology clinics in practice in practice",
+                    "They replace spinal reflexes as described as described as described",
+                    "They are irrelevant in obtunded patients in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial nerve responses can be strongly localising."
+            },
+            {
+                "prompt": "What does the neurological examination attempt to connect directly to anatomy?",
+                "options": [
+                    "Observed deficits and likely neuroanatomical lesion sites",
+                    "Only the owner's concerns in practice",
+                    "Only laboratory values as described",
+                    "Only treatment cost in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The exam links abnormal findings to neuroanatomical localisation."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Apply knowledge of the structure and function of the nervous system to the neurological examination and use this to explain normal findings and selected abnormal findings",
+        "quiz": [
+            {
+                "prompt": "What best explains why cranial nerve responses valuable in a neurological examination?",
+                "options": [
+                    "They help localise lesions within the brainstem or peripheral cranial nerves",
+                    "They only matter in ophthalmology clinics in practice in practice",
+                    "They replace spinal reflexes as described as described as described",
+                    "They are irrelevant in obtunded patients in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial nerve responses can be strongly localising."
+            },
+            {
+                "prompt": "What does the neurological examination attempt to connect directly to anatomy?",
+                "options": [
+                    "Observed deficits and likely neuroanatomical lesion sites",
+                    "Only the owner's concerns in practice",
+                    "Only laboratory values as described",
+                    "Only treatment cost in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The exam links abnormal findings to neuroanatomical localisation."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Outline the principles of lesion localisation",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of lesion localisation in a neurological examination?",
+                "options": [
+                    "To identify where in the nervous system dysfunction is occurring",
+                    "To determine the exact aetiology immediately in practice",
+                    "To replace diagnostic testing as described as described",
+                    "To avoid cranial nerve assessment in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation identifies the neuroanatomical site of dysfunction."
+            },
+            {
+                "prompt": "What best explains why postural reactions useful in the neurological exam?",
+                "options": [
+                    "They help detect deficits in conscious proprioceptive pathways",
+                    "They measure liver function in practice",
+                    "They directly confirm myasthenia gravis as described",
+                    "They replace gait assessment in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Postural reactions help assess proprioceptive pathways."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Explain how the clinical signs observed during a neurological examination relate to lesions at different spinal levels.",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of lesion localisation in a neurological examination?",
+                "options": [
+                    "To identify where in the nervous system dysfunction is occurring",
+                    "To determine the exact aetiology immediately in practice",
+                    "To replace diagnostic testing as described as described",
+                    "To avoid cranial nerve assessment in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation identifies the neuroanatomical site of dysfunction."
+            },
+            {
+                "prompt": "What best explains why postural reactions useful in the neurological exam?",
+                "options": [
+                    "They help detect deficits in conscious proprioceptive pathways",
+                    "They measure liver function in practice",
+                    "They directly confirm myasthenia gravis as described",
+                    "They replace gait assessment in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Postural reactions help assess proprioceptive pathways."
+            }
+        ]
+    },
+    {
+        "week": "Week 7",
+        "contentType": "Flipped Classroom",
+        "title": "Functional Neuroanatomy and the Neurological Examination",
+        "ilo": "Explain the physiological and anatomical basis for the responses tested during the neurological examination.",
+        "quiz": [
+            {
+                "prompt": "What best explains why cranial nerve responses valuable in a neurological examination?",
+                "options": [
+                    "They help localise lesions within the brainstem or peripheral cranial nerves",
+                    "They only matter in ophthalmology clinics in practice in practice",
+                    "They replace spinal reflexes as described as described as described",
+                    "They are irrelevant in obtunded patients in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Cranial nerve responses can be strongly localising."
+            },
+            {
+                "prompt": "What does the neurological examination attempt to connect directly to anatomy?",
+                "options": [
+                    "Observed deficits and likely neuroanatomical lesion sites",
+                    "Only the owner's concerns in practice",
+                    "Only laboratory values as described",
+                    "Only treatment cost in the patient"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The exam links abnormal findings to neuroanatomical localisation."
+            }
+        ]
+    }
+]

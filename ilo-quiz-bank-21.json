@@ -1,0 +1,302 @@
+[
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Define the origin, insertion(s) and any branching of the ligamentous and tendinous structures on the palmar surface of the equine metacarpal and pastern regions, namely the superficial digital flexor tendon (SDFT), deep digital flexor tendon (DDFT), accessory ligament of the DDFT, and the suspensory ligament",
+        "quiz": [
+            {
+                "prompt": "Which structure divides distally to insert on the middle phalanx and also contribute distally around the deep tendon?",
+                "options": [
+                    "Superficial digital flexor tendon",
+                    "Deep digital flexor tendon",
+                    "Suspensory ligament only",
+                    "Common digital extensor tendon"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The SDFT splits distally and inserts on P2, continuing distally as part of the manica flexoria arrangement."
+            },
+            {
+                "prompt": "Which structure inserts on the distal phalanx in the horse?",
+                "options": [
+                    "Deep digital flexor tendon",
+                    "Superficial digital flexor tendon",
+                    "Straight sesamoidean ligament",
+                    "Accessory ligament of the suspensory ligament"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The DDFT inserts on the flexor surface of the distal phalanx."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Name and describe the routes of the arteries and veins of the equine distal limb",
+        "quiz": [
+            {
+                "prompt": "Which artery is palpated at the level of the fetlock in the horse as part of distal limb assessment?",
+                "options": [
+                    "Digital artery",
+                    "Femoral artery",
+                    "Median sacral artery",
+                    "Maxillary artery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The palmar or plantar digital arteries are important palpable vessels in the distal limb."
+            },
+            {
+                "prompt": "The main distal limb vessels run most closely with which other structure?",
+                "options": [
+                    "The digital nerves along the abaxial aspect of the digit",
+                    "The trachea",
+                    "The common calcanean tendon only",
+                    "The ligamentum nuchae"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The digital vessels run closely with the digital nerves in the distal limb."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Name and describe the routes of the nerves supplying the equine distal limb",
+        "quiz": [
+            {
+                "prompt": "Which nerves are targeted in a standard palmar digital nerve block?",
+                "options": [
+                    "Medial and lateral palmar digital nerves",
+                    "Median and ulnar nerves at the elbow",
+                    "Femoral and obturator nerves",
+                    "Facial nerve branches"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Palmar digital nerve blocks desensitise the medial and lateral palmar digital nerves."
+            },
+            {
+                "prompt": "Which statement best explains why accurate knowledge of distal limb nerve routes is important in lameness work-ups?",
+                "options": [
+                    "Diagnostic nerve blocks rely on precise placement to interpret localisation correctly",
+                    "Nerve anatomy matters only for post-mortem examination",
+                    "It eliminates the need for gait assessment",
+                    "The distal limb contains only sensory fibres with no clinical relevance"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Accurate nerve localisation is essential for meaningful diagnostic nerve blocks."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Define the nerves which are targetted and the structures which are desensitized when perfoming 'palmar digital', 'abaxial sesamoid', '4 point' and 'deep branch of the lateral palmar nerve' nerve blocks",
+        "quiz": [
+            {
+                "prompt": "What is the purpose of moving proximally through a sequence of distal limb nerve blocks?",
+                "options": [
+                    "To localise the painful region by progressively enlarging the desensitised area",
+                    "To guarantee the exact lesion type before imaging",
+                    "To produce standing sedation",
+                    "To assess the horse's heart rhythm"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sequential blocks help localise the source of pain more precisely."
+            },
+            {
+                "prompt": "A response only after blocking the deep branch of the lateral palmar nerve most strongly suggests pain associated with which region?",
+                "options": [
+                    "The proximal suspensory region",
+                    "The coronary band only",
+                    "The hip joint",
+                    "The distal interphalangeal joint exclusively"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Blocking the deep branch of the lateral palmar nerve is used in proximal suspensory localisation."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the anatomical limits of the digital flexor tendon sheath",
+        "quiz": [
+            {
+                "prompt": "The digital flexor tendon sheath is anatomically important because it encloses:",
+                "options": [
+                    "The digital flexor tendons as they course through the fetlock and pastern region",
+                    "Only the common digital extensor tendon",
+                    "The suspensory ligament from origin to insertion",
+                    "The navicular bursa and coffin joint as one cavity"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The digital flexor tendon sheath surrounds the flexor tendons in the distal limb."
+            },
+            {
+                "prompt": "Which statement best explains why the anatomical limits of the digital flexor tendon sheath matter clinically?",
+                "options": [
+                    "They determine where distension, sepsis, or tenoscopic pathology may be present",
+                    "They are relevant only in donkeys",
+                    "They define the boundary of the hoof capsule",
+                    "They predict cardiac output during exercise"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Knowing the sheath boundaries helps with diagnosis and intervention."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Outline the function of a tendon sheath or bursa",
+        "quiz": [
+            {
+                "prompt": "What is the main function of a tendon sheath?",
+                "options": [
+                    "To reduce friction as a tendon moves over adjacent structures",
+                    "To generate hoof horn",
+                    "To stabilise the atlanto-occipital joint",
+                    "To replace the synovial cavity of every limb joint"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tendon sheaths reduce friction and facilitate smooth tendon movement."
+            },
+            {
+                "prompt": "A bursa is best described as:",
+                "options": [
+                    "A synovial-lined sac that reduces friction between moving structures",
+                    "A ligament connecting sesamoid bones directly to the pelvis",
+                    "A vascular sinus in the hoof",
+                    "A layer of keratinised epidermis"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Bursae are friction-reducing synovial sacs."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the stay apparatus in anatomical terms, and state its function",
+        "quiz": [
+            {
+                "prompt": "What is the main function of the equine stay apparatus?",
+                "options": [
+                    "Allow the horse to stand for prolonged periods with reduced muscular effort",
+                    "Increase voluntary flexion of the digit during galloping only",
+                    "Prevent all movement of the stifle during locomotion",
+                    "Replace the reciprocal apparatus in the hindlimb"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The stay apparatus helps horses stand efficiently with minimal fatigue."
+            },
+            {
+                "prompt": "Which structure is an important part of the distal limb contribution to the stay apparatus?",
+                "options": [
+                    "Suspensory apparatus",
+                    "Long head of triceps only",
+                    "Nasolacrimal duct",
+                    "Digastricus muscle"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The suspensory apparatus is central to distal limb support in the standing horse."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Outline the importance of the elastic nature of a tendon in athletes",
+        "quiz": [
+            {
+                "prompt": "Which statement best explains why tendon elasticity is important in athletic species such as the horse?",
+                "options": [
+                    "It allows storage and release of elastic energy during locomotion",
+                    "It prevents any risk of strain injury",
+                    "It makes muscle contraction unnecessary distally",
+                    "It reduces the need for blood supply to injured tissue"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Elastic tendons improve locomotor efficiency by storing and releasing energy."
+            },
+            {
+                "prompt": "A loss of normal tendon elasticity would most directly affect:",
+                "options": [
+                    "Energy-efficient locomotion and performance",
+                    "Corneal transparency only",
+                    "The ability to form bile",
+                    "Milk let-down reflexes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Tendon elasticity is closely linked to efficient movement and athletic performance."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the biomechanical benefit to athletic species such as the horse of having the muscles of the limb located over the trunk rather than on the distal limb",
+        "quiz": [
+            {
+                "prompt": "What is the main biomechanical advantage of keeping most muscle mass proximally in the horse?",
+                "options": [
+                    "Reduced distal limb inertia and more economical limb swing",
+                    "Increased weight at the hoof for traction",
+                    "Greater need for distal blood supply",
+                    "Loss of elastic energy storage in tendons"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Proximal muscle mass reduces distal limb weight and improves locomotor efficiency."
+            },
+            {
+                "prompt": "Which statement best explains why long distal tendons are advantageous in athletic species?",
+                "options": [
+                    "They allow force transmission with less distal mass",
+                    "They prevent all tendon injury",
+                    "They eliminate the need for ligaments",
+                    "They make distal joints immobile"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Long tendons transmit force while keeping the distal limb relatively light."
+            }
+        ]
+    },
+    {
+        "week": "Week 2",
+        "contentType": "CBL",
+        "title": "The Lame Horse",
+        "ilo": "Describe the normal collagenous matrix of a tendon",
+        "quiz": [
+            {
+                "prompt": "Which collagen type predominates in normal tendon matrix?",
+                "options": [
+                    "Type I collagen",
+                    "Type II collagen",
+                    "Type IV collagen",
+                    "Type VII collagen"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Normal tendon is composed predominantly of type I collagen."
+            },
+            {
+                "prompt": "Normal tendon matrix is best described as having collagen fibres that are:",
+                "options": [
+                    "Highly aligned in parallel bundles",
+                    "Randomly arranged like granulation tissue",
+                    "Mineralised like cortical bone",
+                    "Pigmented to absorb ultraviolet light"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Parallel collagen alignment is a key feature of normal tendon structure."
+            }
+        ]
+    }
+]

@@ -1,0 +1,362 @@
+[
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "List appropriate questions to ask the owner of an emergency case both over the telephone and in the clinic and explain why gaining this information is important",
+        "quiz": [
+            {
+                "prompt": "When taking an emergency history, which information is especially important early?",
+                "options": [
+                    "Timing, main problem, and immediate safety or stability concerns",
+                    "The patient's full vaccination history from birth only",
+                    "The owner's preferred payment method",
+                    "Detailed breed-line pedigree information"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Early emergency history should focus on the presenting problem, timing, and immediate risks."
+            },
+            {
+                "prompt": "What best explains why clear communication essential in an emergency case?",
+                "options": [
+                    "It supports rapid prioritisation, consent, and coordinated care",
+                    "It is less important than in routine consults",
+                    "It only matters after the patient is stable",
+                    "It replaces triage"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Clear communication supports triage, consent, and efficient emergency management."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Apply principles of triage to prioritise situational urgency and allocate resources",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of triage in emergency practice?",
+                "options": [
+                    "Prioritise patients by urgency and immediate need",
+                    "Establish a final diagnosis before treatment",
+                    "Replace detailed examination",
+                    "Decide which cases can never be treated"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage prioritises cases according to urgency and immediate need."
+            },
+            {
+                "prompt": "Which finding is most consistent with hypovolaemic shock?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with mild thirst only",
+                    "Bilateral miosis with no circulatory change",
+                    "A stable patient with isolated skin scaling"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important circulatory compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Apply principles of patient triage and stabilisation to a case example, to create a logical treatment and diagnostic plan for emergency cases",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of triage in emergency practice?",
+                "options": [
+                    "Prioritise patients by urgency and immediate need",
+                    "Establish a final diagnosis before treatment",
+                    "Replace detailed examination",
+                    "Decide which cases can never be treated"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage prioritises cases according to urgency and immediate need."
+            },
+            {
+                "prompt": "Which finding is most consistent with hypovolaemic shock?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with mild thirst only",
+                    "Bilateral miosis with no circulatory change",
+                    "A stable patient with isolated skin scaling"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important circulatory compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Discuss useful communication strategies when managing emergency cases",
+        "quiz": [
+            {
+                "prompt": "When taking an emergency history, which information is especially important early?",
+                "options": [
+                    "Timing, main problem, and immediate safety or stability concerns",
+                    "The patient's full vaccination history from birth only",
+                    "The owner's preferred payment method",
+                    "Detailed breed-line pedigree information"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Early emergency history should focus on the presenting problem, timing, and immediate risks."
+            },
+            {
+                "prompt": "What best explains why clear communication essential in an emergency case?",
+                "options": [
+                    "It supports rapid prioritisation, consent, and coordinated care",
+                    "It is less important than in routine consults",
+                    "It only matters after the patient is stable",
+                    "It replaces triage"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Clear communication supports triage, consent, and efficient emergency management."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Compare and contrast the approach to emergency cases in small and large animal practice",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Outline health and safety considerations when managing emergency cases",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Identify the presenting signs of hypovolaemic shock and dehydration and produce an appropriate stabilisation plan",
+        "quiz": [
+            {
+                "prompt": "What is the main purpose of triage in emergency practice?",
+                "options": [
+                    "Prioritise patients by urgency and immediate need",
+                    "Establish a final diagnosis before treatment",
+                    "Replace detailed examination",
+                    "Decide which cases can never be treated"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Triage prioritises cases according to urgency and immediate need."
+            },
+            {
+                "prompt": "Which finding is most consistent with hypovolaemic shock?",
+                "options": [
+                    "Poor pulse quality with evidence of cardiovascular compromise",
+                    "Normal perfusion with mild thirst only",
+                    "Bilateral miosis with no circulatory change",
+                    "A stable patient with isolated skin scaling"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Hypovolaemic shock causes clinically important circulatory compromise."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Apply existing knowledge to approach a clinical case in a logical and stepwise manner and extrapolate existing knowledge to novel species, scenarios or concepts; Act effectively as an independent learner and as part of a team; including by identifying, appraising and utilising suitable sources when additional information is required to solve the case.",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Create and refine a problem list",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Create a prioritised differential diagnosis list; Assess available clinical information along with the wider context in which the animal and the client are situated to create and adjust care options tailored their unique circumstances",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Explain the costs, benefits, limitations, uncertainties, and care-giving responsibilities associated with a range of care options, including not proceeding with further veterinary care",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "Ccbl",
+        "title": "The Lucky Cat",
+        "ilo": "Recognise that in many clinical situations there may be ambiguity or uncertainty, and there may be no clear diagnosis and demonstrate a tolerance of uncertainty",
+        "quiz": [
+            {
+                "prompt": "What commonly differs between emergency management in small and large animal practice?",
+                "options": [
+                    "Handling constraints, environment, and available stabilisation options",
+                    "Basic physiology is irrelevant in large animals",
+                    "Only small animals require triage",
+                    "Large animal emergencies never need planning"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Handling, environment, and practical constraints often differ between small and large animal emergencies."
+            },
+            {
+                "prompt": "What best explains why a problem list useful in an emergency case?",
+                "options": [
+                    "It helps organise priorities for stabilisation and diagnostics",
+                    "It replaces the physical exam",
+                    "It is only for non-urgent referral cases",
+                    "It should not be updated once written"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. A problem list helps structure emergency priorities."
+            }
+        ]
+    }
+]

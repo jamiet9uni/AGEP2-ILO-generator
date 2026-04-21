@@ -1,0 +1,662 @@
+[
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "With reference to the Vet Sustainability Goals, assess the economic and welfare implications of sheep scab",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Define the term â€˜prionâ€™",
+        "quiz": [
+            {
+                "prompt": "A prion is best defined as:",
+                "options": [
+                    "A misfolded infectious protein",
+                    "A bacterial spore",
+                    "A protozoal cyst",
+                    "A viral genome"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Prions are infectious proteins rather than conventional microbes."
+            },
+            {
+                "prompt": "What is unusual about prion agents?",
+                "options": [
+                    "They cause disease without containing nucleic acid",
+                    "They only infect invertebrates",
+                    "They are visible on Gram stain",
+                    "They are readily killed by standard cooking"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Prions are unusual because infectivity is associated with protein misfolding, not nucleic acid."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Summarise in one or two sentences, how prions cause disease",
+        "quiz": [
+            {
+                "prompt": "How do prions propagate disease in host tissue?",
+                "options": [
+                    "They induce abnormal folding of normal host prion protein",
+                    "They release exotoxin into the bloodstream",
+                    "They invade erythrocytes and multiply there",
+                    "They directly digest myelin with enzymes"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Disease occurs when abnormal prion protein templates further misfolding."
+            },
+            {
+                "prompt": "Which organ system is primarily damaged in prion disease?",
+                "options": [
+                    "The nervous system",
+                    "The urinary tract",
+                    "The integument only",
+                    "The reproductive tract only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Prion diseases are transmissible spongiform encephalopathies affecting the CNS."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Explain how prions are spread through a population; Briefly outline the transmission, pathogenesis, clinical signs and diagnosis of scrapie and bovine spongiform encephalopathy (BSE)",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Describe the life cycles of key tapeworm groups affecting cattle, sheep and pigs, to include Taenia spp. and Echinococcus spp; Briefly outline the transmission, pathogenesis, clinical signs, diagnosis and treatment of listeriosis, the bacterial disease caused by the organism Listeria Monocytogenes",
+        "quiz": [
+            {
+                "prompt": "Which management factor is classically associated with listeriosis in ruminants?",
+                "options": [
+                    "Poor-quality silage",
+                    "Excessive UV exposure",
+                    "Fresh grass only",
+                    "Vitamin D supplementation"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Listeriosis is strongly associated with poorly fermented silage."
+            },
+            {
+                "prompt": "Which parasite group in this ILO is of major public health importance because humans may become accidental hosts?",
+                "options": [
+                    "Echinococcus species",
+                    "Coccidia only",
+                    "Psoroptes only",
+                    "Lungworms only"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Echinococcus spp. are of particular zoonotic importance."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Identify the causative agent of sheep scab and describe the transmission, clinical signs, diagnosis and treatment of this disease",
+        "quiz": [
+            {
+                "prompt": "What is the causative agent of sheep scab?",
+                "options": [
+                    "Psoroptes ovis",
+                    "Sarcoptes scabiei var. canis",
+                    "Otodectes cynotis",
+                    "Fasciola hepatica"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab is caused by the mite Psoroptes ovis."
+            },
+            {
+                "prompt": "Which clinical feature is typical of sheep scab?",
+                "options": [
+                    "Intense pruritus with fleece damage",
+                    "Generalised jaundice",
+                    "Haemoglobinuria",
+                    "Severe diarrhoea as the main sign"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab classically causes severe pruritus and fleece loss."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Describe the effects of the various Taenia sp. and Echinococcus sp on the definitive and intermediate hosts and explain the public health importance of these parasites",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Define â€˜coenurosisâ€™",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "State how common the conditions caused by the various Taenia sp. and Echinococcus sp.are in the UK",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Define the terms â€˜definitive hostâ€™ and â€˜intermediate hostâ€™",
+        "quiz": [
+            {
+                "prompt": "Which statement correctly defines an intermediate host?",
+                "options": [
+                    "It harbours immature or larval stages of the parasite",
+                    "It always harbours the sexually mature adult parasite",
+                    "It is only a mechanical vector",
+                    "It is a host that never shows pathology"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. The intermediate host carries developmental stages, often larval forms."
+            },
+            {
+                "prompt": "In a typical tapeworm life cycle, the definitive host is usually the species that:",
+                "options": [
+                    "Passes eggs from the adult intestinal stage",
+                    "Develops coenurus cysts in the brain",
+                    "Harbours metacercariae in the liver",
+                    "Acts only as a transport host"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Adults in the definitive host shed eggs to continue the cycle."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Explain the role of genetics in the pathogenesis of prion diseases and host susceptibility; Examine the differing relationships people have with animals and the importance of the human-animal bond",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Explain why some diseases are made notifiable",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Recognise that scrapie, BSE, sheep scab and echinococcus multilocularis are notifiable diseases and describe the implications of this",
+        "quiz": [
+            {
+                "prompt": "What is the causative agent of sheep scab?",
+                "options": [
+                    "Psoroptes ovis",
+                    "Sarcoptes scabiei var. canis",
+                    "Otodectes cynotis",
+                    "Fasciola hepatica"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab is caused by the mite Psoroptes ovis."
+            },
+            {
+                "prompt": "Which clinical feature is typical of sheep scab?",
+                "options": [
+                    "Intense pruritus with fleece damage",
+                    "Generalised jaundice",
+                    "Haemoglobinuria",
+                    "Severe diarrhoea as the main sign"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab classically causes severe pruritus and fleece loss."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Outline the actions a veterinary surgeon should take when confronted with a suspicion of a notifiable disease",
+        "quiz": [
+            {
+                "prompt": "What is the main function of surveillance systems in animal health?",
+                "options": [
+                    "They help detect, monitor, and respond to disease threats at population level",
+                    "They only matter after eradication is complete",
+                    "They are unrelated to public health",
+                    "They replace clinical examination of individual animals"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Surveillance supports early detection and control of important diseases."
+            },
+            {
+                "prompt": "What is a major reason for rapid reporting of suspected notifiable disease?",
+                "options": [
+                    "Early official action helps limit spread and protect animal and public health",
+                    "It removes the need for diagnosis",
+                    "It is only for record keeping",
+                    "It is mainly about insurance paperwork"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Rapid reporting supports early containment and official response."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Summarise the principles of control of both zoonotic and non-zoonotic tapeworm, with reference to the parasite lifecycles",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Recognise that there is resistance to injectable sheep scab treatments and outline strategies to slow the rate of resistance to these products and to prevent resistance developing to other treatments",
+        "quiz": [
+            {
+                "prompt": "What is the causative agent of sheep scab?",
+                "options": [
+                    "Psoroptes ovis",
+                    "Sarcoptes scabiei var. canis",
+                    "Otodectes cynotis",
+                    "Fasciola hepatica"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab is caused by the mite Psoroptes ovis."
+            },
+            {
+                "prompt": "Which clinical feature is typical of sheep scab?",
+                "options": [
+                    "Intense pruritus with fleece damage",
+                    "Generalised jaundice",
+                    "Haemoglobinuria",
+                    "Severe diarrhoea as the main sign"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Sheep scab classically causes severe pruritus and fleece loss."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Apply neuroanatomical knowledge to perform neurolocalisation based on a patientâ€™s clinical signs; Locate and describe the lymphocentres of the head, their drainage territories and drainage to the neck",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Describe species variations in the location of thelymphocentres.",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Outline the role of antemortem inspection in the abattoir process",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Describe the personal protective equipment that should be worn when working within an abattoir or when performing a post-mortem",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Describe the function of lymphatics and their role in meat inspection",
+        "quiz": [
+            {
+                "prompt": "When prescribing in food animals, what is a key legal check before treatment?",
+                "options": [
+                    "Whether the drug use and withdrawal requirements are appropriate for the animal and product chain",
+                    "Whether the label colour matches the species",
+                    "Whether the owner requests a shorter withdrawal time",
+                    "Whether the patient is housed outdoors"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Food animal prescribing requires attention to legal use and withdrawal requirements."
+            },
+            {
+                "prompt": "What is the main value of accurate medicine recording in food animal practice?",
+                "options": [
+                    "It supports traceability, legal compliance, and food safety",
+                    "It replaces clinical reasoning",
+                    "It is only needed for vaccines",
+                    "It has no link to public health"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Record keeping is important for traceability, compliance, and public health protection."
+            }
+        ]
+    },
+    {
+        "week": "Week 6",
+        "contentType": "CBL",
+        "title": "The Dizzy Sheep",
+        "ilo": "Identify the major vessels supplying and draining the brain and describe the important species differences in relation to religious slaughter.",
+        "quiz": [
+            {
+                "prompt": "Which finding is most strongly associated with vestibular dysfunction?",
+                "options": [
+                    "Head tilt with pathological nystagmus",
+                    "Bilateral loss of menace only",
+                    "Polyuria with isosthenuria",
+                    "Generalised lymphadenopathy"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Head tilt and nystagmus are classic vestibular signs."
+            },
+            {
+                "prompt": "What is the value of lesion localisation in a vestibular case?",
+                "options": [
+                    "It helps distinguish peripheral from central disease and narrows differentials",
+                    "It immediately identifies the infectious agent",
+                    "It removes the need for neurological examination",
+                    "It is only relevant after surgery"
+                ],
+                "correctIndex": 0,
+                "correctFeedback": "Correct. Localisation helps distinguish peripheral from central vestibular disease."
+            }
+        ]
+    }
+]
